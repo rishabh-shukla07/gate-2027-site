@@ -48,6 +48,24 @@
   table.chase td.merge{background:#fff1e6;color:#9a4818;font-weight:800}
   table.chase tr.win td{background:#eaf7f2;color:#005a51;font-weight:800}
   table.chase tr.win td.rowname{background:#d9f3e8}
+
+  .note{font-size:.88em;color:var(--muted);margin:6px 0 0}
+  .callout.bad{--accent:#a12a2a;--tint:#fdeeee}
+  .tag{display:inline-block;font-size:.76em;font-weight:800;padding:1px 8px;border-radius:5px;white-space:nowrap}
+  .tag.bad{background:#fdeeee;color:#a12a2a}.tag.ok{background:#d9f3e8;color:#005a51}
+  table.chase td.bad{background:#fbdcdc;color:#a12a2a;font-weight:800}
+  table.chase tr.used td.rowname{background:#fff7d6;border-left:5px solid #d9a400}
+  table.chase tr.win.used td.rowname{background:#fff7d6}
+  table.rules td,table.rules th{text-align:left;vertical-align:top;font-size:.92em}
+  table.rules th{text-transform:none;letter-spacing:0}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 10px;margin:8px 0 0;font-size:.78em}
+  .lg{padding:1px 8px;border-radius:5px;border:1px solid var(--line);font-weight:700}
+  .lg.used{background:#fff7d6;border-left:5px solid #d9a400}.lg.hit{background:#d9f3e8;color:#005a51}.lg.merge{background:#fff1e6;color:#9a4818}.lg.bad{background:#fbdcdc;color:#a12a2a}
+  details.code{margin:14px 0;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+  details.code summary{font-weight:700;cursor:pointer;color:var(--accent)}
+  pre{background:var(--mist);border:1px solid var(--line);border-radius:6px;padding:8px 10px;overflow-x:auto;font:.74em/1.35 Consolas,'Courier New',monospace;margin:6px 0;white-space:pre-wrap;word-break:break-word}
+  ol.key{padding-left:1.4em}ol.key li{margin:.65em 0}
+  .quiz .question{margin:7px 0;padding:6px 12px}.quiz .question h3{margin:0 0 3px}.quiz .question p{margin:.2em 0;font-size:.93em}.quiz .opts{font-size:.9em;margin:4px 0 0}
   .question{margin:14px 0;padding:13px 15px;border:1px solid var(--line);border-radius:8px;break-inside:avoid}
   .question h3{margin:0 0 6px;font-size:1.02em}
   .question p{margin:.4em 0}
@@ -70,6 +88,9 @@
     .sheet{margin:0;padding:0;border:0;box-shadow:none;border-radius:0;break-after:page}
     .sheet:last-child{break-after:auto}
     h1,h2{font-size:24pt}h3{break-after:avoid}
+    .tight{font-size:10.2pt;line-height:1.38}.tight h2{font-size:21pt}.tight .hero{margin:10px 0 10px}
+    .tight table.chase th,.tight table.chase td{padding:4px 8px}.tight .tableau-wrap{margin:9px 0}
+    .tight pre{font-size:7.2pt;line-height:1.25}.tight .callout{margin:10px 0}
   }
 </style>
 </head>
@@ -81,8 +102,11 @@
   <a href="#lossy">03 Lossy</a>
   <a href="#lost-fds">04 Lost FDs</a>
   <a href="#beta-merge">05 &beta;-Merge</a>
-  <a href="#checklist">06 Checklist</a>
-  <a href="#practice">Practice</a>
+  <a href="#but-couldnt-i">06 But couldn&rsquo;t I&hellip;?</a>
+  <a href="#checklist">Checklist</a>
+  <a href="#practice">PYQs</a>
+  <a href="#quiz">Quiz</a>
+  <a href="#answers">Answers</a>
 </nav>
 <main>
 
@@ -114,12 +138,13 @@
     <ul class="compact">
       <li><strong>&alpha; meets &beta;:</strong> &alpha; always wins. Replace &beta; with &alpha;.</li>
       <li><strong>&beta; meets &beta;:</strong> Both are unknown, so make them the <em>same</em> unknown (pick the smaller row number, e.g., turn &beta;<sub>2,Y</sub> into &beta;<sub>1,Y</sub>).</li>
+      <li><strong>Replace everywhere:</strong> whichever symbol is replaced, change <em>every</em> cell that holds it, not just the two rows you compared. Worked example 4 below walks through exactly what this means.</li>
     </ul>
 
     <aside class="callout">
       <p><strong>The finish line:</strong> If any single row turns into <strong>all &alpha;’s</strong>, that joined row was forced to exist in the original table—no fake rows can ever appear (<strong>Lossless</strong>). If the table gets stuck with no all-&alpha; row, the join can create fake rows (<strong>Lossy</strong>).</p>
     </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>01 / 07</span></footer>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>01 / 14</span></footer>
   </article>
 
   <!-- SHEET 2: STANDARD LOSSLESS -->
@@ -165,7 +190,7 @@
     <aside class="callout">
       <p><strong>Stop early!</strong> Row 1 is now (&alpha;<sub>A</sub>, &alpha;<sub>B</sub>, &alpha;<sub>C</sub>, &alpha;<sub>D</sub>). As soon as <em>one</em> row is all &alpha;’s, you are done: this decomposition is <strong>lossless</strong>.</p>
     </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>02 / 07</span></footer>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>02 / 14</span></footer>
   </article>
 
   <!-- SHEET 3: LOSSY EXAMPLE -->
@@ -208,7 +233,7 @@
     <aside class="callout">
       <p><strong>Takeaway:</strong> The Chase doesn’t just say “lossy.” A stuck tableau literally hands you a valid table R whose join creates the fake all-&alpha; row.</p>
     </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>03 / 07</span></footer>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>03 / 14</span></footer>
   </article>
 
   <!-- SHEET 4: LOST FDs (NOT DEPENDENCY PRESERVING) -->
@@ -248,47 +273,219 @@
     <aside class="callout">
       <p><strong>Never skip lost FDs!</strong> Lossless join and dependency preservation are separate questions. You can lose an FD and still have a completely <strong>lossless</strong> join—just like here.</p>
     </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>04 / 07</span></footer>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>04 / 14</span></footer>
   </article>
 
-  <!-- SHEET 5: BETA-MEETS-BETA TRAP -->
-  <article class="sheet" id="beta-merge" aria-labelledby="beta-merge-title">
-    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 4</span></div>
+  <!-- SHEET 5: BETA-MEETS-BETA TRAP, PART 1 -->
+  <article class="sheet tight" id="beta-merge" aria-labelledby="beta-merge-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 4 &middot; part 1 of 4</span></div>
     <header class="hero">
       <h2 id="beta-merge-title">The &beta;-meets-&beta; trap</h2>
-      <p class="deck">Two rows don’t need an &alpha; on the right-hand side for an FD to fire. Matching unknowns still merge.</p>
+      <p class="deck">Two rows don&rsquo;t need an &alpha; on the right-hand side for an FD to fire. Matching unknowns still merge, and that merge unlocks the next FD.</p>
     </header>
 
+    <h3>First, what the symbols mean and what &ldquo;applying an FD&rdquo; means</h3>
+    <div class="split">
+      <section class="card">
+        <h3><span class="badge">&alpha;<sub>X</sub></span> a known, real value</h3>
+        <p>&alpha;<sub>X</sub> is the <em>genuine</em> value of attribute X in the original tuple we are testing for. There is only one &alpha; per column.</p>
+      </section>
+      <section class="card">
+        <h3><span class="badge">&beta;</span> an unknown placeholder</h3>
+        <p>A &beta; is a <em>variable</em>: some value we don&rsquo;t know. Two different &beta;&rsquo;s may or may not be equal, until an FD forces them to be.</p>
+      </section>
+    </div>
+    <p>The tableau is the <strong>most general table we can imagine</strong> whose projections are R<sub>1</sub>, R<sub>2</sub>, R<sub>3</sub> and which obeys every FD. We ask one question: <em>do the FDs <strong>force</strong> some row to be the all-&alpha; row (the original tuple)?</em></p>
+    <p><strong>Applying X &rarr; Y</strong> means: pick any rows that <strong>agree on X</strong> (same symbol in every X column). The FD says their Y values must be equal, so if the two Y symbols differ we make them the same symbol:</p>
+    <table class="chase rules">
+      <tr><th>Y entries (rows that agree on X)</th><th>Forced result</th><th>Why</th></tr>
+      <tr><td>&alpha; and &beta;</td><td>&beta; is replaced by &alpha; <strong>everywhere</strong></td><td>&alpha; is a real known value; &beta; is only a placeholder that must equal it.</td></tr>
+      <tr><td>&beta; and &beta;&prime;</td><td>rename one to the other <strong>everywhere</strong> (keep the lower subscript)</td><td>We still don&rsquo;t know the value, but we now know the two are <em>equal</em>.</td></tr>
+      <tr><td>same symbol already</td><td>nothing</td><td>The FD is already satisfied.</td></tr>
+    </table>
+    <p class="note"><strong>Never</strong> turn an &alpha; into a &beta;. And &ldquo;replace everywhere&rdquo; means every row and every cell where that symbol appears, not just the two rows you compared.</p>
+
     <div class="formula">Relation: R(A, B, C, D) &nbsp;|&nbsp; FDs: A &rarr; B, &nbsp;B &rarr; C, &nbsp;D &rarr; B<br>Decomposition: R<sub>1</sub>(A, C), &nbsp;R<sub>2</sub>(A, D), &nbsp;R<sub>3</sub>(B, D)</div>
-
-    <div class="tableau-wrap">
-      <p class="step-label">Step 1 · Apply A &rarr; B on R<sub>1</sub> and R<sub>2</sub> (both have <span class="sym">&alpha;<sub>A</sub></span>, but both B’s are <span class="sym">&beta;</span>!)</p>
-      <table class="chase">
-        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
-        <tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="merge">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
-        <tr><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="merge">&beta;<sub>1,B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
-        <tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
-      </table>
-      <p style="font-size:.88em;color:var(--muted);margin:6px 0 0">&beta;<sub>2,B</sub> becomes <strong>&beta;<sub>1,B</sub></strong>. Both rows still don’t know B, but they are now forced to have the <em>same</em> B.</p>
-    </div>
-
-    <div class="tableau-wrap">
-      <p class="step-label">Step 2 · Apply B &rarr; C (R<sub>1</sub> and R<sub>2</sub> share <span class="sym">&beta;<sub>1,B</sub></span>) &amp; then D &rarr; B (R<sub>2</sub>, R<sub>3</sub> share <span class="sym">&alpha;<sub>D</sub></span>)</p>
-      <table class="chase">
-        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
-        <tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
-        <tr class="win"><td class="rowname">R<sub>2</sub>(A, D)</td><td>&alpha;<sub>A</sub></td><td>&alpha;<sub>B</sub></td><td>&alpha;<sub>C</sub></td><td>&alpha;<sub>D</sub></td></tr>
-        <tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
-      </table>
-    </div>
-
-    <aside class="callout">
-      <p><strong>Why Step 1 mattered:</strong> Because &beta;<sub>1,B</sub> and &beta;<sub>2,B</sub> merged, <strong>B &rarr; C</strong> could copy &alpha;<sub>C</sub> into R<sub>2</sub>. Then <strong>D &rarr; B</strong> turned &beta;<sub>1,B</sub> into &alpha;<sub>B</sub>, making Row 2 all &alpha;’s (<strong>Lossless</strong>).</p>
-    </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>05 / 07</span></footer>
+    <p class="legend"><span class="lg used">row used</span> <span class="lg hit">cell turned &alpha;</span> <span class="lg merge">&beta; renamed to another &beta;</span> <span class="lg bad">illegal cell</span></p>
+    <div class="tableau-wrap"><p class="step-label">Start: &alpha; where the table has the column, &beta; elsewhere</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>2,B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr><tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table></div>
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>05 / 14</span></footer>
   </article>
 
-  <!-- SHEET 6: EXAM CHECKLIST -->
+  <!-- SHEET 6 -->
+  <article class="sheet tight" id="beta-merge-2" aria-labelledby="beta-merge-2-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 4 &middot; part 2 of 4</span></div>
+    <header class="hero">
+      <h2 id="beta-merge-2-title">Why that merge matters</h2>
+      <p class="deck">B &rarr; C only compares rows that agree on B. Until step 1, R<sub>1</sub> and R<sub>2</sub> had different B symbols, so B &rarr; C could not see them as a pair.</p>
+    </header>
+    <div class="tableau-wrap"><p class="step-label">Step 1 &middot; A &rarr; B on R<sub>1</sub>, R<sub>2</sub> (both have <span class="sym">&alpha;<sub>A</sub></span>; R<sub>3</sub> has <span class="sym">&beta;<sub>3,A</sub></span>, so it is <em>not</em> involved)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr class="used"><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr class="used"><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="merge">&beta;<sub>1,B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr><tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">Both B entries are &beta;: &beta;<sub>1,B</sub> and &beta;<sub>2,B</sub>. We learn nothing about the value, but the rows must have the <em>same</em> B, so &beta;<sub>2,B</sub> is renamed <strong>&beta;<sub>1,B</sub></strong>.</p></div>
+    <div class="tableau-wrap"><p class="step-label">Step 2 &middot; B &rarr; C on R<sub>1</sub>, R<sub>2</sub> (both have <span class="sym">&beta;<sub>1,B</sub></span>)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr class="used"><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr class="used"><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="hit">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr><tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">C entries are &alpha;<sub>C</sub> (R<sub>1</sub>) and &beta;<sub>2,C</sub> (R<sub>2</sub>): &alpha; wins, so &beta;<sub>2,C</sub> becomes &alpha;<sub>C</sub>.</p></div>
+    <div class="tableau-wrap"><p class="step-label">Step 3 &middot; D &rarr; B on R<sub>2</sub>, R<sub>3</sub> (both have <span class="sym">&alpha;<sub>D</sub></span>)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="hit">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr class="win used"><td class="rowname">R<sub>2</sub>(A, D)</td><td>&alpha;<sub>A</sub></td><td class="hit">&alpha;<sub>B</sub></td><td>&alpha;<sub>C</sub></td><td>&alpha;<sub>D</sub></td></tr><tr class="used"><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">B entries are &beta;<sub>1,B</sub> (R<sub>2</sub>) and &alpha;<sub>B</sub> (R<sub>3</sub>): &alpha; wins, and &beta;<sub>1,B</sub> is replaced <strong>everywhere</strong>, so R<sub>1</sub>&rsquo;s B becomes &alpha;<sub>B</sub> too. R<sub>2</sub> is now all &alpha;: <strong>stop, lossless</strong>.</p></div>
+    <aside class="callout">
+      <p><strong>The trap:</strong> a student who sees &beta; and &beta; in step 1 says &ldquo;no &alpha;, nothing to do&rdquo; and gets stuck. Without the merge, B &rarr; C can never copy &alpha;<sub>C</sub> into R<sub>2</sub>. <strong>An FD fires on agreeing left sides, whatever the right sides are.</strong></p>
+    </aside>
+
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>06 / 14</span></footer>
+  </article>
+
+  <!-- SHEET 7 -->
+  <article class="sheet tight" id="but-couldnt-i" aria-labelledby="but-couldnt-i-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 4 &middot; part 3 of 4</span></div>
+    <header class="hero">
+      <h2 id="but-couldnt-i-title">But couldn&rsquo;t I just&hellip;?</h2>
+      <p class="deck">Attempt A is a classic wrong move. Attempt B is a legitimate alternative route.</p>
+    </header>
+    <p>Both questions come up every time someone first meets this example (start tableau on the previous pages):</p>
+    <ol class="compact">
+      <li><strong>Attempt A:</strong> &ldquo;A &rarr; B gives R<sub>1</sub> and R<sub>2</sub> the same B, so I&rsquo;ll just write &alpha;<sub>B</sub> in both.&rdquo; <span class="tag bad">Not allowed</span></li>
+      <li><strong>Attempt B:</strong> &ldquo;R<sub>2</sub> and R<sub>3</sub> agree on &alpha;<sub>D</sub> and R<sub>3</sub> already has &alpha;<sub>B</sub>, so let me use D &rarr; B first.&rdquo; <span class="tag ok">Valid, and shorter (next page)</span></li>
+    </ol>
+
+    <div class="callout bad">
+      <p><strong>Attempt A &middot; Wrong:</strong> writing &alpha;<sub>B</sub> into R<sub>1</sub> and R<sub>2</sub> straight from A &rarr; B.</p>
+    </div>
+    <div class="tableau-wrap"><p class="step-label">What you wrote (illegal cells marked red)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="bad">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="bad">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr><tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">From here B &rarr; C &ldquo;works&rdquo; and row 2 becomes all &alpha;, but the derivation is invalid.</p></div>
+    <table class="chase rules">
+      <tr><th></th><th>What was written</th><th>What A &rarr; B actually allows</th></tr>
+      <tr><td><strong>Rows involved</strong></td><td>R<sub>1</sub>, R<sub>2</sub></td><td>R<sub>1</sub>, R<sub>2</sub> (agree on &alpha;<sub>A</sub>). R<sub>3</sub> is out: &beta;<sub>3,A</sub> &ne; &alpha;<sub>A</sub>.</td></tr>
+      <tr><td><strong>Their B entries</strong></td><td>&alpha;<sub>B</sub>, &alpha;<sub>B</sub></td><td>&beta;<sub>1,B</sub>, &beta;<sub>1,B</sub></td></tr>
+      <tr><td><strong>What the rule says</strong></td><td>&ldquo;both B&rsquo;s are the real value &alpha;<sub>B</sub>&rdquo;</td><td>&ldquo;R<sub>1</sub> and R<sub>2</sub> have the <em>same</em> B, whatever it is&rdquo;</td></tr>
+    </table>
+    <p><strong>Exact reason it is wrong.</strong> A &rarr; B compares <em>only</em> R<sub>1</sub> and R<sub>2</sub>, and both of their B entries are &beta;. The rule can only say these two are <strong>equal to each other</strong>. It cannot say they are <strong>equal to &alpha;<sub>B</sub></strong>, because the only &alpha;<sub>B</sub> in the table sits in R<sub>3</sub>, which is not in the A-group. <em>An &alpha; can only be copied from an existing &alpha; by an FD between two agreeing rows. It never appears out of an equation of two &beta;&rsquo;s.</em></p>
+    <p>Ask at every step: <strong>which existing &alpha; is being copied, and from which row?</strong> In Attempt A there is no answer.</p>
+
+    <aside class="callout">
+      <p><strong>Why the habit is dangerous:</strong> here the verdict came out right by luck. Take R(A, B, C), FD A &rarr; B, decomposition R<sub>1</sub>(A, C), R<sub>2</sub>(A, C). Column B appears in <em>neither</em> table, so a join can never recover B: it is lossy. Yet &ldquo;A &rarr; B makes the two &beta;&rsquo;s into &alpha;<sub>B</sub>&rdquo; would give an all-&alpha; row and the wrong verdict <em>lossless</em>. The correct chase just merges &beta;<sub>1,B</sub> = &beta;<sub>2,B</sub> and stops (checked in code).</p>
+    </aside>
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>07 / 14</span></footer>
+  </article>
+
+  <!-- SHEET 8 -->
+  <article class="sheet tight" id="d-to-b-first" aria-labelledby="d-to-b-first-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 4 &middot; part 4 of 4</span></div>
+    <header class="hero">
+      <h2 id="d-to-b-first-title">Attempt B: D &rarr; B first (valid)</h2>
+      <p class="deck">Same start tableau as before. This order never needs a &beta;-with-&beta; merge, because R<sub>3</sub> hands &alpha;<sub>B</sub> over immediately.</p>
+    </header>
+    <div class="formula">Relation: R(A, B, C, D) &nbsp;|&nbsp; FDs: A &rarr; B, &nbsp;B &rarr; C, &nbsp;D &rarr; B<br>Decomposition: R<sub>1</sub>(A, C), &nbsp;R<sub>2</sub>(A, D), &nbsp;R<sub>3</sub>(B, D)</div>
+    <p class="legend"><span class="lg used">row used</span> <span class="lg hit">cell turned &alpha;</span> <span class="lg merge">&beta; renamed to another &beta;</span> <span class="lg bad">illegal cell</span></p>
+    <div class="tableau-wrap"><p class="step-label">Step 1 &middot; D &rarr; B on R<sub>2</sub>, R<sub>3</sub> (both have <span class="sym">&alpha;<sub>D</sub></span>)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr class="used"><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="hit">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr><tr class="used"><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">B entries: &beta;<sub>2,B</sub> (R<sub>2</sub>) vs &alpha;<sub>B</sub> (R<sub>3</sub>). &alpha; wins: &beta;<sub>2,B</sub> becomes &alpha;<sub>B</sub>.</p></div>
+    <div class="tableau-wrap"><p class="step-label">Step 2 &middot; A &rarr; B on R<sub>1</sub>, R<sub>2</sub> (both have <span class="sym">&alpha;<sub>A</sub></span>)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr class="used"><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="hit">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr class="used"><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr><tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">B entries: &beta;<sub>1,B</sub> (R<sub>1</sub>) vs &alpha;<sub>B</sub> (R<sub>2</sub>). &alpha; wins: &beta;<sub>1,B</sub> becomes &alpha;<sub>B</sub>. Now an &alpha; legitimately exists in R<sub>1</sub>.B, because it was copied from R<sub>2</sub>, which got it from R<sub>3</sub>.</p></div>
+    <div class="tableau-wrap"><p class="step-label">Step 3 &middot; B &rarr; C on R<sub>1</sub>, R<sub>2</sub>, R<sub>3</sub> (all three have <span class="sym">&alpha;<sub>B</sub></span>)</p><table class="chase"><tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr class="used"><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr><tr class="win used"><td class="rowname">R<sub>2</sub>(A, D)</td><td>&alpha;<sub>A</sub></td><td>&alpha;<sub>B</sub></td><td class="hit">&alpha;<sub>C</sub></td><td>&alpha;<sub>D</sub></td></tr><tr class="used"><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="hit">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr></table><p class="note">C entries: &alpha;<sub>C</sub>, &beta;<sub>2,C</sub>, &beta;<sub>3,C</sub>. The &alpha; wins in both other rows. R<sub>2</sub> is all &alpha;: <strong>stop, lossless</strong>. (R<sub>3</sub> still has &beta;<sub>3,A</sub>, and R<sub>1</sub> has &beta;<sub>1,D</sub>; we don&rsquo;t care.)</p></div>
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>08 / 14</span></footer>
+  </article>
+
+  <!-- SHEET 9 -->
+  <article class="sheet tight" id="order-and-checks" aria-labelledby="order-and-checks-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Order, per-step checklist, mistakes</span></div>
+    <header class="hero">
+      <h2 id="order-and-checks-title">Does the order matter?</h2>
+      <p class="deck">No. Both routes end with an all-&alpha; row. The order only changes how many steps you write.</p>
+    </header>
+
+    <p>I ran a small Python chase that tries <strong>every</strong> order of applying the FDs to this tableau. All 16 complete orders reach the <strong>same final tableau</strong> and every one contains an all-&alpha; row (code and output on the next page). This is the <em>confluence</em> property of the chase for FDs: any order of applicable steps gives the same result, so the verdict never depends on your order.</p>
+    <ul class="compact">
+      <li><strong>Page&rsquo;s first route</strong> (A &rarr; B first) was chosen to <em>show</em> the &beta;-meets-&beta; merge. <strong>D &rarr; B first</strong> is the shortcut; you only spot such shortcuts with practice.</li>
+      <li>In the exam, <strong>any order is fine</strong> as long as every step is licensed by an FD and two rows that really agree on its left side.</li>
+      <li><strong>Stopping rule:</strong> keep applying FDs until nothing changes (a fixed point). <strong>Lossless iff some row is all &alpha;.</strong> If you reach an all-&alpha; row early, you may stop at once.</li>
+    </ul>
+
+    <h3>The per-step checklist</h3>
+    <p>Before writing each tableau, answer these four things (shown for the D &rarr; B-first route):</p>
+    <table class="chase rules">
+      <tr><th>Step</th><th>1. Which FD?</th><th>2. Which rows agree on its left side?</th><th>3. The two right-side symbols</th><th>4. Replacement</th></tr>
+      <tr><td>1</td><td>D &rarr; B</td><td>R<sub>2</sub>, R<sub>3</sub> (&alpha;<sub>D</sub>)</td><td>&beta;<sub>2,B</sub>, &alpha;<sub>B</sub></td><td>&beta;<sub>2,B</sub> &rarr; &alpha;<sub>B</sub></td></tr>
+      <tr><td>2</td><td>A &rarr; B</td><td>R<sub>1</sub>, R<sub>2</sub> (&alpha;<sub>A</sub>)</td><td>&beta;<sub>1,B</sub>, &alpha;<sub>B</sub></td><td>&beta;<sub>1,B</sub> &rarr; &alpha;<sub>B</sub></td></tr>
+      <tr><td>3</td><td>B &rarr; C</td><td>R<sub>1</sub>, R<sub>2</sub>, R<sub>3</sub> (&alpha;<sub>B</sub>)</td><td>&alpha;<sub>C</sub>, &beta;<sub>2,C</sub>, &beta;<sub>3,C</sub></td><td>both &beta;&rsquo;s &rarr; &alpha;<sub>C</sub></td></tr>
+    </table>
+
+    <div class="callout bad">
+      <p><strong>Common mistakes</strong></p>
+      <ol class="compact">
+        <li><strong>Writing &alpha; where both entries were &beta;.</strong> Two &beta;&rsquo;s only become equal to each other.</li>
+        <li><strong>Applying an FD to rows that do not agree on the left side</strong> (e.g. A &rarr; B on R<sub>3</sub> because &ldquo;it has B&rdquo;). Check the LHS symbols match.</li>
+        <li><strong>Replacing only one occurrence</strong> of a symbol. Replace it in every row where it appears.</li>
+        <li><strong>Turning an &alpha; into a &beta;.</strong> &alpha; always wins.</li>
+        <li><strong>Stopping before the fixed point</strong> when no row is all &alpha; yet. Re-scan every FD until nothing changes.</li>
+      </ol>
+    </div>
+
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>09 / 14</span></footer>
+  </article>
+
+  <!-- SHEET 10: CODE CHECK -->
+  <article class="sheet tight" id="code-check" aria-labelledby="code-check-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Verified in code</span></div>
+    <header class="hero">
+      <h2 id="code-check-title">Python check: every order</h2>
+      <p class="deck">A tiny chase that tries all possible orders of applying the three FDs to Example 4, plus the two routes traced above.</p>
+    </header>
+    <details open class="code">
+      <summary>Python check: try every order (collapsible on screen)</summary>
+      <pre>cols = &quot;ABCD&quot;
+fds = [(&quot;A&quot;,&quot;B&quot;), (&quot;B&quot;,&quot;C&quot;), (&quot;D&quot;,&quot;B&quot;)]
+schemes = {1: &quot;AC&quot;, 2: &quot;AD&quot;, 3: &quot;BD&quot;}
+def start():
+    return tuple(tuple((&quot;a&quot;, c) if c in s else (&quot;b&quot;, i, c) for c in cols)
+                 for i, s in schemes.items())
+def show(t):
+    f = lambda x: &quot;a&quot; + x[1] if x[0] == &quot;a&quot; else &quot;b%d%s&quot; % (x[1], x[2])
+    return &quot; | &quot;.join(&quot; &quot;.join(f(x) for x in row) for row in t)
+def sub(t, old, new):                       # replace EVERY occurrence
+    return tuple(tuple(new if x == old else x for x in r) for r in t)
+def moves(t):
+    for lhs, rhs in fds:
+        L, R = cols.index(lhs), cols.index(rhs)
+        for i in range(len(t)):
+            for j in range(i + 1, len(t)):
+                if t[i][L] == t[j][L] and t[i][R] != t[j][R]:
+                    x, y = t[i][R], t[j][R]
+                    if x[0] == &quot;a&quot;: old, new = y, x
+                    elif y[0] == &quot;a&quot;: old, new = x, y
+                    else: old, new = (x, y) if x[1:] &gt; y[1:] else (y, x)
+                    yield f&quot;{lhs}-&gt;{rhs} on R{i+1},R{j+1}&quot;, sub(t, old, new)
+finals, count = set(), 0
+def dfs(t, path):
+    global count
+    ms = list(moves(t))
+    if not ms:
+        count += 1; finals.add(t); return
+    for name, t2 in ms: dfs(t2, path + [name])
+dfs(start(), [])
+print(&quot;complete application orders:&quot;, count, &quot;| distinct fixed points:&quot;, len(finals))
+for f in finals: print(&quot;fixed point:&quot;, show(f))
+allalpha = lambda t: any(all(x[0] == &quot;a&quot; for x in r) for r in t)
+print(&quot;every fixed point has an all-alpha row:&quot;, all(allalpha(f) for f in finals))
+def run(seq):
+    t = start(); print(&quot;start:&quot;, show(t))
+    for lhs, i, j in seq:
+        m = [mv for mv in moves(t) if mv[0] == f&quot;{lhs} on R{i},R{j}&quot;]
+        assert m, &quot;not applicable&quot;; t = m[0][1]; print(f&quot;{m[0][0]:16}-&gt;&quot;, show(t))
+print(&quot;\nRoute 1 (beta-merge first)&quot;); run([(&quot;A-&gt;B&quot;,1,2),(&quot;B-&gt;C&quot;,1,2),(&quot;D-&gt;B&quot;,2,3),(&quot;B-&gt;C&quot;,1,3)])
+print(&quot;\nRoute 2 (D-&gt;B first)&quot;); run([(&quot;D-&gt;B&quot;,2,3),(&quot;A-&gt;B&quot;,1,2),(&quot;B-&gt;C&quot;,1,2),(&quot;B-&gt;C&quot;,1,3)])
+</pre>
+      <p class="note">Output</p>
+      <pre>complete application orders: 16 | distinct fixed points: 1
+fixed point: aA aB aC b1D | aA aB aC aD | b3A aB aC aD
+every fixed point has an all-alpha row: True
+Route 1 (beta-merge first)
+start: aA b1B aC b1D | aA b2B b2C aD | b3A aB b3C aD
+A-&gt;B on R1,R2   -&gt; aA b1B aC b1D | aA b1B b2C aD | b3A aB b3C aD
+B-&gt;C on R1,R2   -&gt; aA b1B aC b1D | aA b1B aC aD | b3A aB b3C aD
+D-&gt;B on R2,R3   -&gt; aA aB aC b1D | aA aB aC aD | b3A aB b3C aD
+B-&gt;C on R1,R3   -&gt; aA aB aC b1D | aA aB aC aD | b3A aB aC aD
+Route 2 (D-&gt;B first)
+start: aA b1B aC b1D | aA b2B b2C aD | b3A aB b3C aD
+D-&gt;B on R2,R3   -&gt; aA b1B aC b1D | aA aB b2C aD | b3A aB b3C aD
+A-&gt;B on R1,R2   -&gt; aA aB aC b1D | aA aB b2C aD | b3A aB b3C aD
+B-&gt;C on R1,R2   -&gt; aA aB aC b1D | aA aB aC aD | b3A aB b3C aD
+B-&gt;C on R1,R3   -&gt; aA aB aC b1D | aA aB aC aD | b3A aB aC aD
+</pre>
+    </details>
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>10 / 14</span></footer>
+  </article>
+
+  <!-- SHEET 10: EXAM CHECKLIST -->
   <article class="sheet" id="checklist" aria-labelledby="checklist-title">
     <div class="strap"><span>DBMS / Concept Byte 02</span><span>Quick reference</span></div>
     <header class="hero">
@@ -319,10 +516,10 @@
     <aside class="callout">
       <p><strong>Speed tip:</strong> Stop the instant <em>any one row</em> becomes all &alpha;’s. You never need to fill the remaining rows.</p>
     </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>06 / 07</span></footer>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>11 / 14</span></footer>
   </article>
 
-  <!-- SHEET 7: PRACTICE -->
+  <!-- SHEET 11a: PYQ PRACTICE -->
   <section class="sheet" id="practice" aria-labelledby="practice-title">
     <div class="strap"><span>DBMS / Practice</span><span>Previous-year questions</span></div>
     <header class="hero">
@@ -361,7 +558,43 @@
     <aside class="callout">
       <p><strong>Solutions pending.</strong> Try both using the Chase table, then share your working for review.</p>
     </aside>
-    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>07 / 07</span></footer>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>12 / 14</span></footer>
+  </section>
+
+  <!-- SHEET 11: MINI QUIZ -->
+  <section class="sheet quiz tight" id="quiz" aria-labelledby="quiz-title">
+    <div class="strap"><span>DBMS / Practice questions</span><span>Mini quiz (not PYQs)</span></div>
+    <header class="hero">
+      <h2 id="quiz-title">Mini quiz: the &beta;-meets-&beta; traps</h2>
+      <p class="deck">Practice questions written for this Byte (not previous-year questions). Attempt them first; the answer key is on the last page.</p>
+    </header>
+    <section class="question"><h3>01 / Which rows does the FD apply to?</h3><p>In Example 4&rsquo;s start tableau, A &rarr; B applies to:</p><div class="opts"><span>A. R<sub>1</sub> and R<sub>2</sub> only</span><span>B. R<sub>1</sub>, R<sub>2</sub> and R<sub>3</sub>, since each has a B entry</span><span>C. R<sub>3</sub> only, since it holds &alpha;<sub>B</sub></span><span>D. no rows, since all B entries are different</span></div></section>
+    <section class="question"><h3>02 / After a &beta;-meets-&beta; step</h3><p>Apply only A &rarr; B first. R<sub>1</sub>.B and R<sub>2</sub>.B become:</p><div class="opts"><span>A. &alpha;<sub>B</sub> and &alpha;<sub>B</sub></span><span>B. &beta;<sub>1,B</sub> and &beta;<sub>1,B</sub></span><span>C. &beta;<sub>1,B</sub> and &beta;<sub>2,B</sub> (unchanged)</span><span>D. &alpha;<sub>B</sub> and &beta;<sub>2,B</sub></span></div></section>
+    <section class="question"><h3>03 / Replace one cell or all?</h3><p>Rows P and Q agree on X, and X &rarr; Y. P.Y = &beta;<sub>1,Y</sub>, Q.Y = &beta;<sub>3,Y</sub>, and &beta;<sub>3,Y</sub> also sits in a third row S. Best action:</p><div class="opts"><span>A. Do nothing: neither is an &alpha;</span><span>B. Replace both with &alpha;<sub>Y</sub></span><span>C. Rename &beta;<sub>3,Y</sub> to &beta;<sub>1,Y</sub> in every row it appears (S changes too)</span><span>D. Rename &beta;<sub>3,Y</sub> to &beta;<sub>1,Y</sub> in Q only</span></div></section>
+    <section class="question"><h3>04 / Does an equation of two &beta;&rsquo;s make an &alpha;?</h3><p>R(A, B, C), FD A &rarr; B, decomposition R<sub>1</sub>(A, C), R<sub>2</sub>(A, C). The decomposition is:</p><div class="opts"><span>A. lossless: A &rarr; B turns the two B &beta;&rsquo;s into &alpha;<sub>B</sub></span><span>B. lossless: A appears in both tables</span><span>C. undecidable without more FDs</span><span>D. lossy: no row ever gets &alpha;<sub>B</sub></span></div></section>
+    <section class="question"><h3>05 / Change the FDs</h3><p>Example 4 again, but delete D &rarr; B (only A &rarr; B and B &rarr; C). The decomposition R<sub>1</sub>(A, C), R<sub>2</sub>(A, D), R<sub>3</sub>(B, D) is:</p><div class="opts"><span>A. lossless, same as Example 4</span><span>B. lossy: &alpha;<sub>B</sub> from R<sub>3</sub> can never reach R<sub>1</sub> or R<sub>2</sub></span><span>C. lossless, because B &rarr; C still copies &alpha;<sub>C</sub></span><span>D. lossless, because R<sub>2</sub> and R<sub>3</sub> share D</span></div></section>
+    <section class="question"><h3>06 / Does order change the verdict?</h3><p>In Example 4 you try A &rarr; B first, your friend tries D &rarr; B first. Which is true?</p><div class="opts"><span>A. Only the A &rarr; B-first route is valid</span><span>B. They can reach different verdicts, so check both</span><span>C. Both reach the same fixed point; the order only changes how many steps you write</span><span>D. D &rarr; B first is invalid because R<sub>3</sub> has no &alpha;<sub>A</sub></span></div></section>
+    <section class="question"><h3>07 / &alpha; meets &beta;</h3><p>Rows 1 and 2 agree on A and A &rarr; B. Row 1 has &beta;<sub>1,B</sub>, row 2 has &alpha;<sub>B</sub>. After the step:</p><div class="opts"><span>A. both rows have &alpha;<sub>B</sub> (and every other &beta;<sub>1,B</sub> too)</span><span>B. both rows have &beta;<sub>1,B</sub></span><span>C. row 1 has &alpha;<sub>B</sub>, row 2 keeps &alpha;<sub>B</sub>, and other &beta;<sub>1,B</sub> cells stay</span><span>D. nothing changes because the entries differ</span></div></section>
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>13 / 14</span></footer>
+  </section>
+
+  <!-- SHEET 13: ANSWER KEY -->
+  <section class="sheet" id="answers" aria-labelledby="answers-title">
+    <div class="strap"><span>DBMS / Practice questions</span><span>Answer key</span></div>
+    <header class="hero">
+      <h2 id="answers-title">Mini quiz answer key</h2>
+      <p class="deck">Check after you have tried all seven. The computed ones (4, 5, 6) were run in code.</p>
+    </header>
+    <ol class="key">
+      <li><strong>A.</strong> R<sub>1</sub> and R<sub>2</sub> both have &alpha;<sub>A</sub>; R<sub>3</sub> has &beta;<sub>3,A</sub>. B is wrong: having a B entry is not the condition. C is wrong: R<sub>3</sub> holds &alpha;<sub>B</sub> but its A symbol differs. D is wrong: differing B entries are what the FD resolves, not what blocks it.</li>
+      <li><strong>B.</strong> Both entries are &beta;, so the FD only makes them equal to each other (&beta;<sub>2,B</sub> renamed &beta;<sub>1,B</sub>). A invents an &alpha; from nowhere. C ignores the FD. D changes only one side.</li>
+      <li><strong>C.</strong> &beta; meets &beta;: unify by renaming everywhere (lower subscript kept). A skips a needed merge. B invents an &alpha;. D renames one cell and leaves S inconsistent.</li>
+      <li><strong>D.</strong> B is in neither table, so no row starts with &alpha;<sub>B</sub> and FDs only copy existing &alpha;&rsquo;s. The chase ends with &beta;<sub>1,B</sub> = &beta;<sub>2,B</sub> and no all-&alpha; row (code-checked). A is the Attempt A mistake. B confuses &ldquo;shares A&rdquo; with &ldquo;A determines the rest of the table&rdquo;; A is not a key of R<sub>1</sub> or R<sub>2</sub> here.</li>
+      <li><strong>B.</strong> After A &rarr; B and B &rarr; C the tableau is stuck: R<sub>2</sub> = (&alpha;<sub>A</sub>, &beta;<sub>1,B</sub>, &alpha;<sub>C</sub>, &alpha;<sub>D</sub>), and the only &alpha;<sub>B</sub> is in R<sub>3</sub>. R<sub>2</sub> and R<sub>3</sub> agree on D, but D &rarr; B is gone, so nothing carries &alpha;<sub>B</sub> over. A, C and D all wrongly assume the Example 4 result survives.</li>
+      <li><strong>C.</strong> The chase is confluent: all 16 possible orders gave the same fixed point (code-checked). A, B and D wrongly treat the order as decisive.</li>
+      <li><strong>A.</strong> &alpha; always wins, and the replacement is global: every &beta;<sub>1,B</sub> becomes &alpha;<sub>B</sub>. B and C demote or under-replace. D is wrong: differing entries are exactly when the FD acts.</li>
+    </ol>
+    <footer><span>GATE 2027 &middot; DBMS / Chase Algorithm</span><span>14 / 14</span></footer>
   </section>
 
 </main>
