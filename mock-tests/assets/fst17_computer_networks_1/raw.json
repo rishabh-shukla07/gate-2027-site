@@ -1,0 +1,151 @@
+[
+ {
+  "n": 1,
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 25\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nThe maximum power of the CRC generator polynomial is \u2018n\u2019 then the number of padding bits\u00a0added are\n\nA.\n\nn \u2013 1\n\nB.\n\nn\n\nMarked Answer\nC.\n\nn + 1\n\nD.\n\nNone of these\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 45.61% students)\nAvg Attempt Rate:94.47%\nAvg Time Taken:\n63.28\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nFor example x + 1 is 11\nSo 1 padding bits is added\nx2+ 1 = 101\nSo 2 padding bits are added\nSo xn+ 1, then n padding bits are added.\n\nReport Solution\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 2,
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 54\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nThe number of padding bits added to received codeword in CRC if generator is xn+ 1 is\n\nA.\n\nn \u2013 1\n\nB.\n\nn\n\nC.\n\n0\n\nMarked Answer\nD.\n\nn + 1\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nB (Chosen by 45.65% students)\nAvg Attempt Rate:90.91%\nAvg Time Taken:\n54.91\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nNo padding bits are added at received codeword.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 3,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 65\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nProtocol of networks are applied between\n\nA.\n\nSender\u2019s data link layer and receiver\u2019s network layer\n\nMarked Answer\nB.\n\nSender\u2019s data link layer and receiver\u2019s data link layer\n\nC.\n\nReceiver\u2019s data link layer and receiver\u2019s network layer\n\nD.\n\nSender\u2019s network layer and sender\u2019s data link layer\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 52.38% students)\nAvg Attempt Rate:74.7%\nAvg Time Taken:\n78.43\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nAny protocol is applied at same level of hierarchy i.e.,\nNetwork layer to Network layer\nor\nData link layer to Data link layer\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 4,
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 88\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nGo back N ARQ protocol will fail between two end system on a condition where m is number of\u00a0sequence bits, when\n\nA.\n\nS.W.S. < 2m\n\nB.\n\nS.W.S. = 2m\n\nC.\n\nS.W.S. = m\n\nMarked Answer\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 47.89% students)\nAvg Attempt Rate:84.19%\nAvg Time Taken:\n87.43\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nProtocols will fail at certain conditions i.e. S.W.S. = 2m\u00a0 that condition is wrap around condition.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 72\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nConsider the following statements:\n\nWhich of the above statement is correct?\n\nA.\n\nHidden terminals can be handled by using either of RTS or CTS control frame.\n\nB.\n\nRTS/CTS exchange helps in reducing collisions and leads to efficient use of channel resources.\n\nC.\n\n802.11 frame has three address fields.\n\nD.\n\nBy the help of 802.11 frame, we can come to known whether encryption is used on not.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nB (Chosen by 56.79% students)\nAvg Attempt Rate:32.02%\nAvg Time Taken:\n53.92\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nBoth RTS and CTS control frames are required to deal with hidden terminals.\u00a0RTS/CTS exchange can help reduce collisions but consume channel resources.802.11 frame has 4 address fields.\u00a0WEP field of 802.11 frame indicates whether encryption is being used or not.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 6,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 276\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider a network connecting two systems located 4000 kilometers apart. The bandwidth of the\u00a0network is 64 Mbps. The propagation speed of the media is 2/3 of the speed of light in vacuum.\u00a0It is needed to design selective repeat sliding window protocol for this network. The average\npacket size is of 8 Kb. The network is to be used to its full capacity.\nAssume that processing delays at nodes are negligible. Then, the minimum size in bits of the\u00a0sequence number field has to be _________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:72.73%\nAvg Time Taken:\n297.87\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 10\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q06_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip26-1775454704334.png"
+  ]
+ },
+ {
+  "n": 7,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 142\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nA bit stream 10011101 is transmitted using the standard CRC method. The generator polynomial\u00a0is x3 +1. Receiver receives the bit stream 10111101100. With respect to the above scenario, which of\nthe following statements is correct?\n\nA.\n\nThere was no error in the received data hence receiver accept the data received.\n\nB.\n\nThere was error in the received data, but the received bit stream is a multiple of 1001, hence\u00a0error was not detected.\n\nMarked Answer\nC.\n\nThere was an error in the third bit from the left. Dividing that the generator yields 100.\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 72.27% students)\nAvg Attempt Rate:86.96%\nAvg Time Taken:\n194.25\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q07_fig1.png",
+   "q07_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip25-1775454556595.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1775454617176.png"
+  ]
+ },
+ {
+  "n": 8,
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 41\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nSuppose station A connected to station B with a intermediate router. The number of times data\u00a0link layer are visited from source to destination _________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:90.51%\nAvg Time Taken:\n54.87\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 4\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip24-1775454450268.png"
+  ]
+ },
+ {
+  "n": 9,
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 59\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nA.\n\n(a)\n\nB.\n\n(b)\n\nC.\n\n(c)\n\nMarked Answer\nD.\n\n(d)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 66.5% students)\nAvg Attempt Rate:79.05%\nAvg Time Taken:\n66.56\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\n(c)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q09_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip23-1775454380288.png"
+  ]
+ },
+ {
+  "n": 10,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 275\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider a 40 Kbps satellite link has a propagation delay of 504 ms. The transmitter employs the\u00a0\u201cgo back n ARQ\u201d scheme with n set to 15. Assuming that each frame is 105 bytes long, the\u00a0maximum data rate possible is ________ (in kbps). (Upto two decimal places)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:70.75%\nAvg Time Taken:\n249.12\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 12.23 - 12.25\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q10_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip22-1775454339339.png"
+  ]
+ },
+ {
+  "n": 11,
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 28\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nConsider different activities related to e-mail. Which of the following statements is/are correct?\n\nMarked Answer\nA.\n\nSending an e-mail from a mail client to a mail server uses SMTP protocol.\n\nB.\n\nSending an e-mail from a mail client to a mail server uses POP protocol.\n\nMarked Answer\nC.\n\nDownloading an e-mail from mailbox server to a mail client uses POP protocol.\n\nD.\n\nDownloading an e-mail from mailbox server to a mail client uses SMTP protocol.\n\nAvg Attempt Rate:88.93%\nAvg Time Taken:\n48.18\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, C\n\nSMTP (simple mail transfer protocol) typically used by user client for sending mails.\n\u2022 POP (post office protocol) used by client for receiving mails.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 12,
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 219\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nIn P-persistent CSMA network there are 6 systems in a slot. The probability of each station sending\u00a0the data is 0.7 and to avoid collision only 2 stations should transmit the data at a time. What is the\u00a0probability that channel is collision free? ________ (Upto three decimal places)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:59.29%\nAvg Time Taken:\n139.48\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 0.06 - 0.07\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q12_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip21-1775454214652.png"
+  ]
+ },
+ {
+  "n": 13,
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 86\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider the following statements:\nS1: DNS can use either of TCP or UDP, for its query and response messages.\nS2: SMTP is not used for transferring e-mail messages from the recipients\u2019s mail server to the\u00a0recipients\u2019s personal computer.\nS3 : HTTP can use multiple TCP connections between the same client and the server.\nS4 : POP protocol is used to download an E-mail from mailbox server to a mail client.\nWhich of the above statement are correct?\n\nA.\n\nOnly S3 and S4\n\nMarked Answer\nB.\n\nOnly S1, S2 and S4\n\nC.\n\nOnly S1, S3 and S2\n\nD.\n\nOnly S2, S3 and S4\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 34.95% students)\nAvg Attempt Rate:81.42%\nAvg Time Taken:\n91.75\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\n\u2022 TCP involves a connection establishment phase while UDP does not. Using TCP for DNS may\u00a0end up involving several TCP connections to be established since several name server may\u00a0have to be contacted to translate a name into an IP address. This imposes a high overhead in\ndelay. Hence DNS uses UDP for its query and response messages.\n\u2022 SMTP is a push protocol, whereas the given task is pull operation.\n\u2022 S3 and S4 statements are correct\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 14,
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 27\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nThe number of links used in half duplex in point to point link\n\nA.\n\n1\n\nB.\n\n2\n\nC.\n\n3\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 67% students)\nAvg Attempt Rate:79.05%\nAvg Time Taken:\n34.64\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nIn half duplex, once data is transmitted, same link can be used for sending ack as the link is free\u00a0so number of links is 1.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 15,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 19\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nBuffer is required at receiver side of data link layer. What is its purpose?\n\nMarked Answer\nA.\n\nTo accept out of order data frames and hold it temporarily for sorting.\n\nB.\n\nTo discard out of order frames.\n\nC.\n\nTo retransmit the data.\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 82.88% students)\nAvg Attempt Rate:87.75%\nAvg Time Taken:\n43.47\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nRequirement of buffer for holding out of order data is for applying sorting logic and giving as\u00a0inorder data to above layers.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 16,
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 29\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nMAC address which is internally assigned to computer supports\n\nA.\n\nFlat structure\n\nB.\n\nHierarchical structure\n\nC.\n\nPrefix and suffix structure\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 40.94% students)\nAvg Attempt Rate:58.89%\nAvg Time Taken:\n37.09\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nMAC address supports flat structure or linear structure, it does not support hierarchical structure.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 17,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 147\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nThe maximum length of the cable (in km) for transmitting data at a rate of 10 Mbps in an ethernet\u00a0LAN with frames of size 288 bits and the speed of propagation is 200 m/\u00b5sec __________. (Upto\u00a0one decimal place)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:69.17%\nAvg Time Taken:\n231.35\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2.8\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q17_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip20-1775453581067.png"
+  ]
+ }
+]

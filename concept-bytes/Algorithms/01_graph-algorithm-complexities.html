@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph Algorithm Complexities | GATE Algorithms</title>
+<style>
+:root{--ink:#172b40;--muted:#4a6070;--line:#d5e0e6;--teal:#00695f;--mint:#eaf7f2;--mist:#f4f8fb;--amber:#9a4818;--peach:#fff1e6;--blue:#235d85;--sky:#edf5fb;--red:#a3262a;--rose:#fdecec}
+*{box-sizing:border-box}body{margin:0;background:#e8eff2;color:var(--ink);font:16px/1.55 'Segoe UI',Arial,sans-serif}
+nav{max-width:52rem;margin:auto;padding:18px 20px;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.84rem}nav strong{margin-right:auto}a{color:var(--teal);text-underline-offset:3px}
+main{max-width:52rem;margin:0 auto 40px;padding:0 12px}
+.sheet{background:#fff;padding:34px 44px 24px;margin:0 0 22px;border-radius:12px;border:1px solid var(--line);box-shadow:0 8px 24px #172b400a;--accent:var(--teal);--tint:var(--mint)}
+.sheet.b{--accent:var(--blue);--tint:var(--sky)}.sheet.c{--accent:var(--amber);--tint:var(--peach)}
+.strap,footer{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:.73em;letter-spacing:.08em;font-weight:700;text-transform:uppercase}.strap{border-top:5px solid var(--accent);padding-top:10px}.strap span:first-child{color:var(--accent)}
+.hero{margin:18px 0 14px}h1,h2{margin:0;font:700 2.2rem/1.08 Georgia,serif;letter-spacing:-.025em}h3{margin:0;font-size:1.08rem;line-height:1.25}
+.deck{margin:.5em 0 0;color:var(--muted)}p{margin:.4em 0}
+.cat{margin:22px 0 8px;font-size:.8rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.algo{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:8px;padding:12px 16px;margin:12px 0;break-inside:avoid}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.big{font:700 1.3rem Cambria,Georgia,serif;color:var(--accent);white-space:nowrap}
+.lbl{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:.7em}
+.calc{margin:.2em 0 0;padding-left:1.2em}.calc li{margin:.15em 0}
+.rem{margin:.5em 0 0;background:var(--tint);border-radius:6px;padding:6px 11px;font-size:.95rem}
+.hook{display:inline-block;margin:.5em .4em 0 0;padding:2px 10px;border-radius:99px;background:var(--accent);color:#fff;font-size:.82rem;font-weight:600}
+.note{border-left:4px solid var(--red);background:var(--rose);padding:7px 12px;margin:12px 0;font-size:.92rem;break-inside:avoid}
+table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left}th{color:var(--muted);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}td.v{font-family:Cambria,Georgia,serif;font-weight:700}
+.tw{overflow-x:auto}
+.vars{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem;margin:6px 0;color:var(--muted)}.vars b{color:var(--ink)}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0;align-items:start}.ex .box{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--mist);font-size:.93rem}
+svg{width:100%;height:auto;display:block}svg text{fill:#172b40;font:600 15px 'Segoe UI',Arial,sans-serif}svg .s{font-size:13px;fill:#4a6070}
+.q{border:1px solid var(--line);border-radius:8px;padding:10px 16px;margin:12px 0;break-inside:avoid}.q .m{font-size:.76rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}.q p{margin:.3em 0}.opts{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;font-size:.95rem}
+.ans{border-bottom:1px solid #a7bac8;margin-top:8px;color:var(--muted);font-size:.85rem}
+.key li{margin:.7em 0}
+footer{border-top:1px solid var(--line);padding-top:8px;margin-top:18px}
+@media screen and (max-width:600px){main{padding:0 8px}.sheet{padding:20px 16px 16px}h1,h2{font-size:1.7rem}.ex,.opts{grid-template-columns:1fr}.strap,footer{font-size:.64em}nav{padding:14px 13px}}
+@page{size:A4;margin:12mm 14mm 11mm}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{background:#fff;font-size:10.5pt;line-height:1.45}nav{display:none}main{max-width:none;margin:0;padding:0}.sheet{margin:0;padding:0;border:0;box-shadow:none;border-radius:0;break-after:page}.sheet:last-child{break-after:auto}h1,h2{font-size:24pt}.algo{margin:9px 0;padding:9px 14px}.cat{margin:16px 0 6px}svg{max-height:140px}}
+</style></head>
+<body>
+<nav aria-label="Sheet navigation"><strong>GATE 2027 / Algorithms</strong><a href="#basics">Basics</a><a href="#paths">Shortest paths</a><a href="#mst">Spanning trees</a><a href="#order">Ordering</a><a href="#quiz">Quiz</a><a href="#key">Answers</a></nav>
+<main>
+
+<!-- ===== 1: representations, traversal ===== -->
+<article class="sheet" id="basics"><div class="strap"><span>Algorithms / Graphs</span><span>Page 1 of 6</span></div>
+<header class="hero"><h1>Graph algorithm complexities</h1>
+<p class="deck">Each algorithm has four things: the answer, why it is that, how to remember it, and sometimes a short hook.</p></header>
+<div class="vars"><span><b>V</b> = number of vertices</span><span><b>E</b> = number of edges</span><span><b>log</b> = log base 2</span></div>
+
+<div class="cat">1. Representations</div>
+<div class="tw"><table>
+<tr><th></th><th>Adjacency list</th><th>Adjacency matrix</th></tr>
+<tr><td>Space</td><td class="v">V + E</td><td class="v">V²</td></tr>
+<tr><td>Check one edge u-v</td><td class="v">up to V</td><td class="v">1</td></tr>
+<tr><td>List the neighbours of u</td><td class="v">number of neighbours</td><td class="v">V</td></tr>
+<tr><td>Add an edge</td><td class="v">1</td><td class="v">1</td></tr>
+</table></div>
+<div class="rem"><b>Remember:</b> a list stores only the edges that exist. A matrix stores every possible pair, so it always costs V². Use a list for sparse graphs (few edges). Use a matrix for dense graphs (many edges).</div>
+
+<div class="cat">2. Traversal</div>
+<div class="algo"><div class="head"><h3>BFS and DFS</h3><span class="big">List: V + E &nbsp;&nbsp; Matrix: V²</span></div>
+<div class="lbl">Why</div>
+<ul class="calc"><li>Each vertex is visited once: V.</li>
+<li>Each edge is looked at once (twice if undirected): E.</li>
+<li>List total: V + E.</li>
+<li>Matrix: finding the neighbours of one vertex reads a whole row of V cells. Do that for V vertices: V × V = V².</li></ul>
+<div class="rem"><b>Remember:</b> visit every vertex once and walk every edge once. BFS and DFS cost the same.</div></div>
+<footer><span>GATE 2027 prep</span><span>Graph algorithm complexities</span></footer></article>
+
+<!-- ===== 2: shortest paths ===== -->
+<article class="sheet b" id="paths"><div class="strap"><span>Algorithms / Graphs</span><span>Page 2 of 6</span></div>
+<div class="cat" style="margin-top:18px">3. Shortest paths</div>
+
+<div class="algo"><div class="head"><h3>Dijkstra</h3><span class="big">depends on the queue</span></div>
+<p style="font-size:.93rem">Single source, no negative edges. It repeats two jobs: <b>pick</b> the closest unfinished vertex (V times) and <b>update</b> a distance (up to E times). Total = V × cost of pick + E × cost of update.</p>
+<div class="tw"><table>
+<tr><th>Queue</th><th>Pick</th><th>Update</th><th>Total</th></tr>
+<tr><td>Plain array</td><td>scan all: V</td><td>1</td><td class="v">V² + E = V²</td></tr>
+<tr><td>Binary heap</td><td>log V</td><td>log V</td><td class="v">(V + E) log V = E log V</td></tr>
+<tr><td>Fibonacci heap</td><td>log V</td><td>1</td><td class="v">V log V + E</td></tr>
+</table></div>
+<div class="rem"><b>Remember:</b> V picks and E updates. Only the price of each job changes. For a connected graph E ≥ V − 1, so V log V is inside E log V.</div>
+<div class="note"><b>Watch out:</b> with an adjacency matrix, even a heap version costs V² + E log V. Reading the neighbours alone is V² already.</div></div>
+
+<div class="algo"><div class="head"><h3>Bellman-Ford</h3><span class="big">List: V × E &nbsp;&nbsp; Matrix: V³</span></div>
+<div class="lbl">Why</div>
+<ul class="calc"><li>A shortest path has at most V − 1 edges, so V − 1 rounds are enough.</li>
+<li>Each round checks every edge once: E.</li>
+<li>V − 1 rounds × E = V × E.</li>
+<li>Matrix: one round checks all V² cells, so V × V² = V³.</li></ul>
+<div class="rem"><b>Remember:</b> V rounds of E. It is slower than Dijkstra, but it allows negative edges.</div></div>
+
+<div class="algo"><div class="head"><h3>Floyd-Warshall</h3><span class="big">V³</span></div>
+<div class="lbl">Why</div>
+<ul class="calc"><li>Three loops: middle vertex k, start i, end j.</li>
+<li>Each loop runs V times.</li>
+<li>Each step is one comparison: V × V × V = V³.</li></ul>
+<div class="rem"><b>Remember:</b> three loops, V each. It gives the shortest path between all pairs. It uses a matrix, so space is V².</div></div>
+<footer><span>GATE 2027 prep</span><span>Graph algorithm complexities</span></footer></article>
+
+<!-- ===== 3: MST ===== -->
+<article class="sheet c" id="mst"><div class="strap"><span>Algorithms / Graphs</span><span>Page 3 of 6</span></div>
+<div class="cat" style="margin-top:18px">4. Minimum spanning trees</div>
+<p style="font-size:.93rem;margin-top:0">A spanning tree joins all V vertices with V − 1 edges and no cycle. The minimum one has the smallest total weight.</p>
+
+<div class="algo"><div class="head"><h3>Prim</h3><span class="big">Array: V² &nbsp; Heap: E log V</span></div>
+<p style="font-size:.93rem;margin:.2em 0 0">Start at one vertex. Keep adding the cheapest edge that leaves the tree.</p>
+<div class="lbl">Why</div>
+<ul class="calc"><li>It is Dijkstra with edge weights as the key: V picks and E updates.</li>
+<li>Array: V × V + E = V².</li>
+<li>Binary heap and list: each edge enters the heap and leaves it at most about twice. Each heap step is log V, so E log V.</li>
+<li>Fibonacci heap: E + V log V.</li></ul>
+<div class="rem"><b>Remember:</b> same count as Dijkstra.</div>
+<span class="hook">Prim = Point: grows from one starting point</span><span class="hook">Prim = Packed: dense graph, use the array, V²</span>
+<div class="note" style="margin-bottom:0"><b>Watch out:</b> on a packed graph E is about V², so the heap costs V² log V. The array version is better there.</div></div>
+
+<div class="algo"><div class="head"><h3>Kruskal</h3><span class="big">E log V</span></div>
+<p style="font-size:.93rem;margin:.2em 0 0">Sort all edges. Take them from cheapest, and skip any edge that makes a cycle.</p>
+<div class="lbl">Why</div>
+<ul class="calc"><li>Sorting E edges: E log E.</li>
+<li>E is at most V², so log E is at most 2 log V. So E log E = E log V.</li>
+<li>Cycle check uses union-find: about 1 step per edge, so about E in total.</li>
+<li>Sorting is the biggest part: E log V. (On a matrix, first read the edges out: V² extra.)</li></ul>
+<div class="rem"><b>Remember:</b> sort first, then a cheap check for each edge.</div>
+<span class="hook">Kruskal = Clusters: joins separate clusters, union-find</span><span class="hook">Kruskal = Kut the cycles: the only check is "does this edge make a cycle?"</span><span class="hook">Kruskal = sparse graphs</span></div>
+
+<div class="ex"><div class="box"><b>Example.</b> Edges: A-B 1, C-D 2, B-C 3, A-D 4.
+<p style="margin:.4em 0 0"><b>Prim from A:</b> A-B (1), then B-C (3), then C-D (2). The cheapest edge leaving the tree each time.</p>
+<p style="margin:.3em 0 0"><b>Kruskal:</b> A-B (1), C-D (2), B-C (3). A-D (4) is skipped, it makes a cycle.</p>
+<p style="margin:.3em 0 0">Same tree, total weight 6.</p></div>
+<figure style="margin:0"><svg viewBox="0 0 250 150" role="img" aria-label="Four vertices A B C D with edges A-B 1, C-D 2, B-C 3 chosen and A-D 4 skipped"><g stroke-width="3" stroke="#00695f"><line x1="40" y1="30" x2="210" y2="30"/><line x1="210" y1="30" x2="210" y2="115"/><line x1="40" y1="115" x2="210" y2="115"/></g><line x1="40" y1="30" x2="40" y2="115" stroke="#a3262a" stroke-width="2" stroke-dasharray="6 5"/>
+<g fill="#fff" stroke="#172b40" stroke-width="2"><circle cx="40" cy="30" r="17"/><circle cx="210" cy="30" r="17"/><circle cx="210" cy="115" r="17"/><circle cx="40" cy="115" r="17"/></g>
+<text x="34" y="36">A</text><text x="204" y="36">B</text><text x="204" y="121">C</text><text x="34" y="121">D</text>
+<text class="s" x="120" y="22">1</text><text class="s" x="218" y="76">3</text><text class="s" x="120" y="134">2</text><text class="s" x="14" y="76">4</text></svg>
+<figcaption class="s" style="font-size:.78rem;color:var(--muted)">Green = in the tree. Red dashed = skipped.</figcaption></figure></div>
+<footer><span>GATE 2027 prep</span><span>Graph algorithm complexities</span></footer></article>
+
+<!-- ===== 4: ordering ===== -->
+<article class="sheet" id="order"><div class="strap"><span>Algorithms / Graphs</span><span>Page 4 of 6</span></div>
+<div class="cat" style="margin-top:18px">5. Ordering and components</div>
+
+<div class="algo"><div class="head"><h3>Topological sort</h3><span class="big">List: V + E &nbsp;&nbsp; Matrix: V²</span></div>
+<p style="font-size:.93rem;margin:.2em 0 0">Put the vertices in a line so every edge points forward. It works only on a DAG (a directed graph with no cycle).</p>
+<div class="lbl">Why</div>
+<ul class="calc"><li>Count the incoming edges of every vertex: E.</li>
+<li>Take out a vertex with 0 incoming edges. Do this once per vertex: V.</li>
+<li>Lower the count of its neighbours. Each edge is used once in total: E.</li>
+<li>List: V + E. Matrix: finding neighbours costs V per vertex, so V².</li></ul>
+<div class="rem"><b>Remember:</b> it is a traversal, so it costs the same as BFS and DFS.</div></div>
+
+<div class="algo"><div class="head"><h3>Strongly connected components (SCC)</h3><span class="big">List: V + E &nbsp;&nbsp; Matrix: V²</span></div>
+<p style="font-size:.93rem;margin:.2em 0 0">An SCC is a group where every vertex can reach every other one. Kosaraju finds them with three passes.</p>
+<div class="lbl">Why</div>
+<ul class="calc"><li>DFS once: V + E.</li>
+<li>Reverse all the edges: V + E.</li>
+<li>DFS again: V + E.</li>
+<li>Three times (V + E) is still V + E. Matrix: each pass is V², so V². (Tarjan does it in one DFS, same bound.)</li></ul>
+<div class="rem"><b>Remember:</b> a few traversals in a row. A fixed number of them does not change the order.</div></div>
+
+<div class="cat">One line each</div>
+<div class="tw"><table>
+<tr><td>BFS, DFS, topological sort, SCC</td><td class="v">V + E</td></tr>
+<tr><td>Dijkstra (array / binary heap / Fibonacci)</td><td class="v">V² / E log V / E + V log V</td></tr>
+<tr><td>Bellman-Ford</td><td class="v">V × E</td></tr>
+<tr><td>Floyd-Warshall</td><td class="v">V³</td></tr>
+<tr><td>Prim (array / binary heap / Fibonacci)</td><td class="v">V² / E log V / E + V log V</td></tr>
+<tr><td>Kruskal</td><td class="v">E log V</td></tr>
+</table></div>
+<p style="font-size:.85rem;color:var(--muted)">These are the adjacency list values. Floyd-Warshall always uses a matrix.</p>
+<footer><span>GATE 2027 prep</span><span>Graph algorithm complexities</span></footer></article>
+
+<!-- ===== 5: quiz ===== -->
+<article class="sheet b" id="quiz"><div class="strap"><span>Mini quiz</span><span>Page 5 of 6</span></div>
+<header class="hero"><h2>Practice questions</h2><p class="deck">These are practice questions, not GATE PYQs. Try them first. The answers are on the next page.</p></header>
+
+<div class="q"><div class="m">Practice question 1 · MCQ</div><p>What is the time of BFS on a graph stored as an adjacency matrix?</p>
+<div class="opts"><div>(A) O(V + E)</div><div>(B) O(V²)</div><div>(C) O(E log V)</div><div>(D) O(V³)</div></div></div>
+
+<div class="q"><div class="m">Practice question 2 · NAT</div><p>Floyd-Warshall runs on a graph with 10 vertices. How many comparison steps does the three-loop version make?</p><div class="ans">Answer (number): </div></div>
+
+<div class="q"><div class="m">Practice question 3 · NAT</div><p>Bellman-Ford runs on a graph with 5 vertices and 8 edges. At most how many edge checks does it make? Use V − 1 rounds.</p><div class="ans">Answer (number): </div></div>
+
+<div class="q"><div class="m">Practice question 4 · MCQ</div><p>Kruskal runs on a graph with 1000 edges. Which step costs the most?</p>
+<div class="opts"><div>(A) Sorting the edges</div><div>(B) The union-find checks</div><div>(C) Reading the vertices</div><div>(D) They cost the same</div></div></div>
+
+<div class="q"><div class="m">Practice question 5 · MCQ</div><p>A graph has 100 vertices and about 5000 edges. It is stored as an adjacency list. Which is better for Prim?</p>
+<div class="opts"><div>(A) Array, about V² = 10,000 steps</div><div>(B) Binary heap, about E log V = 33,000 steps</div><div>(C) Both are the same</div><div>(D) Neither works</div></div></div>
+<footer><span>GATE 2027 prep</span><span>Graph algorithm complexities</span></footer></article>
+
+<!-- ===== 6: answers ===== -->
+<article class="sheet" id="key"><div class="strap"><span>Answer key</span><span>Page 6 of 6</span></div>
+<header class="hero"><h2>Answers</h2><p class="deck">Look here after you have tried all five.</p></header>
+<ol class="key">
+<li><b>B, O(V²).</b> Each vertex reads a row of V cells, and there are V vertices. O(V + E) is the list answer.</li>
+<li><b>1000.</b> Three loops of 10: 10 × 10 × 10.</li>
+<li><b>32.</b> V − 1 = 4 rounds, and each round checks 8 edges: 4 × 8.</li>
+<li><b>A, sorting.</b> Sorting is E log E, which is about 10,000 steps. The union-find checks are about 1 step per edge, so about 1000.</li>
+<li><b>A, the array.</b> V² = 10,000 is smaller than E log V, which is about 5000 × 6.6 = 33,000. The graph is dense, so the plain array wins.</li>
+</ol>
+<footer><span>GATE 2027 prep</span><span>Graph algorithm complexities</span></footer></article>
+</main>
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body></html>

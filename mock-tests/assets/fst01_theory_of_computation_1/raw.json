@@ -1,0 +1,241 @@
+[
+ {
+  "n": 1,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 269\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nConsider the following automata that accepts the language L:\n\nWhich of the following is correct?\n\nA.\n\nB.\n\nMarked Answer\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 69.51% students)\nAvg Attempt Rate:53.22%\nAvg Time Taken:\n156.18\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nGiven PDA is NPDA, hence two comparison with or is possible. If you observe the automata, at\nq2 for every input \u2018a\u2019 there is two transition on epsilon which proves it is NPDA. The upper branch\ncomparing a with b and lower branch comparing a with \u2018c\u2019 and both leads to the final states.\nL accepts epsilon as well. Hence\n\nReport Solution\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q01_fig1.png",
+   "q01_fig2.png",
+   "q01_fig3.png",
+   "q01_fig4.png",
+   "q01_fig5.png",
+   "q01_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip39-1774249918618.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip40-1774249928381.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip41-1774249932914.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip42-1774249938319.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip43-1774249942717.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip44-1774249968246.png"
+  ]
+ },
+ {
+  "n": 2,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 160\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider the following three languages:\n\nWhat is the relation between L1, L2 and L3?\n\nMarked Answer\nA.\n\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 56.83% students)\nAvg Attempt Rate:66.35%\nAvg Time Taken:\n179.25\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q02_fig1.png",
+   "q02_fig2.png",
+   "q02_fig3.png",
+   "q02_fig4.png",
+   "q02_fig5.png",
+   "q02_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip32-1774249824317.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip33-1774249868315.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip35-1774249874381.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip36-1774249879205.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip37-1774249883502.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip38-1774249897709.png"
+  ]
+ },
+ {
+  "n": 3,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 135\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nWhich of the following is regular language?\n\nA.\n\nMarked Answer\nB.\n\nC.\n\nD.\n\nBoth (b) and (c)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 41.86% students)\nAvg Attempt Rate:82.1%\nAvg Time Taken:\n105.14\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q03_fig1.png",
+   "q03_fig2.png",
+   "q03_fig3.png",
+   "q03_fig4.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip28-1774249644310.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip29-1774249649430.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip30-1774249656567.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip31-1774249672333.png"
+  ]
+ },
+ {
+  "n": 4,
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 343\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nConsider the following NFA:\n\nState \u2018q0\u2019 is the start state.\nLet L1, L2, L3 are the language accepted by NFA when \u2018q1\u2019, \u2018q2\u2019 and \u2018q3\u2019 is the final state one at a time.\nWhich of the following statements true about L1, L2, L3?\n\nA.\n\nB.\n\nC.\n\nD.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nC (Chosen by 44.69% students)\nAvg Attempt Rate:53.94%\nAvg Time Taken:\n208.42\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q04_fig1.png",
+   "q04_fig2.png",
+   "q04_fig3.png",
+   "q04_fig4.png",
+   "q04_fig5.png",
+   "q04_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip22-1774249506352.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip23-1774249594413.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip24-1774249604492.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip25-1774249609636.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip26-1774249614908.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip27-1774249621479.png"
+  ]
+ },
+ {
+  "n": 5,
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 231\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nWhich of the given regular expression corresponding to the automata given below:\n\nA.\n\n[1 + 01 + 00 [11* 0*] 0]* 00(11* 0)* 11*\n\nB.\n\n[1 + 0 [0 (11* 0)* 0 + 1]]* 00(11* 0)* 11*\n\nC.\n\n[1 + 0 (00 + 1)]* 001 (1 + 01)*\n\nMarked Answer\nD.\n\nAll of these\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nD (Chosen by 54.17% students)\nAvg Attempt Rate:68.74%\nAvg Time Taken:\n204.79\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\n(a) Removing sequence of states = (q1, q3, q2, q0).\n[1 + 01 + 00 [11* 0] 0]* 00(11* 0)* 11*\n(b) Removing sequence of states = (q3, q2, q1, q0).\n(c) Can\u2019t produce the string 00100001 which is a valid string.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q05_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip21-1774249397197.png"
+  ]
+ },
+ {
+  "n": 6,
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 97\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider the following languages:\n\nHow many number of language are regular?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:85.92%\nAvg Time Taken:\n72.89\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\n2\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q06_fig1.png",
+   "q06_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip19-1774249365042.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip20-1774249375234.png"
+  ]
+ },
+ {
+  "n": 7,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 69\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider the following languages:\n\nWhich of the following is true?\n\nA.\n\nL1 is CFL\n\nB.\n\nL2 is CFL\n\nMarked Answer\nC.\n\nBoth L1 and L2 is CFL\n\nD.\n\nNeither L1 and L2 is CFL\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 67.71% students)\nAvg Attempt Rate:84.25%\nAvg Time Taken:\n68.7\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q07_fig1.png",
+   "q07_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip17-1774249274489.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip18-1774249339314.png"
+  ]
+ },
+ {
+  "n": 8,
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 60\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nWhich of the following statements are false?\n\nMarked Answer\nA.\n\nEvery subset of a regular is regular.\n\nB.\n\nComplement of DFA, gives it\u2019s complement language accepted by it.\n\nC.\n\nComplement of NFA, gives it\u2019s complement language accepted by it.\n\nMarked Answer\nD.\n\nExpressive power of DPDA is more than finite automata, but equal to PDA.\n\nAvg Attempt Rate:89.02%\nAvg Time Taken:\n68.98\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D, C, A\n\n(a, c, d)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip16-1774249258419.png"
+  ]
+ },
+ {
+  "n": 9,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 230\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nConsider the following statements for language:\n\nHow many statements are true?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:80.43%\nAvg Time Taken:\n106.03\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 1\n\n1\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q09_fig1.png",
+   "q09_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip14-1774249126260.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip15-1774249192017.png"
+  ]
+ },
+ {
+  "n": 10,
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 114\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider the following DFA:\n\nNumber of states in minimal DFA is ________?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:77.09%\nAvg Time Taken:\n138.09\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\n2\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q10_fig1.png",
+   "q10_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip12-1774249081927.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip13-1774249101557.png"
+  ]
+ },
+ {
+  "n": 11,
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 173\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nConsider the following languages:\n\nA.\n\nL1 is non-regular, having equal 0\u2019s and 1\u2019s.\n\nMarked Answer\nB.\n\nL3 is regular and L2 is non-regular but DCFL.\n\nC.\n\nL2 is CFL and L3 is regular, L2 \u2286 L3.\n\nD.\n\nL2 and L3 have same minimal DFA.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 44.67% students)\nAvg Attempt Rate:71.6%\nAvg Time Taken:\n119.82\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nL1 is empty string, as having (0 or 1) as an option for string.\nL2 is regular language, having string start and end with same symbol that of L3.\nSo L3 and L2 both are same language.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q11_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip11-1774248913038.png"
+  ]
+ },
+ {
+  "n": 12,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 32\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nConsider the following grammar:\n\nWhich is the highest Chomsky hierarchy type that grammar have?\n\nA.\n\nType 2\n\nB.\n\nType 3\n\nMarked Answer\nC.\n\nType 0\n\nD.\n\nType 1\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 66.67% students)\nAvg Attempt Rate:66.59%\nAvg Time Taken:\n53.84\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q12_fig1.png",
+   "q12_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip9-1774248761238.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip10-1774248890024.png"
+  ]
+ },
+ {
+  "n": 13,
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 139\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nWhich of the following is TRUE about the regular expression 1(01)* 0 over the alphabet {0, 1}?\n\nMarked Answer\nA.\n\nMinimum states in DFA is 5.\n\nB.\n\nAccept all strings having even length.\n\nC.\n\nIt can generate all strings containing an equal number of 0\u2019s and 1\u2019s.\n\nD.\n\nGenerate strings that always start with 1 and end with 0.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 69.94% students)\nAvg Attempt Rate:84.96%\nAvg Time Taken:\n126.72\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q13_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip8-1774248680027.png"
+  ]
+ },
+ {
+  "n": 14,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 125\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nWhich of the following, represents language accepted by finite automata.\n\u201cAll string over {a, b} where every \u2018a\u2019 is immediately followed by atleast one b\u201d.\n\nA.\n\n(ab + b*)* ab\n\nB.\n\n(a + b)* (ab)* (a* + b*)\n\nMarked Answer\nC.\n\n(b + ab)*\n\nD.\n\nb* a* b+ (a + b*)*\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 60.83% students)\nAvg Attempt Rate:80.43%\nAvg Time Taken:\n103.1\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\n(a) Not accepting Null string.\n(b) Producing extra string does not belong to language.\n(d) Producing extra strings.\ne.g.: abba does not belongs to language.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 15,
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 121\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nGiven the context free grammar below:\nS, A, B are the variable, S is the start symbol a, b are the terminals.\n\nWhich of the following regular expression represents the language generated by this grammar?\n\nA.\n\nB.\n\nMarked Answer\nC.\n\nMarked Answer\nD.\n\nAvg Attempt Rate:71.36%\nAvg Time Taken:\n126.39\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D, C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q15_fig1.png",
+   "q15_fig2.png",
+   "q15_fig3.png",
+   "q15_fig4.png",
+   "q15_fig5.png",
+   "q15_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1774248511476.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1774248520491.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip4-1774248533061.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1774248538680.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip6-1774248546128.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip7-1774248553796.png"
+  ]
+ },
+ {
+  "n": 16,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 111\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nConsider the following language:\n\nWhich of the following is true?\n\nA.\n\nL1 \u2229 L2 is non-empty language.\n\nB.\n\nL1* \u2013 L1 gives the complement of the language.\n\nC.\n\nL2 is regular but L1 is non-regular.\n\nMarked Answer\nD.\n\nBoth are accepted by DFA.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 51.52% students)\nAvg Attempt Rate:63.01%\nAvg Time Taken:\n88.52\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nL1 : Finite language, regular.\nL2 : Infinite language but regular.\nHence both accepted by DFA and both are disjoint language, so nothing is common in intersection.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q16_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1774248425232.png"
+  ]
+ },
+ {
+  "n": 17,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 268\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nConsider the following state transition table of epsilon NFA. N, where {q0} is start and {q2} is final state respectively.\n\nWhich of the following is the language of NFA?\n\nA.\n\n(11*)* [1* 011]*\n\nB.\n\n[11* 0]* (11*)\n\nC.\n\n0*(11*) [11* 0*]*\n\nMarked Answer\nD.\n\n0*(11* + 1) [11*]*\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 72.07% students)\nAvg Attempt Rate:52.98%\nAvg Time Taken:\n162\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\n(a) Null String does not belong to language.\n(b) String 101 does not belong to language.\n(c) String 110 does not belong to language.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q17_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1774248374446.png"
+  ]
+ }
+]

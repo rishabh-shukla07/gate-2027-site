@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Chase Algorithm · GATE 2027 Concept Bytes</title>
+<style>
+  :root{--ink:#172b40;--muted:#41586b;--line:#cddbe2;--teal:#00695f;--mint:#eaf7f2;--mist:#f1f6fa;--amber:#9a4818;--peach:#fff1e6;--blue:#235d85;--sky:#edf5fb;--paper:#fff}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e8eff2;color:var(--ink);font:16px/1.55 'Segoe UI',Arial,sans-serif}
+  nav{max-width:54rem;margin:0 auto;padding:18px 20px;display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;font-size:.84rem}
+  nav strong{margin-right:auto}
+  a{color:var(--teal);text-underline-offset:3px}
+  main{max-width:54rem;margin:0 auto 40px;padding:0 12px}
+  .sheet{background:var(--paper);padding:34px 42px 26px;margin:0 0 22px;border-radius:12px;border:1px solid var(--line);box-shadow:0 8px 24px #172b400a;--accent:var(--teal);--tint:var(--mint)}
+  .sheet:nth-of-type(even){--accent:var(--blue);--tint:var(--sky)}
+  .sheet:nth-of-type(3n){--accent:var(--amber);--tint:var(--peach)}
+  .strap,footer{display:flex;justify-content:space-between;align-items:baseline;gap:10px;color:var(--muted);font-size:.73em;letter-spacing:.08em;font-weight:700;text-transform:uppercase}
+  .strap{border-top:5px solid var(--accent);padding-top:11px}
+  .strap span:first-child{color:var(--accent)}
+  .hero{margin:16px 0 18px}
+  h1,h2{margin:0;color:var(--ink);font:700 2.25rem/1.08 Georgia,serif;letter-spacing:-.03em}
+  h3{font-size:1.05em;line-height:1.25;margin:1.2em 0 .45em}
+  .deck{margin:.55em 0 0;color:var(--muted);font-size:1.06em;max-width:46rem}
+  p{margin:.6em 0}
+  .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0;break-inside:avoid}
+  .card{border:1px solid var(--line);border-radius:8px;padding:12px 15px;background:var(--paper)}
+  .card h3{margin:0 0 5px}
+  .card p{margin:.3em 0}
+  .badge{display:inline-block;background:var(--tint);color:var(--accent);font-size:.78em;font-weight:800;padding:2px 8px;border-radius:5px;margin-right:6px}
+  .callout{border-left:4px solid var(--accent);background:var(--tint);padding:11px 15px;margin:16px 0;border-radius:0 6px 6px 0;break-inside:avoid}
+  .callout p{margin:0}
+  .callout strong:first-child{color:var(--accent)}
+  .formula{background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:12px 0;font:600 .95em/1.55 Consolas,'Courier New',monospace;color:var(--ink);break-inside:avoid}
+  .compact{margin:8px 0;padding-left:1.3em}
+  .compact li{padding-left:3px;margin:.35em 0}
+  .tableau-wrap{margin:14px 0;break-inside:avoid}
+  .step-label{font-size:.82em;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);margin:0 0 6px}
+  .step-label .sym{text-transform:none}
+  table.chase{width:100%;border-collapse:collapse;font-size:.95em;background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  table.chase th,table.chase td{border:1px solid var(--line);padding:7px 10px;text-align:center}
+  table.chase th{background:var(--mist);color:var(--muted);font-size:.82em;letter-spacing:.04em;text-transform:uppercase}
+  table.chase td.rowname{text-align:left;font-weight:700;background:#fafcfd;color:var(--ink);width:26%}
+  table.chase td.a{font-weight:700;color:var(--ink)}
+  table.chase td.b{color:var(--muted)}
+  table.chase td.hit{background:#d9f3e8;color:#005a51;font-weight:800}
+  table.chase td.merge{background:#fff1e6;color:#9a4818;font-weight:800}
+  table.chase tr.win td{background:#eaf7f2;color:#005a51;font-weight:800}
+  table.chase tr.win td.rowname{background:#d9f3e8}
+  .question{margin:14px 0;padding:13px 15px;border:1px solid var(--line);border-radius:8px;break-inside:avoid}
+  .question h3{margin:0 0 6px;font-size:1.02em}
+  .question p{margin:.4em 0}
+  .qmeta{font-size:.78em;color:var(--muted);font-weight:600;margin-bottom:6px}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin:8px 0 4px;font-size:.94em}
+  .answer{display:flex;align-items:baseline;gap:.55em;margin-top:10px;color:var(--muted);font-size:.85em}
+  .answer::after{content:'';flex:1;min-width:2em;border-bottom:1px solid #a7bac8}
+  footer{border-top:1px solid var(--line);padding-top:9px;margin-top:22px}
+  @media screen and (max-width:600px){
+    main{padding:0 8px}.sheet{padding:20px 16px 17px}h1,h2{font-size:1.75rem}
+    .split,.opts{grid-template-columns:1fr}
+    .strap,footer{font-size:.65em}nav{padding:14px 13px}
+    table.chase{font-size:.84em}table.chase th,table.chase td{padding:5px 6px}
+  }
+  @page{size:A4;margin:15mm 16mm 13mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:11.2pt;line-height:1.45}
+    nav{display:none}main{max-width:none;margin:0;padding:0}
+    .sheet{margin:0;padding:0;border:0;box-shadow:none;border-radius:0;break-after:page}
+    .sheet:last-child{break-after:auto}
+    h1,h2{font-size:24pt}h3{break-after:avoid}
+  }
+</style>
+</head>
+<body>
+<nav aria-label="Contents">
+  <strong>GATE 2027 / Concept Bytes</strong>
+  <a href="#intuition">01 Intuition</a>
+  <a href="#lossless">02 Lossless</a>
+  <a href="#lossy">03 Lossy</a>
+  <a href="#lost-fds">04 Lost FDs</a>
+  <a href="#beta-merge">05 &beta;-Merge</a>
+  <a href="#checklist">06 Checklist</a>
+  <a href="#practice">Practice</a>
+</nav>
+<main>
+
+  <!-- SHEET 1: INTUITION -->
+  <article class="sheet" id="intuition" aria-labelledby="intuition-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>The big picture</span></div>
+    <header class="hero">
+      <h1 id="intuition-title">What &alpha; and &beta; actually mean</h1>
+      <p class="deck">The Chase table isn’t magic symbols. It is a “what if a fake row appeared?” test.</p>
+    </header>
+
+    <p>When you split a table <strong>R</strong> into smaller tables <strong>R<sub>1</sub>, R<sub>2</sub>, &hellip;, R<sub>k</sub></strong> and join them back together, you want the exact original rows—no extra <em>fake (spurious)</em> rows.</p>
+    <p>To test this, imagine a row <strong>(&alpha;<sub>A</sub>, &alpha;<sub>B</sub>, &alpha;<sub>C</sub>, &hellip;)</strong> popped out of the natural join. For that row to appear in the join, <em>each</em> small table R<sub>i</sub> must have a matching row:</p>
+
+    <div class="split">
+      <section class="card">
+        <h3><span class="badge">&alpha;<sub>X</sub></span> Known target value</h3>
+        <p>Table R<sub>i</sub> <strong>has</strong> column X. So its row must match our joined row’s value <strong>&alpha;<sub>X</sub></strong> in column X.</p>
+      </section>
+      <section class="card">
+        <h3><span class="badge">&beta;<sub>i,X</sub></span> Unknown filler</h3>
+        <p>Table R<sub>i</sub> is <strong>missing</strong> column X. It had some value in the original table, so we write a placeholder <strong>&beta;<sub>i,X</sub></strong>.</p>
+      </section>
+    </div>
+
+    <h3>How Functional Dependencies (FDs) work underneath</h3>
+    <p>Your intuition is spot on: an FD <strong>X &rarr; Y</strong> says, <em>“if two rows have the exact same value in column X, they must have the exact same value in column Y.”</em></p>
+    <p>In our test table, whenever two rows share the same symbol in X, we force their Y values to match:</p>
+    <ul class="compact">
+      <li><strong>&alpha; meets &beta;:</strong> &alpha; always wins. Replace &beta; with &alpha;.</li>
+      <li><strong>&beta; meets &beta;:</strong> Both are unknown, so make them the <em>same</em> unknown (pick the smaller row number, e.g., turn &beta;<sub>2,Y</sub> into &beta;<sub>1,Y</sub>).</li>
+    </ul>
+
+    <aside class="callout">
+      <p><strong>The finish line:</strong> If any single row turns into <strong>all &alpha;’s</strong>, that joined row was forced to exist in the original table—no fake rows can ever appear (<strong>Lossless</strong>). If the table gets stuck with no all-&alpha; row, the join can create fake rows (<strong>Lossy</strong>).</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>01 / 07</span></footer>
+  </article>
+
+  <!-- SHEET 2: STANDARD LOSSLESS -->
+  <article class="sheet" id="lossless" aria-labelledby="lossless-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 1</span></div>
+    <header class="hero">
+      <h2 id="lossless-title">A standard lossless 3-way join</h2>
+      <p class="deck">Watch &alpha; values spread across rows like dominoes until one row is completely &alpha;.</p>
+    </header>
+
+    <div class="formula">Relation: R(A, B, C, D) &nbsp;|&nbsp; FDs: A &rarr; B, &nbsp;B &rarr; C, &nbsp;C &rarr; D<br>Decomposition: R<sub>1</sub>(A, B), &nbsp;R<sub>2</sub>(B, C), &nbsp;R<sub>3</sub>(C, D)</div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Start: Fill <span class="sym">&alpha;</span> where the table has the column, <span class="sym">&beta;</span> elsewhere</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr><td class="rowname">R<sub>1</sub>(A, B)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>1,C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(B, C)</td><td class="b">&beta;<sub>2,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>2,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(C, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="b">&beta;<sub>3,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+    </div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Step 1 · Apply B &rarr; C (R<sub>1</sub> and R<sub>2</sub> both have <span class="sym">&alpha;<sub>B</sub></span>)</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr><td class="rowname">R<sub>1</sub>(A, B)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="hit">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(B, C)</td><td class="b">&beta;<sub>2,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>2,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(C, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="b">&beta;<sub>3,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+    </div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Step 2 · Apply C &rarr; D (All 3 rows now have <span class="sym">&alpha;<sub>C</sub></span>)</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr class="win"><td class="rowname">R<sub>1</sub>(A, B)</td><td>&alpha;<sub>A</sub></td><td>&alpha;<sub>B</sub></td><td>&alpha;<sub>C</sub></td><td>&alpha;<sub>D</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(B, C)</td><td class="b">&beta;<sub>2,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="hit">&alpha;<sub>D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(C, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="b">&beta;<sub>3,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+    </div>
+
+    <aside class="callout">
+      <p><strong>Stop early!</strong> Row 1 is now (&alpha;<sub>A</sub>, &alpha;<sub>B</sub>, &alpha;<sub>C</sub>, &alpha;<sub>D</sub>). As soon as <em>one</em> row is all &alpha;’s, you are done: this decomposition is <strong>lossless</strong>.</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>02 / 07</span></footer>
+  </article>
+
+  <!-- SHEET 3: LOSSY EXAMPLE -->
+  <article class="sheet" id="lossy" aria-labelledby="lossy-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 2</span></div>
+    <header class="hero">
+      <h2 id="lossy-title">When the Chase gets stuck: a lossy join</h2>
+      <p class="deck">If no FD can change any cell and no row is all &alpha;’s, the stuck table itself is the counterexample.</p>
+    </header>
+
+    <div class="formula">Relation: R(A, B, C) &nbsp;|&nbsp; FDs: A &rarr; B<br>Decomposition: R<sub>1</sub>(A, B), &nbsp;R<sub>2</sub>(B, C)</div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Start (and already stuck!)</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th></tr>
+        <tr><td class="rowname">R<sub>1</sub>(A, B)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>1,C</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(B, C)</td><td class="b">&beta;<sub>2,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td></tr>
+      </table>
+    </div>
+
+    <p>Check the only FD, <strong>A &rarr; B</strong>: the two rows have <strong>&alpha;<sub>A</sub></strong> and <strong>&beta;<sub>2,A</sub></strong> in column A. They don’t match, so nothing changes. Neither row is all &alpha;’s &rArr; <strong>Lossy</strong>.</p>
+
+    <h3>Why this proves fake rows exist</h3>
+    <p>Read the stuck table as a real 2-row relation <strong>R</strong> by picking concrete values (say &alpha;<sub>A</sub> = a<sub>1</sub>, &beta;<sub>2,A</sub> = a<sub>2</sub>, &alpha;<sub>B</sub> = b<sub>1</sub>, &beta;<sub>1,C</sub> = c<sub>1</sub>, &alpha;<sub>C</sub> = c<sub>2</sub>):</p>
+
+    <div class="split">
+      <section class="card">
+        <h3>Original table R</h3>
+        <p>Row 1: (a<sub>1</sub>, b<sub>1</sub>, c<sub>1</sub>)<br>Row 2: (a<sub>2</sub>, b<sub>1</sub>, c<sub>2</sub>)</p>
+        <p style="color:var(--muted);font-size:.9em">Obeys A &rarr; B because a<sub>1</sub> &ne; a<sub>2</sub>.</p>
+      </section>
+      <section class="card">
+        <h3>Join R<sub>1</sub> &bowtie; R<sub>2</sub></h3>
+        <p>R<sub>1</sub> has (a<sub>1</sub>, b<sub>1</sub>), (a<sub>2</sub>, b<sub>1</sub>).<br>R<sub>2</sub> has (b<sub>1</sub>, c<sub>1</sub>), (b<sub>1</sub>, c<sub>2</sub>).</p>
+        <p style="color:var(--amber);font-size:.9em"><strong>4 rows!</strong> Includes fake (a<sub>1</sub>, b<sub>1</sub>, c<sub>2</sub>).</p>
+      </section>
+    </div>
+
+    <aside class="callout">
+      <p><strong>Takeaway:</strong> The Chase doesn’t just say “lossy.” A stuck tableau literally hands you a valid table R whose join creates the fake all-&alpha; row.</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>03 / 07</span></footer>
+  </article>
+
+  <!-- SHEET 4: LOST FDs (NOT DEPENDENCY PRESERVING) -->
+  <article class="sheet" id="lost-fds" aria-labelledby="lost-fds-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 3</span></div>
+    <header class="hero">
+      <h2 id="lost-fds-title">Lost FDs: do you still use them in the Chase?</h2>
+      <p class="deck"><strong>Yes—always use ALL FDs from the original set F.</strong></p>
+    </header>
+
+    <p>A decomposition is <em>not dependency preserving</em> when an FD spans across two tables (so no single small table can check it alone). That does <strong>not</strong> mean the original table R stopped obeying that FD! Every row in the Chase still comes from a valid original table R, so <strong>every FD in F still applies</strong>.</p>
+
+    <div class="formula">Relation: R(A, B, C, D) &nbsp;|&nbsp; FDs: A &rarr; B, &nbsp;B &rarr; C, &nbsp;B &rarr; D<br>Decomposition: R<sub>1</sub>(A, B), &nbsp;R<sub>2</sub>(B, C), &nbsp;R<sub>3</sub>(A, D)</div>
+    <p style="font-size:.93em;color:var(--muted);margin-top:-4px">Check preservation: R<sub>1</sub> keeps A &rarr; B; R<sub>2</sub> keeps B &rarr; C; R<sub>3</sub> only has A &rarr; D. <strong>B &rarr; D is lost!</strong></p>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Steps 1 &amp; 2 · Using ONLY preserved FDs (A &rarr; B, B &rarr; C)</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr><td class="rowname">R<sub>1</sub>(A, B)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="hit">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(B, C)</td><td class="b">&beta;<sub>2,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>2,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="hit">&alpha;<sub>B</sub></td><td class="hit">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+      <p style="font-size:.88em;color:var(--muted);margin:6px 0 0">A &rarr; B puts &alpha;<sub>B</sub> in R<sub>3</sub>; then B &rarr; C puts &alpha;<sub>C</sub> in R<sub>1</sub> and R<sub>3</sub>. If you stopped here, you would wrongly think it’s lossy!</p>
+    </div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Step 3 · Now apply the LOST FD (B &rarr; D): all 3 rows have <span class="sym">&alpha;<sub>B</sub></span></p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr class="win"><td class="rowname">R<sub>1</sub>(A, B)</td><td>&alpha;<sub>A</sub></td><td>&alpha;<sub>B</sub></td><td>&alpha;<sub>C</sub></td><td>&alpha;<sub>D</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(B, C)</td><td class="b">&beta;<sub>2,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="hit">&alpha;<sub>D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+    </div>
+
+    <aside class="callout">
+      <p><strong>Never skip lost FDs!</strong> Lossless join and dependency preservation are separate questions. You can lose an FD and still have a completely <strong>lossless</strong> join—just like here.</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>04 / 07</span></footer>
+  </article>
+
+  <!-- SHEET 5: BETA-MEETS-BETA TRAP -->
+  <article class="sheet" id="beta-merge" aria-labelledby="beta-merge-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Worked example 4</span></div>
+    <header class="hero">
+      <h2 id="beta-merge-title">The &beta;-meets-&beta; trap</h2>
+      <p class="deck">Two rows don’t need an &alpha; on the right-hand side for an FD to fire. Matching unknowns still merge.</p>
+    </header>
+
+    <div class="formula">Relation: R(A, B, C, D) &nbsp;|&nbsp; FDs: A &rarr; B, &nbsp;B &rarr; C, &nbsp;D &rarr; B<br>Decomposition: R<sub>1</sub>(A, C), &nbsp;R<sub>2</sub>(A, D), &nbsp;R<sub>3</sub>(B, D)</div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Step 1 · Apply A &rarr; B on R<sub>1</sub> and R<sub>2</sub> (both have <span class="sym">&alpha;<sub>A</sub></span>, but both B’s are <span class="sym">&beta;</span>!)</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="merge">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
+        <tr><td class="rowname">R<sub>2</sub>(A, D)</td><td class="a">&alpha;<sub>A</sub></td><td class="merge">&beta;<sub>1,B</sub></td><td class="b">&beta;<sub>2,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+      <p style="font-size:.88em;color:var(--muted);margin:6px 0 0">&beta;<sub>2,B</sub> becomes <strong>&beta;<sub>1,B</sub></strong>. Both rows still don’t know B, but they are now forced to have the <em>same</em> B.</p>
+    </div>
+
+    <div class="tableau-wrap">
+      <p class="step-label">Step 2 · Apply B &rarr; C (R<sub>1</sub> and R<sub>2</sub> share <span class="sym">&beta;<sub>1,B</sub></span>) &amp; then D &rarr; B (R<sub>2</sub>, R<sub>3</sub> share <span class="sym">&alpha;<sub>D</sub></span>)</p>
+      <table class="chase">
+        <tr><th>Table</th><th>A</th><th>B</th><th>C</th><th>D</th></tr>
+        <tr><td class="rowname">R<sub>1</sub>(A, C)</td><td class="a">&alpha;<sub>A</sub></td><td class="b">&beta;<sub>1,B</sub></td><td class="a">&alpha;<sub>C</sub></td><td class="b">&beta;<sub>1,D</sub></td></tr>
+        <tr class="win"><td class="rowname">R<sub>2</sub>(A, D)</td><td>&alpha;<sub>A</sub></td><td>&alpha;<sub>B</sub></td><td>&alpha;<sub>C</sub></td><td>&alpha;<sub>D</sub></td></tr>
+        <tr><td class="rowname">R<sub>3</sub>(B, D)</td><td class="b">&beta;<sub>3,A</sub></td><td class="a">&alpha;<sub>B</sub></td><td class="b">&beta;<sub>3,C</sub></td><td class="a">&alpha;<sub>D</sub></td></tr>
+      </table>
+    </div>
+
+    <aside class="callout">
+      <p><strong>Why Step 1 mattered:</strong> Because &beta;<sub>1,B</sub> and &beta;<sub>2,B</sub> merged, <strong>B &rarr; C</strong> could copy &alpha;<sub>C</sub> into R<sub>2</sub>. Then <strong>D &rarr; B</strong> turned &beta;<sub>1,B</sub> into &alpha;<sub>B</sub>, making Row 2 all &alpha;’s (<strong>Lossless</strong>).</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>05 / 07</span></footer>
+  </article>
+
+  <!-- SHEET 6: EXAM CHECKLIST -->
+  <article class="sheet" id="checklist" aria-labelledby="checklist-title">
+    <div class="strap"><span>DBMS / Concept Byte 02</span><span>Quick reference</span></div>
+    <header class="hero">
+      <h2 id="checklist-title">Your exam checklist</h2>
+      <p class="deck">Pick the fastest valid test, then follow the three rules without second-guessing.</p>
+    </header>
+
+    <div class="split">
+      <section class="card">
+        <h3><span class="badge">2 tables</span> Use the fast shortcut</h3>
+        <p>Find the common columns <strong>X = R<sub>1</sub> &cap; R<sub>2</sub></strong>. Compute <strong>X<sup>+</sup></strong> using all FDs in F.</p>
+        <p>If X<sup>+</sup> covers all of R<sub>1</sub> <em>or</em> all of R<sub>2</sub>, it’s lossless. Otherwise, lossy.</p>
+      </section>
+      <section class="card">
+        <h3><span class="badge">3+ tables</span> Use the Chase</h3>
+        <p>The 2-table shortcut does <strong>not</strong> work directly on 3 or more tables at once.</p>
+        <p>Build the Chase tableau and apply FDs until a row is all &alpha;’s or nothing changes.</p>
+      </section>
+    </div>
+
+    <h3>Three golden rules</h3>
+    <ol class="compact">
+      <li><strong>Use every FD in F:</strong> Even if an FD is <em>not</em> preserved inside any single decomposed table, you still use it in the Chase.</li>
+      <li><strong>&alpha; beats &beta;:</strong> Whenever a column matches on the left-hand side of X &rarr; Y, replace any &beta; on the right-hand side with &alpha;.</li>
+      <li><strong>&beta; meets &beta; still merges:</strong> If both rows have &beta;’s on the right-hand side, rewrite both to the same &beta; (smaller row index wins).</li>
+    </ol>
+
+    <aside class="callout">
+      <p><strong>Speed tip:</strong> Stop the instant <em>any one row</em> becomes all &alpha;’s. You never need to fill the remaining rows.</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>06 / 07</span></footer>
+  </article>
+
+  <!-- SHEET 7: PRACTICE -->
+  <section class="sheet" id="practice" aria-labelledby="practice-title">
+    <div class="strap"><span>DBMS / Practice</span><span>Previous-year questions</span></div>
+    <header class="hero">
+      <h2 id="practice-title">Try these with the Chase table</h2>
+      <p class="deck">Two verified multi-table GATE PYQs. Draw the tableau and write your conclusion before checking any solution.</p>
+    </header>
+
+    <section class="question">
+      <h3>01 / Lossless and dependency preservation (3-way)</h3>
+      <div class="qmeta">GATE IT 2008 · MCQ · 2 marks · <a href="https://gateoverflow.in/3425">Question archive</a></div>
+      <p>Let <strong>R(A, B, C, D)</strong> be a relational schema with functional dependencies <strong>A &rarr; B</strong>, <strong>B &rarr; C</strong>, <strong>C &rarr; D</strong>, and <strong>D &rarr; B</strong>. The decomposition of R into <strong>(A, B)</strong>, <strong>(B, C)</strong>, and <strong>(B, D)</strong>:</p>
+      <div class="opts">
+        <span>A. gives a lossless join, and is dependency preserving</span>
+        <span>B. gives a lossless join, and is not dependency preserving</span>
+        <span>C. does not give a lossless join, and is dependency preserving</span>
+        <span>D. does not give a lossless join, and is not dependency preserving</span>
+      </div>
+      <div class="answer">Your answer and Chase trace:</div>
+    </section>
+
+    <section class="question">
+      <h3>02 / Comparing two 4-way decompositions</h3>
+      <div class="qmeta">GATE CSE 2021 · Set 1 · MCQ · 2 marks · <a href="https://gateoverflow.in/357439">Question archive</a></div>
+      <p>Consider the relation <strong>R(P, Q, S, T, X, Y, Z, W)</strong> with functional dependencies <strong>PQ &rarr; X</strong>, <strong>P &rarr; YX</strong>, <strong>Q &rarr; Y</strong>, and <strong>Y &rarr; ZW</strong>. Consider two decompositions:</p>
+      <p style="font-size:.93em"><strong>D<sub>1</sub>:</strong> {(P, Q, S, T), (P, T, X), (Q, Y), (Y, Z, W)}<br>
+      <strong>D<sub>2</sub>:</strong> {(P, Q, S), (T, X), (Q, Y), (Y, Z, W)}</p>
+      <div class="opts">
+        <span>A. D<sub>1</sub> is lossless, D<sub>2</sub> is lossy</span>
+        <span>B. D<sub>1</sub> is lossy, D<sub>2</sub> is lossless</span>
+        <span>C. Both D<sub>1</sub> and D<sub>2</sub> are lossless</span>
+        <span>D. Both D<sub>1</sub> and D<sub>2</sub> are lossy</span>
+      </div>
+      <div class="answer">Your answer and Chase trace:</div>
+    </section>
+
+    <aside class="callout">
+      <p><strong>Solutions pending.</strong> Try both using the Chase table, then share your working for review.</p>
+    </aside>
+    <footer><span>GATE 2027 · DBMS / Chase Algorithm</span><span>07 / 07</span></footer>
+  </section>
+
+</main>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>

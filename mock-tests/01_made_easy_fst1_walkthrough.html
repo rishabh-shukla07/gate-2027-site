@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made Easy GATE 2027 FST-1 · Technical Q15–Q55 Walkthrough</title>
+<style>
+  :root{
+    --ink:#172b40; --muted:#4a6073; --line:#d0dde5; --paper:#fff;
+    --teal:#00695f; --mint:#eaf7f2; --mist:#f4f8fb;
+    --amber:#9a4818; --peach:#fff3e8;
+    --red:#a61b1b; --rose:#fdecec;
+    --blue:#235d85; --sky:#edf5fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e6edf1;color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif}
+  nav{max-width:56rem;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:.82rem}
+  nav strong{margin-right:auto}
+  a{color:var(--teal);text-underline-offset:3px}
+  main{max-width:56rem;margin:0 auto 48px;padding:0 14px}
+
+  .qpage{
+    background:var(--paper);
+    padding:34px 40px 28px;
+    margin:0 0 26px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px #172b400a;
+  }
+  .strap{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+    border-top:5px solid var(--teal);padding-top:11px;margin-bottom:14px;
+    color:var(--muted);font-size:.74em;letter-spacing:.07em;font-weight:700;text-transform:uppercase
+  }
+  .strap span:first-child{color:var(--teal)}
+  .qhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h1{margin:0;color:var(--ink);font:700 2.05rem/1.12 Georgia,serif;letter-spacing:-.025em}
+  h2{margin:0;color:var(--ink);font:700 1.45rem/1.2 Georgia,serif;letter-spacing:-.02em}
+  h3{font-size:1.03em;margin:18px 0 8px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:4px}
+  .deck{margin:.5em 0 0;color:var(--muted);font-size:1.04em}
+  p{margin:8px 0}
+  ul,ol{margin:6px 0;padding-left:1.4em}
+  li{margin:5px 0}
+  code,pre{font-family:Consolas,'Courier New',monospace;font-size:.9em}
+  code{background:var(--mist);padding:1px 5px;border-radius:4px;border:1px solid #dce6ec}
+  pre{background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:11px 14px;overflow-x:auto;margin:8px 0;line-height:1.42}
+
+  .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .badge{font-size:.73em;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .b-wrong{background:var(--rose);color:var(--red);border:1px solid #f5c2c2}
+  .b-skip{background:var(--peach);color:var(--amber);border:1px solid #f3cfb2}
+  .b-meta{background:var(--sky);color:var(--blue);border:1px solid #c5dcf0}
+  .b-bug{background:#fff3cd;color:#7a5200;border:1px solid #f0d78c}
+
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+  .stat{border:1px solid var(--line);border-radius:8px;padding:11px 13px;background:var(--mist)}
+  .stat .k{font-size:.73em;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  .stat .v{font-size:1.25em;font-weight:800;color:var(--ink);margin-top:3px}
+
+  .qbox{
+    border:1px solid #c6d5df;border-radius:9px;padding:14px 16px;
+    background:#fafcfe;margin:10px 0 14px;
+  }
+  .qbox-label{font-size:.72em;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  .qimg{
+    display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:left top;
+    border-radius:6px;background:#fff;
+  }
+  .opts{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0 2px;font-size:.95em}
+  .opts.two-col{grid-template-columns:1fr 1fr}
+  .opt{padding:6px 10px;border-radius:6px;background:#fff;border:1px solid #dce6ec}
+  .opt.key{background:var(--mint);border-color:#9dd6c4;font-weight:600}
+  .opt.user-bad{background:var(--rose);border-color:#f2bcbc}
+
+  .ansbar{
+    display:flex;gap:18px;flex-wrap:wrap;
+    background:var(--mist);border:1px solid var(--line);border-radius:8px;
+    padding:8px 14px;margin:0 0 14px;font-size:.93em
+  }
+  .callout{border-left:4px solid var(--teal);background:var(--mint);padding:10px 14px;margin:14px 0 6px;border-radius:0 7px 7px 0;break-inside:avoid}
+  .callout.warn{border-left-color:var(--amber);background:var(--peach)}
+  .callout.bug{border-left-color:#b8860b;background:#fff8e1}
+  .callout p{margin:3px 0}
+
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.89em;break-inside:avoid}
+  th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--mist);font-weight:700}
+
+  .hash-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin:10px 0;text-align:center;font-family:Consolas,monospace;font-size:.88em;break-inside:avoid}
+  .hash-cell{border:1px solid var(--line);border-radius:6px;padding:5px 2px;background:var(--mist)}
+  .hash-cell .idx{font-size:.75em;color:var(--muted);border-bottom:1px solid var(--line);margin-bottom:3px}
+  .hash-cell .val{font-weight:700}
+
+  .qfoot{
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);padding-top:9px;margin-top:20px;
+    color:var(--muted);font-size:.74em;letter-spacing:.06em;font-weight:700;text-transform:uppercase
+  }
+
+  @media screen and (max-width:650px){
+    .qpage{padding:20px 16px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.two-col{grid-template-columns:1fr}
+  }
+  @page{size:A4;margin:13mm 15mm 12mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:10.8pt;line-height:1.48}
+    nav{display:none}
+    main{max-width:none;margin:0;padding:0}
+    .qpage{
+      margin:0;padding:0;border:0;box-shadow:none;border-radius:0;
+      break-after:page;
+    }
+    .qpage:last-child{break-after:auto}
+    h1{font-size:22pt}
+    h2{font-size:15pt}
+    .qimg{max-height:300px}
+    .qbox{padding:11px 13px;margin:8px 0 11px}
+    .qfoot{margin-top:14px}
+  }
+</style>
+</head>
+<body>
+<nav aria-label="Contents">
+  <strong>GATE 2027 · Made Easy FST-1</strong>
+  <a href="#summary">Summary</a>
+  <a href="#q15">Q15</a><a href="#q22">Q22</a><a href="#q23">Q23</a><a href="#q25">Q25</a>
+  <a href="#q30">Q30</a><a href="#q31">Q31</a><a href="#q32">Q32</a><a href="#q38">Q38</a>
+  <a href="#q39">Q39</a><a href="#q40">Q40</a><a href="#q41">Q41</a><a href="#q42">Q42</a>
+  <a href="#q47">Q47</a><a href="#q48">Q48</a><a href="#q51">Q51</a><a href="#q53">Q53</a>
+  <a href="#q54">Q54</a><a href="#q55">Q55</a>
+</nav>
+
+<main>
+  <!-- PAGE 1: SUMMARY -->
+  <article class="qpage" id="summary">
+    <div class="strap"><span>Made Easy · Full Syllabus Test 1 (Basic Level)</span><span>Technical Q15–Q55 Walkthrough</span></div>
+    <h1>Wrong &amp; Skipped Question Review</h1>
+    <p class="deck">One question per page, with original Made Easy diagrams/formatting preserved, independently verified line-by-line solutions, and mistake diagnoses for all <strong>18 wrong or skipped questions</strong> from Technical Q15 to Q55.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="k">Overall Score</div><div class="v">51.69 / 100</div></div>
+      <div class="stat"><div class="k">Rank &amp; %ile</div><div class="v">75 / 524 (85.7%)</div></div>
+      <div class="stat"><div class="k">Technical (Q1–55)</div><div class="v">45.01 / 85</div></div>
+      <div class="stat"><div class="k">Q15–Q55 Scope</div><div class="v">11 Wrong · 7 Skipped</div></div>
+    </div>
+
+    <h3>Question Index</h3>
+    <table>
+      <thead>
+        <tr><th>Tech</th><th>Overall</th><th>Topic</th><th>Type</th><th>Status</th><th>Yours</th><th>Key</th><th>Core Takeaway</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="#q15">Q15</a></td><td>Q25</td><td>C Pointers &amp; <code>malloc</code></td><td>MSQ · 1m</td><td>Wrong</td><td>C, D</td><td><strong>A, D</strong></td><td><code>char (*a)[]</code> is valid; <em>Made Easy key/sol conflict</em></td></tr>
+        <tr><td><a href="#q22">Q22</a></td><td>Q32</td><td>Algorithms (LCS)</td><td>NAT · 1m</td><td>Wrong</td><td>2</td><td><strong>4</strong></td><td>Subsequence (<code>ADEH</code>=4) vs Substring (<code>DE</code>=2)</td></tr>
+        <tr><td><a href="#q23">Q23</a></td><td>Q33</td><td>Digital Logic (Circuits)</td><td>NAT · 1m</td><td>Skipped</td><td>—</td><td><strong>2</strong></td><td>De Morgan bubble-pushing / 4-row truth table</td></tr>
+        <tr><td><a href="#q25">Q25</a></td><td>Q35</td><td>COA (Cache CPI)</td><td>NAT · 1m</td><td>Wrong</td><td>4.2</td><td><strong>3.8</strong></td><td>Arithmetic slip (+0.4) in D-cache stall term</td></tr>
+        <tr><td><a href="#q30">Q30</a></td><td>Q40</td><td>Discrete Math (Logic)</td><td>MCQ · 2m</td><td>Skipped</td><td>—</td><td><strong>B</strong></td><td>Falsifying assignment solves in &lt;20s</td></tr>
+        <tr><td><a href="#q31">Q31</a></td><td>Q41</td><td>Probability (Counting)</td><td>MCQ · 2m</td><td>Skipped</td><td>—</td><td><strong>A</strong></td><td>Symmetric ordered-pair count: <code>30/121</code></td></tr>
+        <tr><td><a href="#q32">Q32</a></td><td>Q42</td><td>TOC (Closure)</td><td>MCQ · 2m</td><td>Wrong</td><td>C</td><td><strong>B</strong></td><td>DCFL &amp; REC closed under complement; RE is not</td></tr>
+        <tr><td><a href="#q38">Q38</a></td><td>Q48</td><td>Compilers (LR Parsing)</td><td>MSQ · 2m</td><td>Wrong</td><td>B, D</td><td><strong>A, B, C</strong></td><td>Viable prefixes are regular (D true); <em>typo in C</em></td></tr>
+        <tr><td><a href="#q39">Q39</a></td><td>Q49</td><td>COA (Addressing)</td><td>MSQ · 2m</td><td>Wrong</td><td>B, D</td><td><strong>A, B</strong></td><td>Swapped Direct (400) with Register Indirect (200)</td></tr>
+        <tr><td><a href="#q40">Q40</a></td><td>Q50</td><td>Discrete Math (Relations)</td><td>MSQ · 2m</td><td>Skipped</td><td>—</td><td><strong>A, B, D</strong></td><td>Irreflexive + Transitive ⇒ Asymmetric</td></tr>
+        <tr><td><a href="#q41">Q41</a></td><td>Q51</td><td>Digital Logic (Circuit)</td><td>MSQ · 2m</td><td>Wrong</td><td>C</td><td><strong>C, D</strong></td><td>Found SOP (C) but stopped before checking POS (D)</td></tr>
+        <tr><td><a href="#q42">Q42</a></td><td>Q52</td><td>CN (IPv4 Fragmentation)</td><td>MSQ · 2m</td><td>Skipped</td><td>—</td><td><strong>B, C</strong></td><td>8 fragments, last 1490B, offset 1295, HLEN=5</td></tr>
+        <tr><td><a href="#q47">Q47</a></td><td>Q57</td><td>COA (DMA Modes)</td><td>MSQ · 2m</td><td>Wrong</td><td>A, B</td><td><strong>B, C, D</strong></td><td>No transfer before HLDA; Burst ≡ Block mode</td></tr>
+        <tr><td><a href="#q48">Q48</a></td><td>Q58</td><td>Linear Algebra (Eigen)</td><td>NAT · 2m</td><td>Skipped</td><td>—</td><td><strong>2</strong></td><td>Distinct eigenvalues ⇒ diagonalizable (not diagonal)</td></tr>
+        <tr><td><a href="#q51">Q51</a></td><td>Q61</td><td>DS (Linear Probing)</td><td>NAT · 2m</td><td>Wrong</td><td>12</td><td><strong>11</strong></td><td>Off-by-one collision count on probe chain</td></tr>
+        <tr><td><a href="#q53">Q53</a></td><td>Q63</td><td>C Programming (Trace)</td><td>NAT · 2m</td><td>Skipped</td><td>—</td><td><strong>84</strong></td><td>6-iteration Horner's-rule loop</td></tr>
+        <tr><td><a href="#q54">Q54</a></td><td>Q64</td><td>CN (Stop-and-Wait)</td><td>NAT · 2m</td><td>Wrong</td><td>0.000266</td><td><strong>0.027</strong></td><td><em>Made Easy omitted "%" unit</em>; raw fraction was right</td></tr>
+        <tr><td><a href="#q55">Q55</a></td><td>Q65</td><td>Compilers (CLR(1) DFA)</td><td>NAT · 2m</td><td>Wrong</td><td>14</td><td><strong>16</strong></td><td>9 LR(0) cores; 7 split by lookahead ⇒ <code>2 + 2×7 = 16</code></td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>4 High-Leverage Patterns:</strong> (1) <strong>MSQ completeness</strong> (Q15, Q38, Q41, Q47) — never stop after finding one matching option. (2) <strong>Time-sink bailout</strong> — Q41 (11m), Q25 (7.5m), Q55 (7m) starved you of time for 6 easy skips. (3) <strong>Definition precision</strong> — subsequence vs substring, DCFL vs CFL, diagonal vs diagonalizable. (4) <strong>Trace discipline</strong> — count occupied probes only (Q51) and split LR(0) cores systematically (Q55).</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Page 1 · Summary</span></div>
+  </article>
+
+  <!-- Q15 -->
+  <article class="qpage" id="q15">
+    <div class="strap"><span>Technical Q15 (Overall Q25) · C Pointers &amp; malloc</span><span>1 / 18</span></div>
+    <div class="qhead">
+      <h2>C Function Pointer Declarations &amp; <code>malloc()</code></h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 1 Mark</span>
+        <span class="badge b-wrong">Wrong (0) · 139s</span>
+        <span class="badge b-bug">Key vs Sol Conflict</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Which of the following statements (or) expressions is/are correct?</p>
+      <div class="opts">
+        <div class="opt key">A. <code>int * (*p) (char (*a) [ ] );</code></div>
+        <div class="opt">B. <code>int * (*p) (* char (*a) [ ] ));</code></div>
+        <div class="opt user-bad">C. <code>malloc( ) always by default returns void pointer when memory is allocated</code></div>
+        <div class="opt key">D. <code>type casting is usually not required when memory allocated by using malloc( )</code></div>
+      </div>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> C, D</span>
+      <span><strong>Official Key:</strong> A, D</span>
+      <span><strong>Official Solution Text:</strong> Says "(a) and (c)"</span>
+    </div>
+
+    <div class="callout bug">
+      <p><strong>Made Easy Bug Audit:</strong> The portal key is <strong>A, D</strong>, but Made Easy's written solution says <strong>"(a) and (c)"</strong>. Under ISO C (with <code>&lt;stdlib.h&gt;</code>), A and D are unambiguously true; C is only debatable under legacy C89 implicit-<code>int</code> if <code>&lt;stdlib.h&gt;</code> is omitted.</p>
+    </div>
+
+    <h3>Line-by-Line Verified Solution</h3>
+    <ol>
+      <li><strong>Option A — TRUE</strong> (verified with <code>pycparser</code> C99 parser): Apply the spiral rule from <code>p</code>:
+        <ul>
+          <li><code>(*p)</code> → <code>p</code> is a pointer.</li>
+          <li><code>(*p)( ... )</code> → to a function.</li>
+          <li><code>char (*a)[]</code> → taking one argument <code>a</code>, a <strong>pointer to an unsized (incomplete) array of <code>char</code></strong>. (Unlike <code>char a[][]</code> which is illegal, <code>char (*a)[]</code> is valid ISO C.)</li>
+          <li><code>int *</code> → returning a pointer to <code>int</code>.</li>
+        </ul>
+      </li>
+      <li><strong>Option B — FALSE:</strong> Two syntax errors: stray <code>*</code> before <code>char</code> inside the parameter list (<code>(* char ...)</code>), and unbalanced parentheses (3 <code>(</code> vs 4 <code>)</code>).</li>
+      <li><strong>Option C — Contested / Not in Key:</strong> With <code>&lt;stdlib.h&gt;</code>, <code>malloc</code> returns <code>void *</code>. Without <code>&lt;stdlib.h&gt;</code> in C89, undeclared functions default to returning <code>int</code>.</li>
+      <li><strong>Option D — TRUE:</strong> In C, <code>void *</code> converts implicitly to any object pointer type (<code>int *p = malloc(sizeof *p);</code>), so no cast is needed (only C++ requires a cast).</li>
+    </ol>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> You skipped <strong>A</strong> because <code>char (*a)[]</code> looks like illegal <code>char a[][]</code>. Remember: an <em>array</em> of incomplete type is illegal, but a <em>pointer</em> to an incomplete array <code>(*a)[]</code> is completely legal C.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q15</span></div>
+  </article>
+
+  <!-- Q22 -->
+  <article class="qpage" id="q22">
+    <div class="strap"><span>Technical Q22 (Overall Q32) · Dynamic Programming</span><span>2 / 18</span></div>
+    <div class="qhead">
+      <h2>Longest Common Subsequence (LCS)</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 1 Mark</span>
+        <span class="badge b-wrong">Wrong (0) · 89s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Given are 2 sequence X and Y respectively as <code>X = "ABCDEGH"</code> and <code>Y = "ADEFHR"</code>. The length of the longest common sequence present in both X and Y will be ________.</p>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> 2</span>
+      <span><strong>Verified Key:</strong> 4</span>
+    </div>
+
+    <h3>Line-by-Line Solution &amp; DP Table</h3>
+    <p>For <strong>Longest Common Subsequence</strong>, gaps are allowed as long as relative order is preserved:</p>
+    <ul>
+      <li>If <code>X[i-1] == Y[j-1]</code>: <code>dp[i][j] = dp[i-1][j-1] + 1</code></li>
+      <li>Else: <code>dp[i][j] = max(dp[i-1][j], dp[i][j-1])</code></li>
+    </ul>
+<pre>       A  D  E  F  H  R
+  | 0  0  0  0  0  0  0
+A | 0  1  1  1  1  1  1
+B | 0  1  1  1  1  1  1
+C | 0  1  1  1  1  1  1
+D | 0  1  2  2  2  2  2
+E | 0  1  2  3  3  3  3
+G | 0  1  2  3  3  3  3
+H | 0  1  2  3  3  4  4</pre>
+    <p>Backtracking from <code>dp[7][6] = 4</code> yields the LCS <strong><code>"ADEH"</code></strong> (indices <code>0, 3, 4, 6</code> in X and <code>0, 1, 2, 4</code> in Y).</p>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> You entered <strong>2</strong>, which is the <strong>Longest Common Substring</strong> (contiguous block <code>"DE"</code>). Never reset DP cells to <code>0</code> on mismatch unless the problem explicitly says <em>substring</em>.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q22</span></div>
+  </article>
+
+  <!-- Q23 -->
+  <article class="qpage" id="q23">
+    <div class="strap"><span>Technical Q23 (Overall Q33) · Digital Logic</span><span>3 / 18</span></div>
+    <div class="qhead">
+      <h2>Equivalent 2-Level Logic Circuits</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 1 Mark</span>
+        <span class="badge b-skip">Skipped · 14s</span>
+        <span class="badge b-bug">Diagram Quality Note</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q23.png" alt="Tech Q23 Logic Circuits X, A, B, C">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Official Key:</strong> 2</span>
+    </div>
+
+    <div class="callout bug">
+      <p><strong>Diagram Audit:</strong> Made Easy's printed schematic in Q23 has sloppy/inconsistent gate symbols and wire dots compared to its own official solution text (which states <em>"Circuit A and Circuit C similar to Circuit X"</em>, treating X, A, C as XNOR and B as XOR). Below is the intended boolean derivation.</p>
+    </div>
+
+    <h3>Line-by-Line Intended Solution (De Morgan + Truth Table)</h3>
+    <ul>
+      <li><strong>Circuit X (XNOR):</strong> <code>((A + B')' + (A' + B)')' = (A'B + AB')' = (A ⊕ B)' = <strong>A ⊙ B</strong></code>.</li>
+      <li><strong>Circuit A (XNOR):</strong> <code>(A + B)' + (A' + B')' = A'B' + AB = <strong>A ⊙ B</strong></code> → <strong>Matches X</strong>.</li>
+      <li><strong>Circuit B (XOR):</strong> <code>((A + B)' + (A' + B')')' = (A'B' + AB)' = <strong>A ⊕ B</strong></code> → Does not match.</li>
+      <li><strong>Circuit C (XNOR):</strong> <code>(AB')' · (A'B)' = (A' + B)(A + B') = A'B' + AB = <strong>A ⊙ B</strong></code> → <strong>Matches X</strong>.</li>
+    </ul>
+    <table>
+      <thead><tr><th>A</th><th>B</th><th>X (XNOR)</th><th>A (XNOR)</th><th>B (XOR)</th><th>C (XNOR)</th></tr></thead>
+      <tbody>
+        <tr><td>0</td><td>0</td><td><strong>1</strong></td><td><strong>1</strong></td><td>0</td><td><strong>1</strong></td></tr>
+        <tr><td>0</td><td>1</td><td><strong>0</strong></td><td><strong>0</strong></td><td>1</td><td><strong>0</strong></td></tr>
+        <tr><td>1</td><td>0</td><td><strong>0</strong></td><td><strong>0</strong></td><td>1</td><td><strong>0</strong></td></tr>
+        <tr><td>1</td><td>1</td><td><strong>1</strong></td><td><strong>1</strong></td><td>0</td><td><strong>1</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>Why Skipped &amp; Tip:</strong> Multi-gate diagrams look intimidating, but with only 2 variables (<code>A, B</code>), pushing bubbles via De Morgan's or filling a 4-row truth table takes &lt;30s.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q23</span></div>
+  </article>
+
+  <!-- Q25 -->
+  <article class="qpage" id="q25">
+    <div class="strap"><span>Technical Q25 (Overall Q35) · Computer Organization</span><span>4 / 18</span></div>
+    <div class="qhead">
+      <h2>Cache Miss Stalls &amp; Total CPI</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 1 Mark</span>
+        <span class="badge b-wrong">Wrong (0) · 445s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A processor has a base CPI of 1.6 cycles. The instruction cache miss rate is 10% and the data cache miss rate is 4%. On average, 25% of instructions are load/store instructions, and each load/store instruction performs one data memory access. The miss penalty is 20 cycles. Find the total CPI ________?</p>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> 4.2</span>
+      <span><strong>Verified Key:</strong> 3.8</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ol>
+      <li><strong>Formula:</strong>
+        <br><code>Total CPI = Base CPI + I-cache stall/instr + D-cache stall/instr</code></li>
+      <li><strong>Base CPI:</strong> <code>1.6</code> cycles/instruction.</li>
+      <li><strong>I-cache stall per instruction:</strong> Every instruction is fetched once (<code>1.0</code> access/instr):
+        <br><code>1.0 × 0.10 × 20 = 2.0</code> cycles/instruction.</li>
+      <li><strong>D-cache stall per instruction:</strong> Only 25% (<code>0.25</code>) of instructions are load/store (1 data access each):
+        <br><code>0.25 × 0.04 × 20 = 0.01 × 20 = 0.2</code> cycles/instruction.</li>
+      <li><strong>Sum:</strong> <code>1.6 + 2.0 + 0.2 = <strong>3.8</strong></code>.</li>
+    </ol>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> You got <code>4.2</code> (+0.4 off) and spent <code>445s</code> (~7.5 min). Always compute <code>25% × 4% = 1% = 0.01</code> first, then multiply by <code>20</code> to get <code>0.2</code> cleanly.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q25</span></div>
+  </article>
+
+  <!-- Q30 -->
+  <article class="qpage" id="q30">
+    <div class="strap"><span>Technical Q30 (Overall Q40) · Discrete Mathematics</span><span>5 / 18</span></div>
+    <div class="qhead">
+      <h2>Propositional Logic Tautology</h2>
+      <div class="badges">
+        <span class="badge b-meta">MCQ · 2 Marks</span>
+        <span class="badge b-skip">Skipped · 4s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q30.png" alt="Tech Q30 Tautology">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Verified Key:</strong> B</span>
+    </div>
+
+    <h3>Line-by-Line Solution (Falsification Method)</h3>
+    <ul>
+      <li><strong>Option A — Not a tautology:</strong> Force consequent <code>¬q = F</code> (so <code>q = T</code>). Pick <code>p = F</code>: then <code>¬p = T</code> and <code>p → q = (F → T) = T</code>, so LHS is <code>T</code> and implication is <code>T → F = F</code>.</li>
+      <li><strong>Option B — Tautology:</strong>
+        <br><code>¬(p → q) → ¬q ≡ ¬(¬p ∨ q) → ¬q ≡ (p ∧ ¬q) → ¬q</code>.
+        <br>Whenever <code>p ∧ ¬q</code> is true, <code>¬q</code> must be true, so <code>T → F</code> can never occur. Algebraically: <code>¬(p ∧ ¬q) ∨ ¬q ≡ ¬p ∨ q ∨ ¬q ≡ ¬p ∨ T ≡ T</code>.</li>
+      <li><strong>Option C — Not a tautology:</strong> <code>r</code> does not appear in the antecedent. Set <code>r = T</code> (so <code>¬r = F</code>) and <code>p = F, q = T</code>: then <code>¬p ∧ q = T</code> and <code>q → (p → q) = T</code>, giving <code>T → F = F</code>.</li>
+    </ul>
+
+    <div class="callout warn">
+      <p><strong>Why Skipped &amp; Tip:</strong> Never build full truth tables for tautology MCQs. Force the RHS of <code>→</code> to <code>F</code> and test if the LHS can be made <code>T</code>—it eliminates A and C in under 20 seconds.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q30</span></div>
+  </article>
+
+  <!-- Q31 -->
+  <article class="qpage" id="q31">
+    <div class="strap"><span>Technical Q31 (Overall Q41) · Probability</span><span>6 / 18</span></div>
+    <div class="qhead">
+      <h2>Ordered-Pair Difference Probability</h2>
+      <div class="badges">
+        <span class="badge b-meta">MCQ · 2 Marks</span>
+        <span class="badge b-skip">Skipped · 15s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q31.png" alt="Tech Q31 Probability">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Verified Key:</strong> A (30/121)</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ol>
+      <li><strong>Sample space size:</strong> <code>S = {0, 1, ..., 10}</code> has <code>11</code> elements, so total ordered pairs <code>(x, y) ∈ S × S</code> = <code>11 × 11 = 121</code>.</li>
+      <li><strong>Count <code>y - x &gt; 5</code> (where <code>y &gt; x</code>):</strong>
+        <ul>
+          <li><code>x = 0</code>: <code>y ∈ {6, 7, 8, 9, 10}</code> → 5 pairs</li>
+          <li><code>x = 1</code>: <code>y ∈ {7, 8, 9, 10}</code> → 4 pairs</li>
+          <li><code>x = 2</code>: <code>y ∈ {8, 9, 10}</code> → 3 pairs</li>
+          <li><code>x = 3</code>: <code>y ∈ {9, 10}</code> → 2 pairs</li>
+          <li><code>x = 4</code>: <code>y ∈ {10}</code> → 1 pair</li>
+        </ul>
+      </li>
+      <li><strong>Symmetry for <code>x - y &gt; 5</code>:</strong> Same 15 pairs with <code>x, y</code> swapped. Total favorable = <code>2 × (5 + 4 + 3 + 2 + 1) = 30</code>.</li>
+      <li><strong>Probability:</strong> <code>30 / 121</code> (<strong>Option A</strong>).</li>
+    </ol>
+
+    <div class="callout warn">
+      <p><strong>Shortcut:</strong> For <code>S = {0, ..., n}</code> and <code>|x - y| &gt; k</code>, the count is always <code>(n - k)(n - k + 1) = (10 - 5)(10 - 5 + 1) = 30</code>.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q31</span></div>
+  </article>
+
+  <!-- Q32 -->
+  <article class="qpage" id="q32">
+    <div class="strap"><span>Technical Q32 (Overall Q42) · Theory of Computation</span><span>7 / 18</span></div>
+    <div class="qhead">
+      <h2>Closure Under Complementation &amp; Decidability</h2>
+      <div class="badges">
+        <span class="badge b-meta">MCQ · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (-0.66) · 115s</span>
+        <span class="badge b-bug">Sloppy Phrasing</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q32.png" alt="Tech Q32 Closure under complement">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> C (2, 3, 4)</span>
+      <span><strong>Verified Key:</strong> B (1, 2, 4)</span>
+    </div>
+
+    <div class="callout bug">
+      <p><strong>Phrasing Note:</strong> Asking "Which problems are decidable?" for closure properties is sloppy, but under <em>both</em> interpretations (closure under complement, OR "given L ∈ C, is L̄ ∈ C decidable?"), P₁, P₂, P₄ are Yes/Decidable and P₃ is No/Undecidable (by Rice's theorem, since <code>L ∈ RE ∧ L̄ ∈ RE ⇔ L ∈ REC</code>).</p>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ul>
+      <li><strong>P₁ (DCFL) — True:</strong> Convert a DPDA for L to a total DPDA (halts on all inputs) and flip accepting/non-accepting states → L̄ is DCFL. <em>(Contrast: general CFL is NOT closed.)</em></li>
+      <li><strong>P₂ (CSL) — True:</strong> By the <strong>Immerman–Szelepcsényi Theorem</strong>, <code>NSPACE(s(n)) = co-NSPACE(s(n))</code>, so CSL (<code>NSPACE(n)</code>) is closed under complement.</li>
+      <li><strong>P₃ (RE) — False:</strong> <code>HALT_TM ∈ RE</code>, but <code>¬HALT_TM ∉ RE</code> (otherwise halting would be recursive/decidable).</li>
+      <li><strong>P₄ (REC) — True:</strong> Swap accept and reject states of the decider TM for L → L̄ is REC.</li>
+    </ul>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> Two classic swaps at once: you excluded <strong>DCFL</strong> (confusing with CFL) and included <strong>RE</strong> (confusing with REC). Lock in: <code>REG ✓ | DCFL ✓ | CFL ✗ | CSL ✓ | REC ✓ | RE ✗</code>.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q32</span></div>
+  </article>
+
+  <!-- Q38 -->
+  <article class="qpage" id="q38">
+    <div class="strap"><span>Technical Q38 (Overall Q48) · Compiler Design</span><span>8 / 18</span></div>
+    <div class="qhead">
+      <h2>Top-Down vs Bottom-Up &amp; LR Conflicts</h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 167s</span>
+        <span class="badge b-bug">Typo in Option C</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Consider the following statements: Which of the given statement is/are <strong>false</strong>.</p>
+      <div class="opts">
+        <div class="opt key">A. A top-down parser traces a rightmost derivation in reverse order.</div>
+        <div class="opt key">B. If RR conflict is present in LALR(1) parser then RR conflict is also present in LR(1) parser for same CFG.</div>
+        <div class="opt key">C. SR conflict in LR(0) and SLR(1) will always equal to some context free grammar.</div>
+        <div class="opt user-bad">D. For any bottom-up parsed grammar, the set of viable prefixes is a regular language.</div>
+      </div>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> B, D</span>
+      <span><strong>Verified Key:</strong> A, B, C (the FALSE statements)</span>
+    </div>
+
+    <div class="callout bug">
+      <p><strong>Typo Note:</strong> Option C says "equal to <em>some</em> context free grammar"—a typo for "equal for the <em>same</em> context-free grammar".</p>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ul>
+      <li><strong>A is FALSE (Select A):</strong> A <strong>top-down</strong> parser traces a <strong>leftmost derivation in forward order</strong>. A <em>bottom-up</em> parser traces a rightmost derivation in reverse order.</li>
+      <li><strong>B is FALSE (Select B):</strong> Merging two conflict-free LR(1) states with the same LR(0) core but swapped lookaheads can <em>create</em> a new RR conflict in LALR(1). Example: <code>S → aAd | bBd | aBe | bAe, A → c, B → c</code> has no RR conflict in LR(1), but merges into an RR conflict in LALR(1).</li>
+      <li><strong>C is FALSE (Select C):</strong> LR(0) places reduce actions in <em>all</em> terminal columns, while SLR(1) restricts reductions <code>A → α·</code> to <code>FOLLOW(A)</code>. Thus SLR(1) eliminates LR(0) SR conflicts on terminals outside <code>FOLLOW(A)</code>.</li>
+      <li><strong>D is TRUE (Do NOT select D):</strong> By <strong>Knuth's Theorem</strong>, the set of <em>viable prefixes</em> of any CFG is always a <strong>regular language</strong>, accepted by the LR(0) DFA.</li>
+    </ul>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> You correctly spotted B, but (1) confused <code>L(G)</code> (a CFL) with <em>viable prefixes</em> (always regular, so D is true), (2) missed A's top-down vs bottom-up reversal, and (3) missed that SLR(1) strictly reduces LR(0) SR conflicts.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q38</span></div>
+  </article>
+
+  <!-- Q39 -->
+  <article class="qpage" id="q39">
+    <div class="strap"><span>Technical Q39 (Overall Q49) · Computer Organization</span><span>9 / 18</span></div>
+    <div class="qhead">
+      <h2>Addressing Modes &amp; Effective Address</h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 154s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Consider a system where an instruction is stored at location 500 with its address field at location 501. The address field has the value 400. A processor register R1 contains the number 200. Which of the following option is/are correct?</p>
+      <div class="opts">
+        <div class="opt key">A. In direct addressing mode the effective address will be 400.</div>
+        <div class="opt key">B. In index addressing mode with R1 as the index register the effective address will be 600.</div>
+        <div class="opt">C. In register indirect addressing mode the effective address will be 902.</div>
+        <div class="opt user-bad">D. In direct addressing mode the effective address will be 200.</div>
+      </div>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> B, D</span>
+      <span><strong>Verified Key:</strong> A, B</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ul>
+      <li><strong>A — TRUE:</strong> In <strong>Direct addressing</strong>, the address field holds the Effective Address: <code>EA = 400</code>.</li>
+      <li><strong>B — TRUE:</strong> In <strong>Indexed addressing</strong>, <code>EA = Address field + Index register = 400 + 200 = 600</code>.</li>
+      <li><strong>C — FALSE:</strong> In <strong>Register indirect addressing</strong>, <code>EA = R1 = 200</code>. (<code>902 = 502 + 400</code> is <em>PC-relative</em> addressing.)</li>
+      <li><strong>D — FALSE:</strong> <code>200</code> is Register indirect, not Direct. (Also, A and D both claim "Direct addressing" with conflicting values.)</li>
+    </ul>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> You swapped <strong>Direct</strong> (<code>EA = Addr = 400</code>) with <strong>Register Indirect</strong> (<code>EA = Reg = 200</code>).</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q39</span></div>
+  </article>
+
+  <!-- Q40 -->
+  <article class="qpage" id="q40">
+    <div class="strap"><span>Technical Q40 (Overall Q50) · Discrete Mathematics</span><span>10 / 18</span></div>
+    <div class="qhead">
+      <h2>Functions &amp; Binary Relations</h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 2 Marks</span>
+        <span class="badge b-skip">Skipped · 26s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Which of the following are correct?</p>
+      <div class="opts">
+        <div class="opt key">A. A strictly decreasing function from R to itself is one-to-one. R is set of real number.</div>
+        <div class="opt key">B. Two functions g : A → B and f : B → C. If f o g is onto then f must also be onto.</div>
+        <div class="opt">C. A relation R is irreflexive, then R² is necessarily irreflexive, where R² = R o R.</div>
+        <div class="opt key">D. A relation R is irreflexive and transitive then it is asymmetric.</div>
+      </div>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Verified Key:</strong> A, B, D</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ul>
+      <li><strong>A — TRUE:</strong> If <code>x₁ ≠ x₂</code>, WLOG <code>x₁ &lt; x₂</code>, so strictly decreasing gives <code>f(x₁) &gt; f(x₂) ⇒ f(x₁) ≠ f(x₂)</code> (one-to-one).</li>
+      <li><strong>B — TRUE:</strong> For any <code>c ∈ C</code>, since <code>f ∘ g</code> is onto, <code>∃ a ∈ A</code> with <code>f(g(a)) = c</code>. Let <code>b = g(a) ∈ B</code>; then <code>f(b) = c</code>, so <code>f</code> is onto.</li>
+      <li><strong>C — FALSE:</strong> Counterexample: <code>S = {1, 2}</code>, <code>R = {(1, 2), (2, 1)}</code>. <code>R</code> is irreflexive, but <code>R² = {(1, 1), (2, 2)}</code> is reflexive (not irreflexive).</li>
+      <li><strong>D — TRUE:</strong> By contradiction: if <code>(a, b) ∈ R</code> and <code>(b, a) ∈ R</code>, transitivity gives <code>(a, a) ∈ R</code>, contradicting irreflexivity. Thus <code>R</code> is asymmetric.</li>
+    </ul>
+
+    <div class="callout warn">
+      <p><strong>Key Takeaway:</strong> <code>Irreflexive + Transitive ⇒ Asymmetric</code> (strict partial order). And <code>{(1, 2), (2, 1)}</code> is the standard counterexample showing <code>R²</code> does not preserve irreflexivity.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q40</span></div>
+  </article>
+
+  <!-- Q41 -->
+  <article class="qpage" id="q41">
+    <div class="strap"><span>Technical Q41 (Overall Q51) · Digital Logic</span><span>11 / 18</span></div>
+    <div class="qhead">
+      <h2>Digital Circuit: SOP &amp; POS Equivalence</h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 653s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q41.png" alt="Tech Q41 Digital Circuit">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> C</span>
+      <span><strong>Verified Key:</strong> C, D</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ol>
+      <li><strong>NOT + XNOR:</strong> <code>w = A' ⊙ B = A'B + AB' = A ⊕ B</code>.</li>
+      <li><strong>XOR:</strong> <code>y = w ⊕ C = wC' + w'C</code>.</li>
+      <li><strong>NAND:</strong> <code>F = (w · y)' = (w · (wC' + w'C))' = (wC' + 0)' = w' + C</code>.</li>
+      <li><strong>SOP form (Option C):</strong> Since <code>w' = (A ⊕ B)' = AB + A'B'</code>, we get:
+        <br><code>F = <strong>AB + A'B' + C</strong></code> → <strong>Option C</strong>.</li>
+      <li><strong>POS form (Option D):</strong> <code>F = 0</code> only when <code>C = 0</code> and <code>AB + A'B' = 0</code>, i.e., at <code>(0, 1, 0)</code> (maxterm <code>A + B' + C</code>) and <code>(1, 0, 0)</code> (maxterm <code>A' + B + C</code>).
+        <br>Hence <code>F = <strong>(A + B' + C)(A' + B + C)</strong></code> → <strong>Option D</strong>.</li>
+    </ol>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> You spent <code>653s</code> (~11 min), found the right SOP expression (C), and stopped without checking whether its equivalent POS dual (D) was also listed!</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q41</span></div>
+  </article>
+
+  <!-- Q42 -->
+  <article class="qpage" id="q42">
+    <div class="strap"><span>Technical Q42 (Overall Q52) · Computer Networks</span><span>12 / 18</span></div>
+    <div class="qhead">
+      <h2>IPv4 Fragmentation &amp; Header Fields</h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 2 Marks</span>
+        <span class="badge b-skip">Skipped · 20s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Consider two hosts H₁ and H₂ connected through an ethernet. Ethernet frames may carry data up to 1500 bytes (i.e. MTU = 1500 bytes). Host H₁ sends TCP segment of size 11830 bytes (including TCP header) to host H₂. Size of IP header is 20 bytes fixed. And the IPv4 datagram is allowed to fragment. Which of the following is/are correct?</p>
+      <div class="opts">
+        <div class="opt">A. Total minimum 9 IP fragments will be transmitted.</div>
+        <div class="opt key">B. Total minimum size of last IP fragment is 1490 bytes.</div>
+        <div class="opt key">C. Offset value in last fragment is 1295.</div>
+        <div class="opt">D. Value of HLEN field in IP header of last fragment is 20 rows where each row has 4 bytes.</div>
+      </div>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Verified Key:</strong> B, C</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ol>
+      <li><strong>Max IP payload per fragment:</strong> <code>1500 - 20 = 1480</code> bytes. Since <code>1480 / 8 = 185</code> (exact multiple of 8), all 1480 bytes are usable.</li>
+      <li><strong>Number of fragments (Option A):</strong> <code>11830 = 7 × 1480 + 1470</code> → <strong>8 fragments</strong> (7 full + 1 last). Option A (9) is <strong>False</strong>.</li>
+      <li><strong>Last fragment total size (Option B):</strong> <code>1470 (data) + 20 (IP header) = <strong>1490 bytes</strong></code> → <strong>True</strong>.</li>
+      <li><strong>Last fragment offset (Option C):</strong> Bytes before last fragment = <code>7 × 1480 = 10360</code>. Offset = <code>10360 / 8 = <strong>1295</strong></code> → <strong>True</strong>.</li>
+      <li><strong>HLEN (Option D):</strong> <code>20 / 4 = 5</code> (not 20 rows) → <strong>False</strong>.</li>
+    </ol>
+
+    <div class="callout warn">
+      <p><strong>Key Takeaway:</strong> The TCP header is <em>not</em> duplicated in fragments—only the 20B IP header is repeated. And HLEN is always <code>IP_header_bytes / 4 = 5</code>.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q42</span></div>
+  </article>
+
+  <!-- Q47 -->
+  <article class="qpage" id="q47">
+    <div class="strap"><span>Technical Q47 (Overall Q57) · Computer Organization</span><span>13 / 18</span></div>
+    <div class="qhead">
+      <h2>DMA Transfer Modes &amp; HLDA</h2>
+      <div class="badges">
+        <span class="badge b-meta">MSQ · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 66s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Which of the following statements is/are correct?</p>
+      <div class="opts">
+        <div class="opt user-bad">A. When DMA is operated in cycle stealing mode, before receiving the HLDA signal, it forcefully suspend the CPU operation and transfers very important data to the main memory.</div>
+        <div class="opt key">B. When DMA is operated in burst mode after receiving the HLDA signal, bulk amount of data is transferred to main memory.</div>
+        <div class="opt key">C. When DMA is operated in block mode after receiving the HLDA signal, bulk amount of data is transferred to main memory.</div>
+        <div class="opt key">D. When DMA is operated in burst mode after receiving the HLDA signal, the data is transferred to the main memory in block wise.</div>
+      </div>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> A, B</span>
+      <span><strong>Verified Key:</strong> B, C, D</span>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ul>
+      <li><strong>A — FALSE:</strong> In <em>every</em> DMA mode, the DMA controller must assert <code>HOLD</code> and <strong>wait for <code>HLDA</code></strong> before using the bus. Cycle stealing steals one bus cycle at a time <em>after</em> <code>HLDA</code>, never before.</li>
+      <li><strong>B, C, D — ALL TRUE:</strong> "Burst mode" and "Block mode" are synonyms: after receiving <code>HLDA</code>, the DMA controller holds the bus and transfers an entire block (bulk data) continuously.</li>
+    </ul>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> Two slips: (1) missed <em>"before receiving HLDA"</em> in A; (2) treated "burst mode" and "block mode" as different modes instead of synonyms.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q47</span></div>
+  </article>
+
+  <!-- Q48 -->
+  <article class="qpage" id="q48">
+    <div class="strap"><span>Technical Q48 (Overall Q58) · Linear Algebra</span><span>14 / 18</span></div>
+    <div class="qhead">
+      <h2>Eigenvalues, Diagonalizability &amp; Singular Matrices</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 2 Marks</span>
+        <span class="badge b-skip">Skipped · 11s</span>
+        <span class="badge b-bug">Sloppy Notation</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q48.png" alt="Tech Q48 Eigenvalues">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Verified Key:</strong> 2</span>
+    </div>
+
+    <div class="callout bug">
+      <p><strong>Notation Audit:</strong> Made Easy printed <code>λ₂</code> at the end instead of <code>λₙ</code>, omitted <code>i ≠ j</code> in S₁ and S₂, and wrote "A may have non unique solutions" (meaning <code>Ax = b</code>).</p>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ul>
+      <li><strong>S₁ — FALSE:</strong> Distinct eigenvalues guarantee <code>A</code> is <strong>diagonalizable</strong> (<code>PDP⁻¹</code>), <em>not</em> diagonal. Counterexample: <code>[[1, 1], [0, 2]]</code> has distinct eigenvalues <code>1, 2</code> but is upper-triangular.</li>
+      <li><strong>S₂ — TRUE:</strong> Distinct eigenvalues can still include <strong><code>λ = 0</code></strong>! Example: <code>[[0, 0], [0, 1]]</code> has distinct eigenvalues <code>0, 1</code>, so <code>det(A) = 0</code> and <code>Ax = 0</code> has infinitely many (non-unique) solutions.</li>
+      <li><strong>S₃ — TRUE:</strong> Take <code>A = Iₙ</code> (or <code>3Iₙ</code>): its eigenspace is all of <code>ℝⁿ</code>, giving <code>n</code> linearly independent eigenvectors.</li>
+    </ul>
+    <p>Total correct statements = <strong>2</strong> (S₂ and S₃).</p>
+
+    <div class="callout warn">
+      <p><strong>Key Takeaway:</strong> Distinct eigenvalues ⇒ <strong>diagonalizable</strong> (not diagonal), and distinct eigenvalues ⇏ invertible (<code>0</code> can be an eigenvalue).</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q48</span></div>
+  </article>
+
+  <!-- Q51 -->
+  <article class="qpage" id="q51">
+    <div class="strap"><span>Technical Q51 (Overall Q61) · Data Structures</span><span>15 / 18</span></div>
+    <div class="qhead">
+      <h2>Hashing with Linear Probing</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 204s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Consider a hash table of length 10 using open addressing with hash function <code>h(k) = k mod 10</code> and linear probing. Initially, table is empty. Now insert following keys into table in given order:
+      <br><code>13, 22, 6, 18, 2, 34, 12, 9, 17</code>
+      <br>Total number of collisions occurs for above insertions is ________.</p>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> 12</span>
+      <span><strong>Verified Key:</strong> 11</span>
+    </div>
+
+    <h3>Step-by-Step Simulation</h3>
+    <table>
+      <thead><tr><th>Key</th><th>h(k)</th><th>Probe Sequence</th><th>Placed At</th><th>Collisions</th></tr></thead>
+      <tbody>
+        <tr><td>13</td><td>3</td><td>3 (free)</td><td>3</td><td>0</td></tr>
+        <tr><td>22</td><td>2</td><td>2 (free)</td><td>2</td><td>0</td></tr>
+        <tr><td>6</td><td>6</td><td>6 (free)</td><td>6</td><td>0</td></tr>
+        <tr><td>18</td><td>8</td><td>8 (free)</td><td>8</td><td>0</td></tr>
+        <tr><td>2</td><td>2</td><td>2(×) → 3(×) → 4 (free)</td><td>4</td><td>2</td></tr>
+        <tr><td>34</td><td>4</td><td>4(×) → 5 (free)</td><td>5</td><td>1</td></tr>
+        <tr><td>12</td><td>2</td><td>2(×) → 3(×) → 4(×) → 5(×) → 6(×) → 7 (free)</td><td>7</td><td>5</td></tr>
+        <tr><td>9</td><td>9</td><td>9 (free)</td><td>9</td><td>0</td></tr>
+        <tr><td>17</td><td>7</td><td>7(×) → 8(×) → 9(×) → 0 (free)</td><td>0</td><td>3</td></tr>
+      </tbody>
+    </table>
+    <div class="hash-grid">
+      <div class="hash-cell"><div class="idx">0</div><div class="val">17</div></div>
+      <div class="hash-cell"><div class="idx">1</div><div class="val">—</div></div>
+      <div class="hash-cell"><div class="idx">2</div><div class="val">22</div></div>
+      <div class="hash-cell"><div class="idx">3</div><div class="val">13</div></div>
+      <div class="hash-cell"><div class="idx">4</div><div class="val">2</div></div>
+      <div class="hash-cell"><div class="idx">5</div><div class="val">34</div></div>
+      <div class="hash-cell"><div class="idx">6</div><div class="val">6</div></div>
+      <div class="hash-cell"><div class="idx">7</div><div class="val">12</div></div>
+      <div class="hash-cell"><div class="idx">8</div><div class="val">18</div></div>
+      <div class="hash-cell"><div class="idx">9</div><div class="val">9</div></div>
+    </div>
+    <p>Total collisions = <code>2 + 1 + 5 + 3 = <strong>11</strong></code>.</p>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> Off-by-one error (12 vs 11)—count <em>only</em> the occupied slots hit (probes − 1), not the final empty slot.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q51</span></div>
+  </article>
+
+  <!-- Q53 -->
+  <article class="qpage" id="q53">
+    <div class="strap"><span>Technical Q53 (Overall Q63) · C Programming</span><span>16 / 18</span></div>
+    <div class="qhead">
+      <h2>ANSI C 2D Array &amp; Loop Trace</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 2 Marks</span>
+        <span class="badge b-skip">Skipped · 11s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q53.png" alt="Tech Q53 C Code">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> Skipped</span>
+      <span><strong>Verified Key:</strong> 84</span>
+    </div>
+
+    <h3>Line-by-Line Execution Trace</h3>
+    <p>Since <code>M[r][c] = c + 1</code>, every row of the 3×2 matrix <code>M</code> is <code>[1, 2]</code>, and <code>multiplier = 2</code>:</p>
+    <table>
+      <thead><tr><th>Step</th><th>(r, c)</th><th>M[r][c]</th><th>2 × aggregate + M[r][c]</th><th>New aggregate</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>(0, 0)</td><td>1</td><td>2(0) + 1</td><td>1</td></tr>
+        <tr><td>2</td><td>(0, 1)</td><td>2</td><td>2(1) + 2</td><td>4</td></tr>
+        <tr><td>3</td><td>(1, 0)</td><td>1</td><td>2(4) + 1</td><td>9</td></tr>
+        <tr><td>4</td><td>(1, 1)</td><td>2</td><td>2(9) + 2</td><td>20</td></tr>
+        <tr><td>5</td><td>(2, 0)</td><td>1</td><td>2(20) + 1</td><td>41</td></tr>
+        <tr><td>6</td><td>(2, 1)</td><td>2</td><td>2(41) + 2</td><td><strong>84</strong></td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>Why Skipped:</strong> 6 arithmetic steps taking &lt;45 seconds—never skip small-dimension C loop traces.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q53</span></div>
+  </article>
+
+  <!-- Q54 -->
+  <article class="qpage" id="q54">
+    <div class="strap"><span>Technical Q54 (Overall Q64) · Computer Networks</span><span>17 / 18</span></div>
+    <div class="qhead">
+      <h2>Stop-and-Wait ARQ Link Utilization</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 216s</span>
+        <span class="badge b-bug">Made Easy Unit Bug</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Given bandwidth of link is 1 Gbps. Propagation delay is 15 millisec and frame size is 8000 bits calculate the link utilization of sender in stop and wait ARQ?
+      <br><em>(Up to 3 decimal places)</em></p>
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> 0.000266</span>
+      <span><strong>Official Key:</strong> 0.027 (i.e. 0.027%)</span>
+    </div>
+
+    <div class="callout bug">
+      <p><strong>Made Easy Bug Audit:</strong> Your physics and formula were <strong>100% right</strong>! Made Easy forgot to write <strong>"in percentage (%)"</strong> in the question, yet scored the key in percentage (<code>0.02666% ≈ 0.027%</code>). <em>(Tip: when a NAT asks "up to 3 decimal places" and your raw fraction starts with <code>0.000...</code>, check whether <code>%</code> was intended.)</em></p>
+    </div>
+
+    <h3>Line-by-Line Solution</h3>
+    <ol>
+      <li><strong>Transmission time:</strong> <code>Tₜ = 8000 / 10⁹ = 8 × 10⁻⁶ s = 0.008 ms</code>.</li>
+      <li><strong>Round-trip time:</strong> <code>2 Tₚ = 2 × 15 ms = 30 ms</code>.</li>
+      <li><strong>Utilization (fraction):</strong> <code>U = Tₜ / (Tₜ + 2Tₚ) = 0.008 / 30.008 = 0.000266595...</code></li>
+      <li><strong>Utilization (percentage):</strong> <code>U% = 0.000266595... × 100% = 0.0266595...% ≈ <strong>0.027%</strong></code>.</li>
+    </ol>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q54</span></div>
+  </article>
+
+  <!-- Q55 -->
+  <article class="qpage" id="q55">
+    <div class="strap"><span>Technical Q55 (Overall Q65) · Compiler Design</span><span>18 / 18</span></div>
+    <div class="qhead">
+      <h2>Canonical LR(1) Items DFA State Count</h2>
+      <div class="badges">
+        <span class="badge b-meta">NAT · 2 Marks</span>
+        <span class="badge b-wrong">Wrong (0) · 413s</span>
+      </div>
+    </div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question (Screenshot from Made Easy)</div>
+      <img class="qimg" src="assets/q55.png" alt="Tech Q55 LR(1) Grammar">
+    </div>
+
+    <div class="ansbar">
+      <span><strong>Your Answer:</strong> 14</span>
+      <span><strong>Verified Key:</strong> 16</span>
+    </div>
+
+    <h3>Complete Canonical LR(1) Collection (Verified in Python)</h3>
+    <p>Augment with <code>S' → S</code>. There are <strong>9 LR(0) cores</strong>: <code>I₀</code> and <code>I₁</code> never split, while the other <strong>7 cores</strong> each appear twice—once with lookahead <code>$</code> (outside <code>a...c</code>) and once with lookahead <code>c</code> (inside <code>a...c</code>): <code>2 + 2 × 7 = <strong>16</strong></code> states.</p>
+    <h3>Visual DFA</h3>
+    <p>Each box is a state, each arrow is a transition on a grammar symbol, and the reduce states are labelled with their item. Colour shows the lookahead context: teal for <code>$</code> only, amber for <code>c</code> only, purple for I₃, which has both. The table below lists the same states with their items.</p>
+    <figure style="margin:14px 0">
+      <img src="assets/q55_lr1_dfa.svg" alt="Canonical LR(1) DFA for S → V | aSc, V → bV | d with 16 states I0 to I15" style="width:100%;height:auto;background:#fff;border-radius:8px">
+    </figure>
+    <table>
+      <thead><tr><th>State</th><th>LR(1) Items</th><th>Transitions</th></tr></thead>
+      <tbody>
+        <tr><td><strong>I₀</strong></td><td><code>[S'→·S, $], [S→·V, $], [S→·aSc, $], [V→·bV, $], [V→·d, $]</code></td><td><code>S→I₁, V→I₂, a→I₃, b→I₄, d→I₅</code></td></tr>
+        <tr><td><strong>I₁</strong></td><td><code>[S'→S·, $]</code></td><td>Accept</td></tr>
+        <tr><td><strong>I₂ / I₇</strong></td><td><code>[S→V·, $]</code> (I₂) &nbsp;|&nbsp; <code>[S→V·, c]</code> (I₇)</td><td>Reduce</td></tr>
+        <tr><td><strong>I₃</strong></td><td><code>[S→a·Sc, $], [S→·V, c], [S→·aSc, c], [V→·bV, c], [V→·d, c]</code></td><td><code>S→I₆, V→I₇, a→I₈, b→I₉, d→I₁₀</code></td></tr>
+        <tr><td><strong>I₈</strong></td><td><code>[S→a·Sc, c], [S→·V, c], [S→·aSc, c], [V→·bV, c], [V→·d, c]</code></td><td><code>S→I₁₃, V→I₇, a→I₈, b→I₉, d→I₁₀</code></td></tr>
+        <tr><td><strong>I₄ / I₉</strong></td><td><code>[V→b·V, $], [V→·bV, $], [V→·d, $]</code> (I₄) &nbsp;|&nbsp; same with <code>c</code> (I₉)</td><td><code>V→I₁₁/I₁₄, b→I₄/I₉, d→I₅/I₁₀</code></td></tr>
+        <tr><td><strong>I₅ / I₁₀</strong></td><td><code>[V→d·, $]</code> (I₅) &nbsp;|&nbsp; <code>[V→d·, c]</code> (I₁₀)</td><td>Reduce</td></tr>
+        <tr><td><strong>I₆ / I₁₃</strong></td><td><code>[S→aS·c, $]</code> (I₆) &nbsp;|&nbsp; <code>[S→aS·c, c]</code> (I₁₃)</td><td><code>c→I₁₂</code> (from I₆), <code>c→I₁₅</code> (from I₁₃)</td></tr>
+        <tr><td><strong>I₁₁ / I₁₄</strong></td><td><code>[V→bV·, $]</code> (I₁₁) &nbsp;|&nbsp; <code>[V→bV·, c]</code> (I₁₄)</td><td>Reduce</td></tr>
+        <tr><td><strong>I₁₂ / I₁₅</strong></td><td><code>[S→aSc·, $]</code> (I₁₂) &nbsp;|&nbsp; <code>[S→aSc·, c]</code> (I₁₅)</td><td>Reduce</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>What Went Wrong &amp; Trap:</strong> Getting 14 happens when one split pair (like <code>I₁₁/I₁₄</code> or <code>I₁₃/I₁₅</code>) is missed. Count LR(0) cores first (9), then multiply splittable cores by lookahead contexts (<code>2 + 2×7 = 16</code>).</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy FST-1</span><span>Tech Q55</span></div>
+  </article>
+</main>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>

@@ -1,0 +1,227 @@
+[
+ {
+  "n": 1,
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 40\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nThe logic function f(A, B, C, D) that can detect a divisible by 3 BCD code can be represented as,\n\nA.\n\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 69.81% students)\nAvg Attempt Rate:32.42%\nAvg Time Taken:\n364.11\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nThe logic function that can detect a divisible by 3 BCD code can be expressed as\n\nReport Solution\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q01_fig1.png",
+   "q01_fig2.png",
+   "q01_fig3.png",
+   "q01_fig4.png",
+   "q01_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip71-1775460001054.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip72-1775460006960.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip73-1775460011767.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip74-1775460016759.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip75-1775460028082.png"
+  ]
+ },
+ {
+  "n": 2,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 121\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider, the Karnaugh map given below, where X represents \u201cdon\u2019t care\u201d in function f(w, x, y, z)\n\nTotal number of essential prime implicants are ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:95.11%\nAvg Time Taken:\n97.44\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 3\n\nHere 3 essential prime implicants are presents, while 5 prime implicants are presents.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q02_fig1.png",
+   "q02_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip69-1775459933424.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip70-1775459943099.png"
+  ]
+ },
+ {
+  "n": 3,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 417\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nFor the circuit shown below:\n\nThe output Z(A, B, C, D) is\n\nA.\n\n\u03a3m(0, 1, 6, 10, 12, 15)\n\nB.\n\n\u03c0M(0, 1, 5, 10, 13, 15)\n\nC.\n\n\u03a3m(2, 3, 4, 5, 7, 8, 9, 11, 12, 14)\n\nMarked Answer\nD.\n\n\u03c0M(2, 3, 4, 5, 7, 8, 9, 11, 12, 14)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 61.39% students)\nAvg Attempt Rate:48.32%\nAvg Time Taken:\n290.37\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q03_fig1.png",
+   "q03_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip67-1775459843670.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip68-1775459880701.png"
+  ]
+ },
+ {
+  "n": 4,
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 109\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nA 1-bit full adder takes 10 ns to generate output carry bit and 20 ns to generate the output sum\u00a0bit. If four such full adders are cascaded to form a 4-bit parallel adder, then the maximum number\u00a0of 4-bit additions per second that can be performed by the parallel adder is _________ \u00d7 106\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:54.13%\nAvg Time Taken:\n121.64\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 20\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q04_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip66-1775459793315.png"
+  ]
+ },
+ {
+  "n": 5,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 24\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nConsider a 3-bit number A and 2 bit number B are given to a multiplier. The output of multiplier\u00a0is realized using AND gate and one bit full adders. If minimum number of AND gates required\u00a0are X and one bit full adders required are Y, then X + Y = ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:37.61%\nAvg Time Taken:\n96.43\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 9\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q05_fig1.png",
+   "q05_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip64-1775459723182.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip65-1775459733242.png"
+  ]
+ },
+ {
+  "n": 6,
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 187\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nThe minimum number of 2 input NAND gates required to realize the minimized output expression\u00a0Y of the given 4 \u00d7 1 MUX is ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:68.2%\nAvg Time Taken:\n714.71\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q06_fig1.png",
+   "q06_fig2.png",
+   "q06_fig3.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip63-1775459613699.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip62-1775459591089.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1775459669649.png"
+  ]
+ },
+ {
+  "n": 7,
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 191\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nThe minimum number of 2 \u00d7 1 MUX required to implement a half-subtractor circuit when only\u00a0basic inputs 0, 1, A and B are available is\n\nA.\n\n2\n\nMarked Answer\nB.\n\n4\n\nC.\n\n5\n\nD.\n\n6\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 52.5% students)\nAvg Attempt Rate:48.93%\nAvg Time Taken:\n101.47\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q07_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip61-1775459539496.png"
+  ]
+ },
+ {
+  "n": 8,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 27\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nIf a Boolean function is having cyclic prime implicants K-map, then the number of minimal forms\u00a0for function is ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:40.98%\nAvg Time Taken:\n44.01\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\nExample:\u00a0F(A, B, C) =\u2211m(0, 1, 2, 5, 6, 7)\n\nF(A, B, C) is having cyclic PI K-map and it is having \u20182\u2019 minimal forms.\nIn general, based on above example when the Boolean function is having cyclic prime implicants\u00a0K-map it will be having 2 minimal forms.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip60-1775459464512.png"
+  ]
+ },
+ {
+  "n": 9,
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 206\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nWhich of the following statements is/are correct?\n\nMarked Answer\nA.\n\nDisjunction of a variable with logic \u20180\u2019 results in the same variable.\n\nMarked Answer\nB.\n\nNOR function can be implemented by inverting the two inputs to an AND function.\n\nC.\n\nConjunction of a variable with logic \u20181\u2019 results in the complement of variable.\n\nD.\n\nNAND function is commutative but not associative.\n\nAvg Attempt Rate:82.87%\nAvg Time Taken:\n104.87\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, D\n\nConjunction of a variable with logic \u20181\u2019 results in the same variable.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 456\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nThe Boolean expression\nsimplifies to\n\nA.\n\nB.\n\nC.\n\nMarked Answer\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 52.75% students)\nAvg Attempt Rate:66.67%\nAvg Time Taken:\n276.33\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q10_fig1.png",
+   "q10_fig2.png",
+   "q10_fig3.png",
+   "q10_fig4.png",
+   "q10_fig5.png",
+   "q10_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip54-1775459256567.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip55-1775459278808.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip56-1775459286689.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip57-1775459293998.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip58-1775459299802.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip59-1775459312644.png"
+  ]
+ },
+ {
+  "n": 11,
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 102\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nIn the figure shown below, if Gate G1 and G2 are interchanged then the output Y is equal to\n\nA.\n\nB.\n\nC.\n\nA (XOR) B\n\nMarked Answer\nD.\n\nA (XNOR) B\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 70% students)\nAvg Attempt Rate:85.63%\nAvg Time Taken:\n102.24\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q11_fig1.png",
+   "q11_fig2.png",
+   "q11_fig3.png",
+   "q11_fig4.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip50-1775459146234.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip51-1775459154179.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip52-1775459162972.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip53-1775459197376.png"
+  ]
+ },
+ {
+  "n": 12,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 61\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nThe minimum number of two-input NAND gates required to implement the following function is\u00a0f (A,B,C,D) = (BCD + C )CD\n\nMarked Answer\nA.\n\n2\n\nB.\n\n3\n\nC.\n\n4\n\nD.\n\n5\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 78.79% students)\nAvg Attempt Rate:80.73%\nAvg Time Taken:\n81.12\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nf (A,B,C,D) =(BCD + C )CD\n= BCD + CD = CD(B + 1)\n= CD\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q12_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip49-1775459049588.png"
+  ]
+ },
+ {
+  "n": 13,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 141\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider the following expression:\n\nY = P \u2295 Q \u2295 PQ\n\nThen the simplified expression of Y is,\n\nA.\n\nP \u2295 Q\n\nB.\n\nC.\n\nPQ\n\nMarked Answer\nD.\n\nP + Q\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 78.01% students)\nAvg Attempt Rate:86.24%\nAvg Time Taken:\n119.83\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q13_fig1.png",
+   "q13_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip47-1775458979555.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip48-1775458988165.png"
+  ]
+ },
+ {
+  "n": 14,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 27\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nThe total number of self-dual functions possible with three Boolean variable is ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:76.15%\nAvg Time Taken:\n46.81\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 16\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q14_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip46-1775458898510.png"
+  ]
+ },
+ {
+  "n": 15,
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 54\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nThe function\ncan be represented as\n\nMarked Answer\nA.\n\n\u03c0M(0, 1, 2, 3)\n\nB.\n\n\u03c0M(4, 5, 6, 7)\n\nMarked Answer\nC.\n\n\u03a3m(4, 5, 6, 7)\n\nD.\n\n\u03a3m(0, 1, 2, 3)\n\nAvg Attempt Rate:86.24%\nAvg Time Taken:\n96.99\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q15_fig1.png",
+   "q15_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip44-1775458791609.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip45-1775458839015.png"
+  ]
+ },
+ {
+  "n": 16,
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 31\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nA 16-bit ripple carry adder is realized using 16 identical full adders. The propagation delay of the\u00a0three input EXOR gate, OR and two input AND gates are 30 ns, 18 ns and 15 ns respectively. The\u00a0worst case delay of the 16-bit adder will be ________ ns. (Logic gates are available without any\u00a0restriction of fan-in. Two level AND-OR circuit is used to realise carry circuit)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:35.47%\nAvg Time Taken:\n82.93\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 528\n\nGiven:\n(tPd)EXOR = 30 ns, (tPd)AND = 15 ns; (tPd)OR = 18 ns\nSum circuit delay,\ntsum = 30 ns\nCarry circuit delay, tcarry\n= 18 + 15 = 33 ns\nWorst case delay\u00a0= (n \u2013 1) \u00d7 tcarry + max(tsum, tcarry)\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0= (n \u2013 1)[(tPd)AND + (tPd)OR] + max(30, 33)\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0= 15 \u00d7 (15 + 18) + 33\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0= 495 + 33 = 528 ns\nSo, worst case propagation delay is 528 ns.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 17,
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 153\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nConsider the Boolean function given below:\nf(A, B, C, D) = \u2211m (3, 7, 10, 11, 15) + \u2211d (0, 2, 4)\nThen, the reduced POS form can be expressed as,\n\nA.\n\nMarked Answer\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 79.27% students)\nAvg Attempt Rate:59.02%\nAvg Time Taken:\n230.18\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "imgs": [],
+  "figs": [
+   "q17_fig1.png",
+   "q17_fig2.png",
+   "q17_fig3.png",
+   "q17_fig4.png",
+   "q17_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip39-1775458401198.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip40-1775458410492.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip41-1775458418514.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip42-1775458425749.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip43-1775458440328.png"
+  ]
+ }
+]

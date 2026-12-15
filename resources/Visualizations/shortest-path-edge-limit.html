@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why S2 fails: shortest paths with an edge limit</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #162238; background: #f4f6fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1200px; margin: auto; padding: 36px 24px 56px; }
+    .eyebrow { color: #516582; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; }
+    h1 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08; letter-spacing: -.035em; margin: 10px 0 12px; }
+    h2 { font-size: 1.2rem; margin: 0 0 8px; }
+    p { line-height: 1.6; margin: 8px 0; }
+    .intro { max-width: 820px; color: #4b5b72; font-size: 1.03rem; }
+    .setup, .controls, .result, .note { border: 1px solid #e0e6ef; border-radius: 16px; background: #fff; padding: 20px 22px; margin-top: 20px; }
+    .setup { border-left: 5px solid #7160d8; }
+    .setup strong { color: #493ba1; }
+    .route { font-weight: 750; font-size: 1.06rem; letter-spacing: .01em; }
+    .small { font-size: .91rem; color: #52627a; }
+    .controls { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .controls p { margin: 3px 0 0; }
+    .buttons { display: flex; gap: 9px; }
+    button { border: 1px solid #cbd5e3; border-radius: 10px; background: white; color: #263a56; padding: 10px 17px; font: inherit; font-weight: 750; cursor: pointer; }
+    button:hover { border-color: #5066a1; }
+    button:focus-visible { outline: 3px solid #93a8ff; outline-offset: 3px; }
+    button[aria-pressed="true"] { background: #283b65; border-color: #283b65; color: #fff; }
+    .graphs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+    .card { background: #fff; border: 1px solid #e0e6ef; border-radius: 16px; overflow: hidden; }
+    .card-head { padding: 20px 20px 0; }
+    .card-head h2 { margin-bottom: 4px; }
+    .u-color { color: #087f79; }
+    .v-color { color: #b55913; }
+    .diagram { width: 100%; display: block; }
+    .diagram .edge { fill: none; stroke: #cbd3dd; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+    .diagram .edge.active-u { stroke: #09968c; stroke-width: 9; }
+    .diagram .edge.active-v { stroke: #e17a27; stroke-width: 9; }
+    .diagram .label-bg { fill: white; }
+    .diagram .weight { font: 700 22px system-ui, sans-serif; fill: #43536b; text-anchor: middle; dominant-baseline: middle; }
+    .diagram .node { fill: #fff; stroke: #53647b; stroke-width: 4; }
+    .diagram .node-text { font: 700 25px system-ui, sans-serif; fill: #162238; text-anchor: middle; dominant-baseline: central; }
+    .card-foot { border-top: 1px solid #edf0f5; padding: 14px 20px 18px; min-height: 95px; }
+    .card-foot p { margin: 3px 0; }
+    .result { border-left: 5px solid #d04f4f; }
+    .result.pass { border-left-color: #22836e; }
+    .result-line { font-size: 1.35rem; font-weight: 800; margin: 8px 0; }
+    .bad { color: #b12c35; }
+    .good { color: #16705b; }
+    code { font-family: Consolas, "Courier New", monospace; background: #f0f3f8; border-radius: 4px; padding: 1px 4px; }
+    .note { background: #f8f9fd; }
+    .note p { margin: 4px 0; }
+    @media (max-width: 720px) { main { padding: 24px 14px 40px; } .graphs { grid-template-columns: 1fr; } .card-foot { min-height: auto; } }
+    @media print { body { background: white; } main { padding: 0; } button { print-color-adjust: exact; } .diagram { print-color-adjust: exact; } }
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">GATE CSE 2026 · Set 1 · Q10</div>
+  <h1>Why does S2 fail?</h1>
+  <p class="intro">The same undirected graph is shown twice: the left highlights the best allowed route to <strong>u</strong>, the right highlights the best allowed route to <strong>v</strong>. Numbers on edges are their weights.</p>
+
+  <section class="setup" aria-labelledby="setup-title">
+    <h2 id="setup-title">First, check S2’s condition — with no edge limit</h2>
+    <p class="route">s → a → u → v &nbsp; | &nbsp; total weight: 1 + 1 + 1 = 3</p>
+    <p>This is the overall shortest path from <strong>s</strong> to <strong>v</strong>. It uses 3 edges and includes <strong>(u, v)</strong>, so the condition in S2 is satisfied.</p>
+    <p class="small">Now impose the <em>same</em> edge limit on the routes to u and v. The highlighted routes can change.</p>
+  </section>
+
+  <section class="controls" aria-label="Select the edge limit">
+    <div><h2>Choose k: maximum number of edges</h2><p class="small">“At most k” means fewer than k edges are allowed too.</p></div>
+    <div class="buttons" role="group" aria-label="Maximum allowed edges">
+      <button type="button" data-k="1" aria-pressed="true">k = 1</button>
+      <button type="button" data-k="2" aria-pressed="false">k = 2</button>
+      <button type="button" data-k="3" aria-pressed="false">k = 3</button>
+    </div>
+  </section>
+
+  <section class="graphs" aria-label="Highlighted best routes">
+    <article class="card">
+      <div class="card-head"><h2 class="u-color">Best allowed route to u</h2><div class="small">Teal edges form the chosen route.</div></div>
+      <div id="graph-u"></div>
+      <div class="card-foot"><p id="route-u" class="route">s → u</p><p id="weight-u">1 edge · total weight = 9</p></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h2 class="v-color">Best allowed route to v</h2><div class="small">Orange edges form the chosen route.</div></div>
+      <div id="graph-v"></div>
+      <div class="card-foot"><p id="route-v" class="route">s → v</p><p id="weight-v">1 edge · total weight = 6</p></div>
+    </article>
+  </section>
+
+  <section id="result" class="result" aria-live="polite">
+    <h2>What S2 claims for this k</h2>
+    <div id="result-line" class="result-line bad">d₁(u) ≤ d₁(v) &nbsp; → &nbsp; 9 ≤ 6 &nbsp; → &nbsp; FALSE</div>
+    <p id="explanation">With only one edge, the overall shortest route to v is not allowed: it needs three edges. The direct edge to v is cheaper than the direct edge to u.</p>
+  </section>
+
+  <section class="note">
+    <h2>The takeaway</h2>
+    <p>Being on an <strong>overall</strong> shortest path to v does not guarantee that u is cheaper than v under <strong>every edge limit</strong>. The case k = 1 disproves S2 even though all the edge weights here are positive.</p>
+    <p class="small">S1 is true: increasing the edge limit keeps all previously allowed paths and may add more, so the minimum weight cannot increase.</p>
+  </section>
+  <noscript><p>Turn on JavaScript to see the graph and change the edge limit. The k = 1 routes and comparison are written above.</p></noscript>
+</main>
+<script>
+  // The two pictures show the same graph. Highlighting and text change with k.
+  const cases = {
+    1: { u: { edges: ['su'], route: 's → u', weight: 9, count: 1 }, v: { edges: ['sv'], route: 's → v', weight: 6, count: 1 }, explanation: 'With only one edge, the overall shortest route to v is not allowed: it needs three edges. The direct edge to v is cheaper than the direct edge to u.' },
+    2: { u: { edges: ['sa', 'au'], route: 's → a → u', weight: 2, count: 2 }, v: { edges: ['sv'], route: 's → v', weight: 6, count: 1 }, explanation: 'Two edges are enough to reach u cheaply via a. The cheapest overall route to v still needs three edges, so the best allowed route to v is the direct edge.' },
+    3: { u: { edges: ['sa', 'au'], route: 's → a → u', weight: 2, count: 2 }, v: { edges: ['sa', 'au', 'uv'], route: 's → a → u → v', weight: 3, count: 3 }, explanation: 'With three edges, the overall shortest route to v is allowed. The comparison happens to hold here, but S2 is already disproved by k = 1.' }
+  };
+  const subscripts = { 1: '₁', 2: '₂', 3: '₃' };
+  const edges = [
+    { id: 'sa', d: 'M 80 190 L 245 55', x: 148, y: 108, weight: 1 },
+    { id: 'au', d: 'M 245 55 L 410 190', x: 344, y: 108, weight: 1 },
+    { id: 'su', d: 'M 80 190 L 410 190', x: 245, y: 190, weight: 9 },
+    { id: 'uv', d: 'M 410 190 L 665 190', x: 536, y: 190, weight: 1 },
+    { id: 'sv', d: 'M 80 190 C 80 340, 665 340, 665 190', x: 373, y: 300, weight: 6 }
+  ];
+  const nodes = [ { name: 's', x: 80, y: 190 }, { name: 'a', x: 245, y: 55 }, { name: 'u', x: 410, y: 190 }, { name: 'v', x: 665, y: 190 } ];
+  function graph(target, data) {
+    const paths = edges.map(e => `<path class="edge ${data.edges.includes(e.id) ? 'active-' + target : ''}" d="${e.d}" />`).join('');
+    const labels = edges.map(e => `<rect class="label-bg" x="${e.x - 15}" y="${e.y - 16}" width="30" height="32" rx="7" /><text class="weight" x="${e.x}" y="${e.y}">${e.weight}</text>`).join('');
+    const circles = nodes.map(n => `<circle class="node" cx="${n.x}" cy="${n.y}" r="22" /><text class="node-text" x="${n.x}" y="${n.y}">${n.name}</text>`).join('');
+    return `<svg class="diagram" viewBox="0 0 745 335" role="img" aria-label="Best route to ${target}: ${data.route}, weight ${data.weight}">${paths}${labels}${circles}</svg>`;
+  }
+  function show(k) {
+    const c = cases[k];
+    for (const target of ['u', 'v']) {
+      const d = c[target];
+      document.getElementById('graph-' + target).innerHTML = graph(target, d);
+      document.getElementById('route-' + target).textContent = d.route;
+      document.getElementById('weight-' + target).textContent = `${d.count} ${d.count === 1 ? 'edge' : 'edges'} · total weight = ${d.weight}`;
+    }
+    const passes = c.u.weight <= c.v.weight;
+    const line = document.getElementById('result-line');
+    line.textContent = `d${subscripts[k]}(u) ≤ d${subscripts[k]}(v)  →  ${c.u.weight} ≤ ${c.v.weight}  →  ${passes ? 'TRUE for this k' : 'FALSE'}`;
+    line.className = 'result-line ' + (passes ? 'good' : 'bad');
+    document.getElementById('result').classList.toggle('pass', passes);
+    document.getElementById('explanation').textContent = c.explanation;
+    document.querySelectorAll('button[data-k]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.k) === k)));
+  }
+  document.querySelectorAll('button[data-k]').forEach(button => button.addEventListener('click', () => show(Number(button.dataset.k))));
+  show(1);
+</script>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>

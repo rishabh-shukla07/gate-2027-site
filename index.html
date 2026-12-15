@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATE 2027 · Study Deliverables Portal</title>
+<style>
+  :root {
+    --ink: #172b40; --muted: #4a6073; --line: #cddbe2; --paper: #ffffff;
+    --bg: #e8eff2; --teal: #00695f; --mint: #eaf7f2;
+    --blue: #235d85; --sky: #edf5fb;
+    --amber: #9a4818; --peach: #fff3e8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.5 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+  .wrap { max-width: 66rem; margin: 0 auto; padding: 24px 18px 56px; }
+  .hero {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-top: 6px solid var(--teal);
+    border-radius: 14px;
+    padding: 28px 32px 24px;
+    box-shadow: 0 10px 28px rgba(23, 43, 64, 0.06);
+  }
+  .hero-top {
+    display: flex; justify-content: space-between; align-items: baseline;
+    gap: 12px; flex-wrap: wrap;
+    font-size: .75rem; font-weight: 700; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .hero-top span:first-child { color: var(--teal); }
+  h1 {
+    margin: 10px 0 6px;
+    font: 700 2.15rem/1.1 Georgia, serif;
+    letter-spacing: -.03em;
+  }
+  .deck { margin: 0; color: var(--muted); max-width: 44rem; }
+  .stats {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;
+  }
+  .stat {
+    background: #f4f8fb; border: 1px solid var(--line); border-radius: 8px;
+    padding: 6px 12px; font-size: .84rem; font-weight: 600; color: var(--ink);
+  }
+  .stat b { color: var(--teal); }
+  .controls {
+    margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  }
+  .search-wrap {
+    position: relative; flex: 1 1 240px;
+  }
+  .search-wrap input {
+    width: 100%; padding: 9px 36px 9px 13px;
+    border: 1px solid var(--line); border-radius: 8px;
+    font: inherit; color: var(--ink); background: #f8fbfd;
+    outline: none; transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .search-wrap input:focus {
+    border-color: var(--teal); background: #fff;
+    box-shadow: 0 0 0 3px rgba(0, 105, 95, 0.12);
+  }
+  .kbd {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+    font-size: .75rem; color: var(--muted); border: 1px solid var(--line);
+    border-radius: 4px; padding: 1px 6px; background: #fff; pointer-events: none;
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    border: 1px solid var(--line); background: #fff; color: var(--muted);
+    padding: 7px 13px; border-radius: 999px; font: 600 .84rem/1 inherit;
+    cursor: pointer; transition: all .15s ease;
+  }
+  .pill:hover { border-color: var(--teal); color: var(--teal); }
+  .pill.active {
+    background: var(--teal); border-color: var(--teal); color: #fff;
+  }
+  .jump-bar {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px;
+  }
+  .jump-link {
+    font-size: .8rem; font-weight: 600; color: var(--blue);
+    text-decoration: none; background: var(--sky);
+    padding: 4px 10px; border-radius: 6px;
+  }
+  .jump-link:hover { text-decoration: underline; }
+  .section {
+    margin-top: 26px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 26px 26px;
+    box-shadow: 0 8px 22px rgba(23, 43, 64, 0.05);
+  }
+  .cat-cb { --accent: var(--teal); --tint: var(--mint); }
+  .cat-mt { --accent: var(--amber); --tint: var(--peach); }
+  .cat-viz { --accent: var(--blue); --tint: var(--sky); }
+  .section-head {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    gap: 12px; flex-wrap: wrap;
+    border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px;
+  }
+  .kicker {
+    display: block; font-size: .72rem; font-weight: 800;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--accent);
+  }
+  .section-head h2 {
+    margin: 2px 0 0; font: 700 1.45rem/1.15 Georgia, serif; letter-spacing: -.02em;
+  }
+  .section-right { display: flex; align-items: center; gap: 8px; }
+  .extra-btn {
+    font-size: .8rem; font-weight: 700; color: var(--accent);
+    background: var(--tint); text-decoration: none;
+    padding: 5px 11px; border-radius: 7px; border: 1px solid transparent;
+  }
+  .extra-btn:hover { border-color: var(--accent); }
+  .count-chip {
+    font-size: .78rem; font-weight: 700; color: var(--muted);
+    background: #f1f6fa; padding: 4px 9px; border-radius: 999px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 13px;
+  }
+  .card {
+    position: relative;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fcfdfe;
+    padding: 14px 15px;
+    display: flex; flex-direction: column;
+    transition: transform .14s ease, box-shadow .14s ease, border-color .14s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    box-shadow: 0 8px 20px rgba(23, 43, 64, 0.08);
+    background: #fff;
+  }
+  .card-top {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 8px;
+  }
+  .badge {
+    display: inline-block; font-size: .75rem; font-weight: 800;
+    color: var(--accent); background: var(--tint);
+    padding: 2px 8px; border-radius: 5px;
+  }
+  .pdf-chip {
+    position: relative; z-index: 2;
+    font-size: .72rem; font-weight: 800; letter-spacing: .04em;
+    color: var(--muted); background: #eef3f7;
+    padding: 3px 8px; border-radius: 5px; text-decoration: none;
+    border: 1px solid var(--line);
+  }
+  .pdf-chip:hover { color: var(--ink); border-color: var(--ink); }
+  .card-link {
+    text-decoration: none; color: inherit;
+    display: flex; flex-direction: column; flex: 1;
+  }
+  .card-title {
+    margin: 0 0 6px; font-size: 1.01rem; line-height: 1.28; color: var(--ink);
+  }
+  .card-desc {
+    margin: 0 0 10px; font-size: .86rem; color: var(--muted); line-height: 1.42;
+  }
+  .card-open {
+    margin-top: auto; font-size: .82rem; font-weight: 700; color: var(--accent);
+  }
+  .empty {
+    display: none; text-align: center; padding: 36px 16px;
+    color: var(--muted); font-weight: 600;
+  }
+  .hidden { display: none !important; }
+  @media (max-width: 600px) {
+    .hero { padding: 20px 18px; }
+    .section { padding: 18px 16px 20px; }
+    h1 { font-size: 1.7rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <span>GATE 2027 · CS &amp; IT</span>
+      <span>Updated 15 Dec 2026, 14:48 India Standard Time</span>
+    </div>
+    <h1>Study Deliverables Portal</h1>
+    <p class="deck">Direct, login-free access to Concept Bytes, mock test walkthroughs, and interactive visualizations.</p>
+    <div class="stats">
+      <div class="stat"><b>14</b> Deliverables</div>
+      <div class="stat"><b>9</b> Concept Bytes</div>
+      <div class="stat"><b>4</b> Mock Tests</div>
+      <div class="stat"><b>1</b> Visualizations</div>
+    </div>
+    <div class="controls">
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Filter by topic, subject, or keyword..." autocomplete="off">
+        <span class="kbd">/</span>
+      </div>
+      <div class="pills"><button class="pill active" data-filter="all">All</button><button class="pill" data-filter="Concept Bytes">Concept Bytes</button><button class="pill" data-filter="Mock Tests">Mock Tests</button><button class="pill" data-filter="Visualizations">Visualizations</button></div>
+    </div>
+    <nav class="jump-bar" aria-label="Quick jump"><a class="jump-link" href="#concept-bytes-algorithms">Algorithms</a><a class="jump-link" href="#concept-bytes-database-management-systems">Database Management Systems</a><a class="jump-link" href="#concept-bytes-engineering-mathematics">Engineering Mathematics</a><a class="jump-link" href="#mock-tests-walkthroughs">Mock Tests: Walkthroughs</a><a class="jump-link" href="#visualizations-visualizations">Visualizations: Visualizations</a></nav>
+  </header>
+
+  <main id="sections">
+    <section class="section cat-cb" id="concept-bytes-algorithms" data-category="Concept Bytes"><div class="section-head"><div><span class="kicker">Concept Bytes</span><h2>Algorithms</h2></div><div class="section-right"><span class="count-chip">1</span></div></div><div class="grid"><article class="card" data-category="Concept Bytes" data-search="concept bytes algorithms graph algorithm complexities each algorithm has four things: the answer, why it is that, how to remember it, and sometimes a short hook."><div class="card-top"><span class="badge">01</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Algorithms/01_graph-algorithm-complexities.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Algorithms/01_graph-algorithm-complexities.html"><h3 class="card-title">Graph algorithm complexities</h3><p class="card-desc">Each algorithm has four things: the answer, why it is that, how to remember it, and sometimes a short hook.</p><span class="card-open">Open lesson &#8594;</span></a></article></div></section><section class="section cat-cb" id="concept-bytes-database-management-systems" data-category="Concept Bytes"><div class="section-head"><div><span class="kicker">Concept Bytes</span><h2>Database Management Systems</h2></div><div class="section-right"><span class="count-chip">2</span></div></div><div class="grid"><article class="card" data-category="Concept Bytes" data-search="concept bytes database management systems dense vs. sparse indexes find key 23 even when it has no entry in the index."><div class="card-top"><span class="badge">01</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Database%20Management%20Systems/01_indexing-concept-bytes.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Database%20Management%20Systems/01_indexing-concept-bytes.html"><h3 class="card-title">Dense vs. sparse indexes</h3><p class="card-desc">Find key 23 even when it has no entry in the index.</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Concept Bytes" data-search="concept bytes database management systems what α and β actually mean the chase table isn’t magic symbols. it is a “what if a fake row appeared?” test."><div class="card-top"><span class="badge">02</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Database%20Management%20Systems/02_chase-algorithm.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Database%20Management%20Systems/02_chase-algorithm.html"><h3 class="card-title">What α and β actually mean</h3><p class="card-desc">The Chase table isn’t magic symbols. It is a “what if a fake row appeared?” test.</p><span class="card-open">Open lesson &#8594;</span></a></article></div></section><section class="section cat-cb" id="concept-bytes-engineering-mathematics" data-category="Concept Bytes"><div class="section-head"><div><span class="kicker">Concept Bytes</span><h2>Engineering Mathematics</h2></div><div class="section-right"><a class="extra-btn" href="concept-bytes/Engineering%20Mathematics/linear-algebra-textbook.pdf" target="_blank" rel="noopener">Combined Textbook PDF</a><span class="count-chip">6</span></div></div><div class="grid"><article class="card" data-category="Concept Bytes" data-search="concept bytes engineering mathematics matrices and rank from individual numbers to independent directions—and a dependable way to count them."><div class="card-top"><span class="badge">01</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Engineering%20Mathematics/01_matrices-and-rank.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Engineering%20Mathematics/01_matrices-and-rank.html"><h3 class="card-title">Matrices and rank</h3><p class="card-desc">From individual numbers to independent directions—and a dependable way to count them.</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Concept Bytes" data-search="concept bytes engineering mathematics determinants and inverses a single number tells us how a square matrix scales space—and whether its action can be undone."><div class="card-top"><span class="badge">02</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Engineering%20Mathematics/02_determinants-and-inverses.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Engineering%20Mathematics/02_determinants-and-inverses.html"><h3 class="card-title">Determinants and inverses</h3><p class="card-desc">A single number tells us how a square matrix scales space—and whether its action can be undone.</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Concept Bytes" data-search="concept bytes engineering mathematics systems of linear equations turn equations into a matrix, expose their constraints, and describe every solution."><div class="card-top"><span class="badge">03</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Engineering%20Mathematics/03_systems-of-equations.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Engineering%20Mathematics/03_systems-of-equations.html"><h3 class="card-title">Systems of linear equations</h3><p class="card-desc">Turn equations into a matrix, expose their constraints, and describe every solution.</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Concept Bytes" data-search="concept bytes engineering mathematics lu decomposition keep the elimination work: factor once, then solve triangular systems."><div class="card-top"><span class="badge">04</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Engineering%20Mathematics/04_lu-decomposition.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Engineering%20Mathematics/04_lu-decomposition.html"><h3 class="card-title">LU decomposition</h3><p class="card-desc">Keep the elimination work: factor once, then solve triangular systems.</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Concept Bytes" data-search="concept bytes engineering mathematics eigenvalues and eigenvectors which directions survive a linear transformation unchanged?"><div class="card-top"><span class="badge">05</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Engineering%20Mathematics/05_eigenvalues-eigenvectors.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Engineering%20Mathematics/05_eigenvalues-eigenvectors.html"><h3 class="card-title">Eigenvalues and eigenvectors</h3><p class="card-desc">Which directions survive a linear transformation unchanged?</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Concept Bytes" data-search="concept bytes engineering mathematics diagonalization &amp; cayley–hamilton a transformation can be hard in one coordinate system and simple in another. start with an actual vector."><div class="card-top"><span class="badge">06</span><div class="card-actions"><a class="pdf-chip" href="concept-bytes/Engineering%20Mathematics/06_diagonalization-cayley-hamilton.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="concept-bytes/Engineering%20Mathematics/06_diagonalization-cayley-hamilton.html"><h3 class="card-title">Diagonalization &amp; Cayley–Hamilton</h3><p class="card-desc">A transformation can be hard in one coordinate system and simple in another. Start with an actual vector.</p><span class="card-open">Open lesson &#8594;</span></a></article></div></section><section class="section cat-mt" id="mock-tests-walkthroughs" data-category="Mock Tests"><div class="section-head"><div><span class="kicker">Mock Tests</span><h2>Walkthroughs</h2></div><div class="section-right"><span class="count-chip">4</span></div></div><div class="grid"><article class="card" data-category="Mock Tests" data-search="mock tests walkthroughs wrong &amp; skipped question review one question per page, with original made easy diagrams/formatting preserved, independently verified line-by-line solutions, and mistake diagnoses for all 18 wrong or skipped questions fr..."><div class="card-top"><span class="badge">01</span><div class="card-actions"><a class="pdf-chip" href="mock-tests/01_made_easy_fst1_walkthrough.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="mock-tests/01_made_easy_fst1_walkthrough.html"><h3 class="card-title">Wrong &amp; Skipped Question Review</h3><p class="card-desc">One question per page, with original Made Easy diagrams/formatting preserved, independently verified line-by-line solutions, and mistake diagnoses for all 18 wrong or skipped questions fr...</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Mock Tests" data-search="mock tests walkthroughs computer networks-1: full solutions one question per page for the 11 questions you got wrong or skipped : the question exactly as printed, a first-principles walkthrough with runnable demos and diagrams, and a one-line gotc..."><div class="card-top"><span class="badge">02</span><div class="card-actions"><a class="pdf-chip" href="mock-tests/02_made_easy_topicwise17_computer_networks_1_solutions.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="mock-tests/02_made_easy_topicwise17_computer_networks_1_solutions.html"><h3 class="card-title">Computer Networks-1: Full Solutions</h3><p class="card-desc">One question per page for the 11 questions you got wrong or skipped : the question exactly as printed, a first-principles walkthrough with runnable demos and diagrams, and a one-line gotc...</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Mock Tests" data-search="mock tests walkthroughs incorrect &amp; skipped questions: full solutions test: gate 2026 – topicwise test-1 (theory of computation-1) , 17 questions. covered here: the 6 you got wrong or skipped. correct, hence not covered: q1, q2, q3, q6, q7, q10, q12, q14, q..."><div class="card-top"><span class="badge">03</span><div class="card-actions"><a class="pdf-chip" href="mock-tests/03_made_easy_topicwise01_theory_of_computation_1_solutions.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="mock-tests/03_made_easy_topicwise01_theory_of_computation_1_solutions.html"><h3 class="card-title">Incorrect &amp; Skipped Questions: Full Solutions</h3><p class="card-desc">Test: GATE 2026 – Topicwise Test-1 (Theory of Computation-1) , 17 questions. Covered here: the 6 you got wrong or skipped. Correct, hence not covered: Q1, Q2, Q3, Q6, Q7, Q10, Q12, Q14, Q...</p><span class="card-open">Open lesson &#8594;</span></a></article><article class="card" data-category="Mock Tests" data-search="mock tests walkthroughs digital logic-1: full solutions test: gate 2026-topicwise test-19 (digital logic-1) , 17 questions. this document covers only the 8 questions you got wrong or skipped (3 incorrect, 5 skipped), one per page, each with th..."><div class="card-top"><span class="badge">04</span><div class="card-actions"><a class="pdf-chip" href="mock-tests/04_made_easy_topicwise19_digital_logic_1_solutions.pdf" target="_blank" rel="noopener" title="Open printable PDF">PDF</a></div></div><a class="card-link" href="mock-tests/04_made_easy_topicwise19_digital_logic_1_solutions.html"><h3 class="card-title">Digital Logic-1: Full Solutions</h3><p class="card-desc">Test: GATE 2026-Topicwise Test-19 (Digital Logic-1) , 17 questions. This document covers only the 8 questions you got wrong or skipped (3 incorrect, 5 skipped), one per page, each with th...</p><span class="card-open">Open lesson &#8594;</span></a></article></div></section><section class="section cat-viz" id="visualizations-visualizations" data-category="Visualizations"><div class="section-head"><div><span class="kicker">Visualizations</span><h2>Visualizations</h2></div><div class="section-right"><span class="count-chip">1</span></div></div><div class="grid"><article class="card" data-category="Visualizations" data-search="visualizations visualizations why does s2 fail? "><div class="card-top"><span class="badge badge-dot">&#9670;</span><div class="card-actions"></div></div><a class="card-link" href="resources/Visualizations/shortest-path-edge-limit.html"><h3 class="card-title">Why does S2 fail?</h3><span class="card-open">Open lesson &#8594;</span></a></article></div></section>
+    <div id="emptyState" class="empty">No matching deliverables found. Press Esc to clear filter.</div>
+  </main>
+</div>
+
+<script>
+(() => {
+  const input = document.getElementById('searchInput');
+  const pills = Array.from(document.querySelectorAll('.pill'));
+  const cards = Array.from(document.querySelectorAll('.card'));
+  const sections = Array.from(document.querySelectorAll('.section'));
+  const empty = document.getElementById('emptyState');
+  let activeCat = 'all';
+
+  function applyFilter() {
+    const q = input.value.trim().toLowerCase();
+    let visibleTotal = 0;
+
+    cards.forEach(card => {
+      const catOk = activeCat === 'all' || card.dataset.category === activeCat;
+      const textOk = !q || card.dataset.search.includes(q);
+      const show = catOk && textOk;
+      card.classList.toggle('hidden', !show);
+      if (show) visibleTotal++;
+    });
+
+    sections.forEach(sec => {
+      const anyVisible = sec.querySelector('.card:not(.hidden)') !== null;
+      sec.classList.toggle('hidden', !anyVisible);
+    });
+
+    empty.style.display = visibleTotal === 0 ? 'block' : 'none';
+  }
+
+  pills.forEach(btn => {
+    btn.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  input.addEventListener('input', applyFilter);
+
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && document.activeElement !== input) {
+      e.preventDefault();
+      input.focus();
+    } else if (e.key === 'Escape') {
+      input.value = '';
+      activeCat = 'all';
+      pills.forEach(p => p.classList.toggle('active', p.dataset.filter === 'all'));
+      applyFilter();
+      input.blur();
+    }
+  });
+})();
+</script>
+</body>
+</html>
