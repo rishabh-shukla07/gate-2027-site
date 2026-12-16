@@ -1,0 +1,259 @@
+[
+ {
+  "n": 1,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 46\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nTo search element using, comparison based algo, which one is correct.\n\nA.\n\nExpected comparison is greater than 0.175 n.\n\nB.\n\nC.\n\nRandom searching at first 25% location of array for 90% time, then 75% location for 10% time.\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 66.9% students)\nAvg Attempt Rate:46.77%\nAvg Time Taken:\n148.45\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nNext\nBack to Results",
+  "figs": [
+   "q01_fig1.png",
+   "q01_fig2.png",
+   "q01_fig3.png",
+   "q01_fig4.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1785765579153.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1785765604091.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1785765627586.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1785765636271.png"
+  ]
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 124\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nSuppose you have a range from [1 \u2013 nlog n] integer values. Worst case time complexity of an\nefficient algorithm to sort n numbers chosen from this range?\n\nMarked Answer\nA.\n\n\u039f(n log n)\n\nB.\n\n\u039f(nlog n (log n)2)\n\nC.\n\n\u039f(nlog n)\n\nD.\n\n\u039f(log n)2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 79.07% students)\nAvg Attempt Rate:69.35%\nAvg Time Taken:\n112.95\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q02_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip6-1774259074625.png"
+  ]
+ },
+ {
+  "n": 3,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 187\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nConsider the following function, returning sum of the array:\n\nWhich of the following statements is/are correct?\n\nA.\n\nT(n) = \u039f(n log n), as algorithm splits array in two equal half.\n\nMarked Answer\nB.\n\nSpace complexity is \u039f(log n), due to recursion depth.\n\nMarked Answer\nC.\n\nLogic work correctly for all inputs.\n\nD.\n\nLogic fails for array size 1.\n\nAvg Attempt Rate:85.48%\nAvg Time Taken:\n152.05\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C, B, A\n\n(a, b, c)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1774258956472.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 227\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nWhich of the following statements is correct?\n\nA.\n\nInsertion sort always perform fewer comparison then selection sort.\n\nB.\n\nSelection sort always perform fewer swaps than insertion sort.\n\nC.\n\nInsertion sort is stable but not selection sort.\n\nD.\n\nFor reverse sorted array, both insertion and selection have same number of swaps.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 48.64% students)\nAvg Attempt Rate:82.9%\nAvg Time Taken:\n83.56\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nFor sorted array both selection and insertion sort have zero comparison.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 343\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nLet n is a natural number arr[n] is the n size array.\n\u2022 A is the minimum number of comparison required to get minimum and maximum of arr, when n is odd.\n\u2022 B is the minimum number of comparison required to get minimum and maximum of arr, when n is even.\nWhich of the following are true?\n\nMarked Answer\nA.\n\nB.\n\nMarked Answer\nC.\n\nD.\n\nAvg Attempt Rate:60.32%\nAvg Time Taken:\n176.12\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C, A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png",
+   "q05_fig2.png",
+   "q05_fig3.png",
+   "q05_fig4.png",
+   "q05_fig5.png",
+   "q05_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1774258843678.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1774258849155.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1774258853326.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip4-1774258857873.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1785765528383.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1785765536375.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 45\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider the statement for function f and g condition f(n) = \u039f(g(n)), \u2200n, n \u2265 n0.\n\nA.\n\nS1 is sometimes but, S2 is always true.\n\nB.\n\nIf f(n) \u2264 g(n), \u2200n >> 0, S1 is true not S2.\n\nC.\n\nS1 is always true, but S2 correctness depends on f \u22c5 g.\n\nD.\n\nS1 is false but S2 is always true.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 39.58% students)\nAvg Attempt Rate:61.94%\nAvg Time Taken:\n140.44\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\n(c)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1774258693557.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 263\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider the following statements:\n\nHow many number of correct statements?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:73.87%\nAvg Time Taken:\n136.84\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\n2\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png",
+   "q07_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip41-1774258548705.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip42-1774258566472.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 13\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nConsider the functions:\n\nA.\n\nOnly statement I is correct, statement II is incorrect because f2(n) = \u03bf( f3(n)).\n\nB.\n\nBoth statement are incorrect, f2 = \u03bf( f1(n)) contradicts 1.\n\nC.\n\nStatement II is correct, statement I is incorrect as f2(n) \u2260 \u0398( f3(n)).\n\nD.\n\nBoth statement are correct and f2(n) = w( f1(n)) and f2(n) = \u0398( f3(n)).\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 42.03% students)\nAvg Attempt Rate:44.52%\nAvg Time Taken:\n199.31\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png",
+   "q08_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip39-1774257260815.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip40-1774257482559.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 259\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nLet n be a sufficiently large positive integers.\n\nArrange in increasing asymptotic time complexity.\n\nA.\n\nB.\n\nC.\n\nMarked Answer\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 38.52% students)\nAvg Attempt Rate:82.9%\nAvg Time Taken:\n134.62\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\n(d)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q09_fig1.png",
+   "q09_fig2.png",
+   "q09_fig3.png",
+   "q09_fig4.png",
+   "q09_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip34-1774257161585.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip35-1774257186277.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip36-1774257194979.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip37-1774257203776.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip38-1774257212725.png"
+  ]
+ },
+ {
+  "n": 10,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Skipped\nTime Taken: 8\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider a variant of merge sort called delayed merge sort algorithm work like.\n\u2022 If the inut size n is power of 2, say n = 2k for some integer k \u2265 0, it recursively divides the array\nuntil each sub array has exactly 2 elements (i.e., stops dividing at size 2) and then begin the merging phase.\n\u2022 If n is not power of 2, it behaves exactly like standard merge sort.\nAssume that merging two sorted array of size a and b takes exactly (a + b \u2013 1) comparisons.\nLet T(n) be the total number of comparison performance by delayed merge sort.\nWhich of the following statements are correct?\n\nA.\n\nIf n = 2k, k \u2265 0, T(n) = n log n \u2013 n + 1 comparison.\n\nB.\n\nC.\n\nIf n \u2260 2k, k \u2265 0, T(n) = \u0398(n) comparison.\n\nD.\n\nIf n \u2260 2k, k \u2265 0, T(n) = \u039f(n log n) comparison.\n\nAvg Attempt Rate:51.94%\nAvg Time Taken:\n100.88\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q10_fig1.png",
+   "q10_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip32-1774256984029.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip33-1774257032444.png"
+  ]
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 79\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nConsider the following array index start with 0.\n\nTo search an element E.\nAverage number of comparison made by linear search = X\nAverage number of comparison made by binary search = Y\nValue of X + Y = ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:79.35%\nAvg Time Taken:\n132.44\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 8.5\n\n8.5\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png",
+   "q11_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip30-1774256883246.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip31-1774256909265.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 99\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nIn quick sort algorithm, recursion depth as the maximum number of rested recursive calls from\nthe top of the recursion tree to a leaf (base case) let n be the size of the input array.\nWhich of the following statement about the minimum and maximum possible recursion depth is\ncorrect?\n\nA.\n\nB.\n\nMarked Answer\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 70.87% students)\nAvg Attempt Rate:74.19%\nAvg Time Taken:\n66.63\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q12_fig1.png",
+   "q12_fig2.png",
+   "q12_fig3.png",
+   "q12_fig4.png",
+   "q12_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip25-1774256790436.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip26-1774256800441.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip27-1774256811572.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip28-1774256819885.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip29-1774256855878.png"
+  ]
+ },
+ {
+  "n": 13,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 180\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider the following pseudocode logic:\n\nA.\n\nOutput is 3 because match occurs at position 0, 2 and 5 in S2. Matching skips overlapping substring once founds.\n\nMarked Answer\nB.\n\nOutput is 1 because code is not considering overlapping strings.\n\nMarked Answer\nC.\n\nTime complexity is \u039f(n \u22c5 m) in worst case.\n\nD.\n\nGiven logic correctly detect overlapping pattern.\n\nAvg Attempt Rate:46.77%\nAvg Time Taken:\n120.94\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D, C\n\nIn worst case we run code \u039f(n \u22c5 m) .\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip24-1774256597330.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 206\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nConsider the following code segment:\n\nLet T(n) element the number of total iterations for given positive integer (n).\nWhich of the following is always true?\n\nMarked Answer\nA.\n\nT(n) = \u039f(n log n) and T(n) = \u03a9(log n) but not \u0398(n).\n\nB.\n\nT(n) = \u039f(n2) and T(n) = \u03a9(n) as inner loops run for \u0398(log n) times.\n\nC.\n\nT(n) = \u0398(n) as outer loops run for \u039f(n) times and inner loop runs for constant time.\n\nD.\n\nT(n) = \u039f(n) as outer and inner loop combine time complexity, does not go beyond this.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 53.3% students)\nAvg Attempt Rate:63.55%\nAvg Time Taken:\n115.73\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png",
+   "q14_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1785765461793.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1785765481147.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 264\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nLet the following be defined for all large n:\n\nWhich of the following statements is/are correct?\n\nA.\n\nMarked Answer\nB.\n\nC.\n\nD.\n\nAvg Attempt Rate:53.55%\nAvg Time Taken:\n118.78\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C, B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png",
+   "q15_fig2.png",
+   "q15_fig3.png",
+   "q15_fig4.png",
+   "q15_fig5.png",
+   "q15_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip17-1774256269106.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip18-1774256283866.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip19-1774256288820.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip20-1774256293688.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip21-1774256298109.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip22-1774256310183.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 236\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nLet\nIdentify the correct asymptotic behaviour.\n\nA.\n\nMarked Answer\nB.\n\nC.\n\nD.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nC (Chosen by 36.84% students)\nAvg Attempt Rate:42.9%\nAvg Time Taken:\n129.37\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png",
+   "q16_fig2.png",
+   "q16_fig3.png",
+   "q16_fig4.png",
+   "q16_fig5.png",
+   "q16_fig6.png",
+   "q16_fig7.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip10-1774256205368.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip11-1774256213008.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip12-1774256217126.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip13-1774256220970.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip14-1774256224936.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip15-1774256235336.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip16-1774256239770.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 84\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nUsing Masters theorem, what\u2019s the overall asymptotic running time of\n\n\nA.\n\nB.\n\nC.\n\nMarked Answer\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 79.6% students)\nAvg Attempt Rate:64.84%\nAvg Time Taken:\n70.83\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q17_fig1.png",
+   "q17_fig2.png",
+   "q17_fig3.png",
+   "q17_fig4.png",
+   "q17_fig5.png",
+   "q17_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1774256085732.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip6-1774256133409.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip7-1774256137932.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip8-1774256141915.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip9-1774256145696.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1785765409421.png"
+  ]
+ }
+]

@@ -1,0 +1,213 @@
+[
+ {
+  "n": 1,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 80\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nConsider the following pipeline design:\n\nWhich of the following statements are correct?\n\nA.\n\nPipeline cycle time is 12 ns.\n\nMarked Answer\nB.\n\nPipeline cycle time is 14 ns.\n\nMarked Answer\nC.\n\nPipeline takes 14 ns to complete the instruction when very large number of instructions are executed in the pipeline.\n\nMarked Answer\nD.\n\nPipeline takes 1456 ns time to complete 100 instructions.\n\nAvg Attempt Rate:92.47%\nAvg Time Taken:\n139.28\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D, B, C\n\n(b, c, d)\n\nReport Solution\nNext\nBack to Results",
+  "figs": [
+   "q01_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip72-1774261438830.png"
+  ]
+ },
+ {
+  "n": 2,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 53\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider 4 stage instruction pipeline executed on a system:\n\nIf all instructions are executed only once, what is the throughput of system?\n\nA.\n\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 76.28% students)\nAvg Attempt Rate:64.76%\nAvg Time Taken:\n146.46\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q02_fig1.png",
+   "q02_fig2.png",
+   "q02_fig3.png",
+   "q02_fig4.png",
+   "q02_fig5.png",
+   "q02_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip66-1774261385946.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip67-1774261401456.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip68-1774261405395.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip69-1774261409899.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip70-1774261413145.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip71-1774261423513.png"
+  ]
+ },
+ {
+  "n": 3,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 99\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nConsider 5-stage pipeline with stage delays as 150, 120, 160, 180 and 140 ns respectively. Registers that are used between every two stages have a delay of 5 ns each. The total time taken to process 1000 data items on this pipeline will be ________ (in \u03bcsec up to 2 decimal places).\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:86.75%\nAvg Time Taken:\n125.81\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 185.5 - 185.9\n\n(185.74) [185.50 - 185.90]\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip65-1774261352712.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 85\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nConsider the following statements:\nS1 : Relative addressing mode is best suited for calculate the target address in a branch instruction.\nS2 : Immediate addressing mode is best suited for specifying the target address in a branch instruction.\nS3 : Base register addressing mode can be used in branch instructions where the target segment base address is stored in a register.\nWhich of the following is correct?\n\nA.\n\nOnly S1 and S2\n\nMarked Answer\nB.\n\nOnly S1 and S3\n\nC.\n\nOnly S2 and S3\n\nD.\n\nAll S1, S2 and S3\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 74.06% students)\nAvg Attempt Rate:80.12%\nAvg Time Taken:\n78.89\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nRelative addressing mode is best suited for specifying the target address in a branch instruction.\nEX: Branch > 0 \u2013 16(PC)\nImmediate addressing is used to provide constant data values embedded in the instruction.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 196\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nConsider the following format:\n\nWhich of the following represents the value (> 16)10.\n\nMarked Answer\nA.\n\n0 100011 110100000\n\nB.\n\n0 011110 001011111\n\nC.\n\n0 100010 0000100111\n\nMarked Answer\nD.\n\n0 100100 001010000\n\nAvg Attempt Rate:60.54%\nAvg Time Taken:\n275.86\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png",
+   "q05_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip63-1774261129447.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip64-1774261176239.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 21\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider the following code executed on a 32 bits hypothetical CPU, stored in the memory with a starting address of (4000)10. CPU cycle time is 2 ns. Each instruction on average takes 5 cycles to complete. Interrupt sub program takes 20 cycles to complete.\n\nIn the program execution interrupt occurred, during the execution of ADD instruction and MUL\ninstruction. What is the program execution time in (ns)?\n\nA.\n\n70 ns\n\nB.\n\n160 ns\n\nC.\n\n150 ns\n\nD.\n\n190 ns\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 73.74% students)\nAvg Attempt Rate:59.64%\nAvg Time Taken:\n184.31\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png",
+   "q06_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip61-1774261065528.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip62-1774261114060.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 240\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider the following machine instruction:\n\nFour stage pipeline, IF (fetch), ID (decode and operand fetch), IE (execute), WB (write back), are used. No data forwarding is present in the pipeline [Each operation takes one cycle in pipeline].\nWhich one of the following is true?\n\nA.\n\nI2 \u2013 I4 have structural dependency and I3 \u2013 I4 have WAR dependency.\n\nB.\n\nI1 \u2013 I2 have RAW dependency, but it will not create any hazard in pipeline.\n\nMarked Answer\nC.\n\nI2 causes stalls in the pipeline to maintain data integrity.\n\nMarked Answer\nD.\n\nThere are 2 RAW dependencies and one WAW dependency in the pipeline.\n\nAvg Attempt Rate:81.02%\nAvg Time Taken:\n178.05\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D, C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png",
+   "q07_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip59-1774260927723.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip60-1774261018668.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 247\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nThe following assembly code is to be executed in a 3-stage pipelined processor with hazard\ndetection and resolution in each stage. The stage are IF, OF (one or more as required) and execution (including write-back operation). What are the number of possible RAW, WAW and WAR hazards in the execution of the code.\n\nA.\n\n6, 1, 2\n\nB.\n\n5, 3, 3\n\nC.\n\n5, 3, 2\n\nMarked Answer\nD.\n\n3, 1, 2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 44.49% students)\nAvg Attempt Rate:73.8%\nAvg Time Taken:\n154.42\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png",
+   "q08_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip57-1774260883505.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip58-1774260908115.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 93\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nConsider the following sequence of instructions:\n\nThe ALU operation instruction size are 32 bits, data transfer instructions are 64 bits and branch instruction size are 16 bits.\nAssume the program is loaded into memory starting at address 4000 (decimal). If an interrupt\noccurs during the execution of the HALT instruction, what is the return address pushed onto the stack?\n\nA.\n\n4019\n\nB.\n\n4023\n\nC.\n\n4024\n\nD.\n\n4033\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 71.36% students)\nAvg Attempt Rate:59.94%\nAvg Time Taken:\n155.35\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q09_fig1.png",
+   "q09_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip55-1774260825994.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip56-1774260860470.png"
+  ]
+ },
+ {
+  "n": 10,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 241\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider 1 GHz clock frequency processor, uses different operand access modes shown below:\n\nAssume that 8 cycle consumed for memory reference, 4 cycles consumed for arithmetic computation and 0 cycles consumed when the operand is in register instruction itself. What is the average operand fetch rate (in million words/sec) of the processor?\n\nA.\n\n117.45 M words/sec\n\nB.\n\n113.63 M words/sec\n\nC.\n\n217.45 M words/sec\n\nD.\n\n316.45 M words/sec\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 64.86% students)\nAvg Attempt Rate:22.29%\nAvg Time Taken:\n157.23\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q10_fig1.png",
+   "q10_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip53-1774260774513.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip54-1774260808914.png"
+  ]
+ },
+ {
+  "n": 11,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 40\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nConsider 16 bits CPU used to execute the following code.\nSystem supports 1 word opcode and 2 word address @ symbol uses indirect AM, [ ] symbol uses direct AM. Register R2 is designated as index register. Following code is used to execute in the CPU. Instruction follows the standard syntax.\nCode:\n\nNumber of memory references required to access the data is ________ where I4 to I6 instructions are executed 5 times in the code.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:51.81%\nAvg Time Taken:\n101.76\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 45\n\n45\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png",
+   "q11_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip51-1774260699373.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip52-1774260748931.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 209\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nConsider 3 ns CLK cycle CPU which consumes 4 cycles for data transfer instruction, 8 cycles for\u00a0ALU instruction. 6 cycles for branch instruction, relative frequencies of these instructions are\u00a030%, 60% and 10% respectively. System is enhanced with a respective speedups of 2, 1.6 and 2. Performance gain of an enhanced system is ________? (Upto 2 decimal places)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:33.73%\nAvg Time Taken:\n117.34\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 1.69\n\n1.69\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q12_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip50-1774260663539.png"
+  ]
+ },
+ {
+  "n": 13,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 46\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider a hypothetical CPU which supports 200 instructions with a CPI of 13. Hardware contain\n300 control signals, 16 flags and uses 24 branch conditions. Micro instruction is designed with\n6 control signals. Size of a CDR register in the control unit design is ________ (in bits)?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:25%\nAvg Time Taken:\n70.24\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 75\n\n75\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip49-1774260629096.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 313\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nConsider a 32 bits hypothetical CPU which supports instruction with 2 register operands, memory\noperands and 2 immediate constant fields. System supports 100 instructions, 60 registers with a\nregister wide of 32 bits, 4 MB RAM and 13 bits constant size. Program contain 240 Instructions.\nNumber of bytes required to stored the program is _________.\n\nA.\n\n2010\n\nB.\n\n2160\n\nC.\n\n2400\n\nD.\n\n1620\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 51.75% students)\nAvg Attempt Rate:34.34%\nAvg Time Taken:\n136.89\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip48-1774260611866.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 478\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nConsider the following format:\n\nWhat is the Hexa decimal equivalent in the memory after adding the following data.\n1.1011001000 * 2+8\n1.0010100011 * 2+4\n\nA.\n\n(DF12)H\n\nMarked Answer\nB.\n\n(5F12)H\n\nC.\n\n(612F)H\n\nD.\n\n(F125)H\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 65.56% students)\nAvg Attempt Rate:27.11%\nAvg Time Taken:\n129.99\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png",
+   "q15_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip46-1774260522873.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip47-1774260579869.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 109\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nMatch List-I (Characteristics) with List-II (Processors) and select the correct answer using the codes given below the lists:\n\nA.\n\na\n\nB.\n\nb\n\nMarked Answer\nC.\n\nc\n\nD.\n\nd\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 46.7% students)\nAvg Attempt Rate:68.37%\nAvg Time Taken:\n79.1\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\n(c)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip45-1774260485107.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 133\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nA CPU has 24 bits instructions and memory is byte addressable.\nConsider the following below code:\n\nIf Branch == 0, X[PC] is supposed to skip the loop and go directly to MOV R2, SUM what should be value of X.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:28.31%\nAvg Time Taken:\n72.39\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 9\n\n9\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q17_fig1.png",
+   "q17_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip43-1774260427849.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip44-1774260450792.png"
+  ]
+ }
+]

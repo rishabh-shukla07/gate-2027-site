@@ -1,0 +1,173 @@
+[
+ {
+  "n": 1,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 92\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nWhich of the following is true about implementing queue using linked list?\n\nA.\n\nIn enqueue operation, if new node is inserted at the beginning of linked list, then in dequeue\noperation node must be removed from end, with time complexity of \u039f(n).\n\nB.\n\nIn enqueue operation, if new node is inserted at the end, then in dequeue operation node\nmust be removed from the beginning.\n\nMarked Answer\nC.\n\nBoth (a) and (b)\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 63.95% students)\nAvg Attempt Rate:86.96%\nAvg Time Taken:\n94.15\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nTo keep the first in first out order a queue can be implemented using linked list in 2 ways\n\u2022 If a new node is inserted at the beginning of linked list, then in dequeue operation node must\u00a0be removed from end.\n\u2022 If new node is inserted at the end of linked list then, in dequeue operation, node must be\u00a0removed from beginning.\n\nReport Solution\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 69\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider the following two functions:\n\nThe output printed when call2 (6) is called is\n\nA.\n\n6 5 4 3 2 1 2 3 4 6\n\nB.\n\n6 5 4 3 2 1 5 4 3 2\n\nMarked Answer\nC.\n\n6 5 4 3 2 1 2 3 4 5\n\nD.\n\n6 6 5 5 4 4 3 3 2 2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 79.49% students)\nAvg Attempt Rate:89.24%\nAvg Time Taken:\n219.26\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q02_fig1.png",
+   "q02_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip13-1775450464616.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip14-1775450522326.png"
+  ]
+ },
+ {
+  "n": 3,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 228\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nConsider the following program along with push and pop operations on stack which can contain\u00a0atmost 8 element at a time:\nvoid main( \u00a0)\n{ stack S;\nint num;\nprintf (\u201center the input\u201d);\nscanf (\u201c%d\u201d, & num);\nwhile (num! = 0)\n{\nif (!full (S))\n{\npush (S, num %2);\nnum = num / 2;\n}\nelse\n{\nprintf (\u201cstack overflow\u201d);\nexit (0);\n}\n}\nThe value 156 is given as input to the program then value present in stack from top to bottom will\u00a0be _________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:75.06%\nAvg Time Taken:\n230.81\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 10011100\n\nThe given program compute the binary value of decimal number 156.\nHence, the output received will be 10011100.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 230\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nA.\n\n0\n\nB.\n\nn2\n\nC.\n\nMarked Answer\nD.\n\nNone of these\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nC (Chosen by 46.62% students)\nAvg Attempt Rate:71.17%\nAvg Time Taken:\n148.66\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q04_fig1.png",
+   "q04_fig2.png",
+   "q04_fig3.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip10-1775450262733.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip11-1775450307964.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip12-1775450326670.png"
+  ]
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 101\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nWhich of the following are true?\n\nMarked Answer\nA.\n\nIf the requirement is frequent insertion and deletion then linked list is best suitable compare\u00a0to array.\n\nB.\n\nArray is best suitable if the requirement dynamic is nature.\n\nC.\n\nSize of pointer variable will change depending on data type in the same system.\n\nMarked Answer\nD.\n\nOnly postorder traversal of BST is given, then we can construct unique binary tree.\n\nAvg Attempt Rate:90.85%\nAvg Time Taken:\n84.8\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, D\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 6,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 86\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nWhich of the following are true?\n\nA.\n\nScope of a static variable is entire program.\n\nMarked Answer\nB.\n\nMalloc( ) always by default return void pointer.\n\nC.\n\nMalloc( ) returns NULL when the memory is full.\n\nMarked Answer\nD.\n\nAuto variable memory allocated in data segment of memory.\n\nAvg Attempt Rate:88.79%\nAvg Time Taken:\n63.62\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, C\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 7,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 45\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider the following code:\nstruct value {\nint data;\nint * next;\n} ;\nint x[ ] = {10, 20, 30};\nint y[ ] = {5, 15, 25};\nint main( ) {\nstruct value list[ ] = { {2, x + 1}, {4, y}, {6, y + 1}\n} ;\nstruct value * p = list;\nprintf(\u201c%d\u201d, ++p \u2192 data);\nprintf(\u201c%d\u201d, * ++(p \u2192 next));\n// Line 1\np++;\nprintf(\u201c%d\u201d, *(p \u2192 next + 2)\u2013 \u2013); // Line 2\np++;\nprintf(\u201c%d\u201d, \u2013 \u2013 *(++ (p \u2192 next))); // Line 3\nreturn 0;\n}\nWhich of the following option is correct?\n\nA.\n\np points to list [1] and prints 30 on screen after line 1 executes.\n\nB.\n\np points to list [1] and prints 7 on screen after line 2 executes.\n\nC.\n\np points to list [2] after line 3 executes.\n\nD.\n\np points to list [2] after line 3 executes.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 44% students)\nAvg Attempt Rate:22.88%\nAvg Time Taken:\n185.25\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png",
+   "q07_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip8-1775450020555.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip9-1775450039041.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 81\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nWhich of the following is TRUE?\n\nA.\n\nMalloc returns NULL, when memory is full.\n\nB.\n\nWriting equivalent non-recursive program for non-tail recursion is very easy using for loop.\n\nMarked Answer\nC.\n\nLife time of allocated memory in heap segment is entire program execution time.\n\nMarked Answer\nD.\n\nFor static variable memory allocated in the stack segment area.\n\nAvg Attempt Rate:83.07%\nAvg Time Taken:\n64.56\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C, A\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 118\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nConsider the following postfix expression.\n10 2 3 4 \u2217 + 5 \u2013 / 6 2 + \u2217\nEvaluate the result of the expression and determine the maximum stack depth during the evaluation\u00a0process. (Assume integer arithmetic for all operations)\n\nA.\n\n6, 5\n\nMarked Answer\nB.\n\n8, 4\n\nC.\n\n12, 4\n\nD.\n\n9, 5\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 91.25% students)\nAvg Attempt Rate:73.23%\nAvg Time Taken:\n159.19\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q09_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip7-1775449852316.png"
+  ]
+ },
+ {
+  "n": 10,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 159\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider a 2D-array with base address 1005, elements are stored in row major order and each\u00a0element is of size 4. If array is A[\u20137 ..... 93] [\u20133 ..... 97 ]. What is the address of A[23] [31]?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:68.42%\nAvg Time Taken:\n159.99\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 13261\n\nBase address = 1005\nA[i][j] = Base address + Size \u00d7 [i \u2013 RowX] + [ j \u2013 ColX]\n{RowX =\u00a0lower index in row, ColX = lower index in column}\nwhere n is the total number of elements in a column.\nNumber of rows covered = 23 \u2013 (\u20137) = 30\nNumber of column covered = 31 \u2013 (\u20133) = 34\nTotal number of elements in a column = 97 \u2013 (\u20133) = 101\nAddress A[23] [31 = 1005 + 4 \u00d7 ((23 \u2013 (\u20137)) \u00d7 100 + 34)\n= 1005 + 4 [30 \u00d7 101 + 34] = 13261\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 223\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nWhich of the following statements is/are correct?\n\nMarked Answer\nA.\n\nIn BST, the time taken to find a non-existent elements \u2018x\u2019 in the best case is \u039f(1).\n\nMarked Answer\nB.\n\nIn AVL, the time taken to find a non-existent element \u2018x\u2019 in the best case is \u039f(log n).\n\nMarked Answer\nC.\n\nIn binary tree, the time taken to find a non-existent element \u2018x\u2019 in the best case is \u039f(n).\n\nD.\n\nIn Minheap Tree, the time taken to find a non-existent element in the best case is \u039f(1).\n\nAvg Attempt Rate:81.24%\nAvg Time Taken:\n72.71\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, C, D\n\nIn BST, time taken to find non existent element in best case is \u039f(1).\nFor consider a BST as,\n\n\nIf we tries to find element 0, we only need one comparison to figure out that it will not be in BST.\u00a0Hence only \u039f(1) time.\nSo, statement \u20181\u2019 is true.\nStatement \u20182\u2019 is true since AVL tree is balanced BST which can\u2019t have skew structure.\nStatements \u20183\u2019 is also true, since in binary tree we need to check all the nodes.\nStatements \u20184\u2019 is also true, if the value of non existential element is smaller than root node itself.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip6-1775449604699.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 91\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nWhich of the following is true?\n\nA.\n\nOnly preorder traversal of a binary tree is given, then we can construct unique binary tree.\n\nMarked Answer\nB.\n\nInorder traversal of BST is always sorted order.\n\nMarked Answer\nC.\n\nSearch time complexity of an element in AVL tree \u039f(log n).\n\nD.\n\nStatic variable scope is entire programs.\n\nAvg Attempt Rate:87.87%\nAvg Time Taken:\n49.94\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, C\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 13,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 122\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider the following infix expression:\n(A \u2013 B \u2013 C) + D / E * (F + G)\nWhich of the following prefix expression is equivalent to above infix expression?\n\nA.\n\n+ \u2013 A \u2013 B C * / D E + F G\n\nB.\n\n+ \u2013 \u2013 A B C / D * E + F G\n\nC.\n\n+ \u2013 \u2013 A B C D E / * + F G\n\nMarked Answer\nD.\n\n+ \u2013 \u2013 A B C * / D E + F G\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 73.96% students)\nAvg Attempt Rate:82.61%\nAvg Time Taken:\n121.59\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1781764015632.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 419\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nConsider the following mutually recursive function:\nint F(int n) {\nif(n <= 0) return 2;\nif(n % 3 == 0)\nreturn G(n \u2013 1) * F(n \u2013 2);\nelse\nreturn G(n \u2013 2) \u2013 F(n \u2013 1);\n}\nint G(int n) {\nif(n <= 1) return 1;\nreturn F(n \u2013 3) + G(n \u2013 2);\n}\nWhat does the F(F(7)) returns?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:38.44%\nAvg Time Taken:\n206\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1775449323990.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Skipped\nTime Taken: 135\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nConsider the following C code:\n# include <stdio.h>\nint main( ) {\nint i, val = 0;\nfor(i = 0, i < 4; i++) {\nswitch((val += 1) % 4) {\nCase 0: printf(\u201cZero\u201d);\nCase 1: printf(\u201cOne\u201d); break;\nCase 2: printf(\u201cTwo\u201d);\ndefault: printf(\u201cDefault\u201d);\n}\n}\nreturn 0;\n}\nWhich of the following statement(s) are true?\n\nA.\n\nThe total number of times printf is called is 7.\n\nB.\n\nThe default case executes exactly twice.\n\nC.\n\nThe loop runs 4 times but only 2 switch cases are ever matched.\n\nD.\n\nThe value of val reaches 4 by the end of the loop.\n\nAvg Attempt Rate:71.62%\nAvg Time Taken:\n162.44\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip4-1775449264627.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 172\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nConsider the following C code:\n\nAfter the program is executed, what will be printed?\n\nMarked Answer\nA.\n\n7 4 8 12 8 13\n\nB.\n\n7 10 8 12 6 13\n\nC.\n\n7 4 6 12 6 13\n\nD.\n\n7 6 8 12 8 13\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 62.3% students)\nAvg Attempt Rate:41.88%\nAvg Time Taken:\n130.66\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png",
+   "q16_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1775449065265.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1775449127080.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 299\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nConsider the following C program:\n\nHow many times, sum will be printed and sum value when the program is executed.\n\nA.\n\n5, 3.94\n\nB.\n\n6, 3.85\n\nC.\n\n5, 3.85\n\nMarked Answer\nD.\n\n6, 3.94\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 55.02% students)\nAvg Attempt Rate:52.4%\nAvg Time Taken:\n206.9\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q17_fig1.png",
+   "q17_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1775448959172.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1775449012902.png"
+  ]
+ }
+]

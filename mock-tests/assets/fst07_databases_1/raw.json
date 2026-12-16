@@ -1,0 +1,177 @@
+[
+ {
+  "n": 1,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 262\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nConsider a relation R(A, B, C, D, E, G, H) with the following set of functional dependencies.\nF = {CD \u2192 A, EC \u2192 H, EG \u2192 A, BE \u2192 CD, EC \u2192 B}\nAssume all attribute are atomic and R is in 1NF.\nNumber of the candidate keys present in F is/are?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:89.6%\nAvg Time Taken:\n270.87\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\n\nEG are essential attribute, [BEG] and [CEG] are candidate keys.\n\nReport Solution\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 151\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider the following relation R(A, B, C, D, E, F) and functional dependencies.\nA \u2192 B, B \u2192 C, C \u2192 D, A \u2192 E, E \u2192 F\nWhich of the following valid decomposition of R is not in 3NF but in 2NF?\n\nA.\n\nR1\u00a0(A, B, C), R2(A, E, F), R3\u00a0(B, D)\n\nB.\n\nR1\u00a0(A, B, C), R2(A, E, F), R3 (B, D)\n\nMarked Answer\nC.\n\nR1 (A, B, C, D), R2(A, E, F)\n\nD.\n\nR1 (A, B, C), R2(A, E), R3 (E, F)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 66.26% students)\nAvg Attempt Rate:70.23%\nAvg Time Taken:\n213.62\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q02_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip59-1775206273385.png"
+  ]
+ },
+ {
+  "n": 3,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 175\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nConsider the following statements regarding database normalization:\nS1\u00a0: Every decomposition which satisfies 3NF is always lossless and dependency preserving.\nS2: Every decomposition which satisfies 2NF removes partial dependency but transitive\u00a0dependency may still exist.\nS3\u00a0: Every decomposition which satisfies BCNF is always lossless, but may/may not functional\u00a0dependency preserving.\nS4\u00a0: \u2203 Relation whose decomposition is in BCNF, lossless and dependency preserving.Number of incorrect statements is/are ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:88.44%\nAvg Time Taken:\n99.33\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2\nEvery relation possible to decompose 3NF, LLJ and DP.\nNPA transitively determine by SK : (not allowed in 3NF).\nEvery relation possible to decompose into BCNF with LLJ.\nNot every relation possible to decompose into BCNF with LLJ and DP.\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 346\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nA.\n\nD1, D2\u00a0are lossless and not dependency preserving.\n\nB.\n\nD1 is lossy, D2 is lossless and D2 is not dependency preserving but D1 is.\n\nC.\n\nD2 is lossy, D1 is lossless and D1 is not dependency preserving but D2 is.\n\nMarked Answer\nD.\n\nD2 is lossless, D1 is lossy and D1, D2 are not dependency preserving.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 52.63% students)\nAvg Attempt Rate:71.39%\nAvg Time Taken:\n249.9\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nD1 is lossy and not dependency preserving. D1 lossless and not dependency preserving.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q04_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip58-1775205669697.png"
+  ]
+ },
+ {
+  "n": 5,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 43\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nA.\n\n(a)\n\nB.\n\n(b)\n\nC.\n\n(c)\n\nD.\n\n(d)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 74.24% students)\nAvg Attempt Rate:57.23%\nAvg Time Taken:\n117.88\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\n(a)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip57-1775205602227.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 16\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nGiven the following ER diagram, identify which one of the options below will produce the same\u00a0relational schema.\n\nA.\n\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 31.05% students)\nAvg Attempt Rate:71.68%\nAvg Time Taken:\n589.11\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nComposite attribute have minimum two attribute.\nSo option (a), (b) are incorrect.\nOption (d) have missing [DOB] attribute.\nOption (c) is right because [Age] is a derived attribute no present in final schema.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png",
+   "q06_fig2.png",
+   "q06_fig3.png",
+   "q06_fig4.png",
+   "q06_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip52-1775205486108.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip53-1775205499200.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip54-1775205513532.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip55-1775205526139.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip56-1775205547372.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 195\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider a B-tree used to index a file containing 177 \u00d7 105 records. Each record has a search key\u00a0of 2B and record pointer of 8B. The size of a block pointer is 16 B and block size is 1024 B.\u00a0Determine the number of levels in a B-tree constructed with maximum height assuming the leaf\u00a0nodes do not allocate space for block pointers. (Assume root at level 1)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:33.24%\nAvg Time Taken:\n142.75\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 6\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip51-1775205428947.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 17\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nA sorted data file on Anum contains 150000 students records, stored on a harddisk with block\u00a0size of 4096 B. Each record includes, candidate key Anum of size 5 B and an alternate key Bnum\nof size 9 B.\nSize of block pointer is 4 B and record pointer is 8 B. Only 95% of each disk block is usual due to\nalignment and storage overheads.\nAssume no index entry spans across disk blocks.\nHow many disk blocks are required to store the second index file, if first level index built-on\u00a0Bnum.\n\nA.\n\n4\n\nB.\n\n3\n\nC.\n\n5\n\nD.\n\n2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 48.1% students)\nAvg Attempt Rate:22.83%\nAvg Time Taken:\n92.96\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip50-1775205359743.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 183\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nIn the context of index file structures used in database, consider the following three alternatives\u00a0for storing data entries in an index.\nA1 : Each data entry with key k is an actual data record with search key k.\nA2 : Each data entry is a pair (k, rid), where rid is the record id of data record with search key k.\nA3 : Each data entry is a pair (k, rid-list), where rid-list is the list of all record id\u2019s with search key k.\u00a0Which of the following statements are correct?\n\nMarked Answer\nA.\n\nA1\u00a0act as a specialized fill organization that can substitute a sorted or unsorted file.\n\nMarked Answer\nB.\n\nBoth A2 and A3 decouple the index structure from the underlying file organization used for\u00a0storing data records.\n\nC.\n\nA3 improves space utilization compared to A2,but requires entities to be of fixed length.\n\nMarked Answer\nD.\n\nA3 while saving space, reduce redundancy but introduce variable length data entries.\n\nAvg Attempt Rate:41.33%\nAvg Time Taken:\n71.8\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, D\n\n(a) If the index directly stores full data record (A1) there\u2019s number need to go elsewhere for the\nactual data, so it behave like a file itself, not pointer based index.\n(b) A2 and A3\nhave entries point to record. So it does not matter how or where the actual record\none stored.\n(c) A3 size depends on rid-list size, depends on how many records share the same key.\n(d) Instead of repeating (k, rid) for every record (A2) A3 groups all rid together saving space.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 284\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nA.\n\nThe dependency leadID \u2192 DepID causes redundancy unless leadID is a candidate key.\n\nMarked Answer\nB.\n\nleadID and RevID may belong to different departments without violating any integrity\u00a0constraint.\n\nMarked Answer\nC.\n\nProject and Employee relations have same normal form and more redundancy than department\u00a0relation.\n\nD.\n\nThe schema violates referential integrity if EID is not NULL and leadID, RevID is NULL.\n\nAvg Attempt Rate:41.33%\nAvg Time Taken:\n106.75\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C, A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q10_fig1.png",
+   "q10_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip49-1775203299090.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip48-1775203287949.png"
+  ]
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 126\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nIn a relational database, which of the following statements about referential integrity is/are\u00a0incorrect?\n\nMarked Answer\nA.\n\nA foreign key must reference a primary key in another table.\n\nB.\n\nA foreign key can accept NULL values if the foreign key relationship is optional.\n\nC.\n\nIf a tuple is deleted from the parent table, all referencing tuples in the child must be deleted.\n\nD.\n\nA foreign key constraint is used to establish relationship between two table.\n\nAvg Attempt Rate:86.99%\nAvg Time Taken:\n69.51\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, C\nA foreign key can reference either a primary key or a set of columns having a UNIQUE\u00a0constraint in the referenced table. Therefore, it is not necessary for a foreign key to reference\u00a0only a primary key. So, option (a) is incorrect.\nA foreign key column can contain NULL values, provided the column is not declared NOT\u00a0NULL and the applicable constraints permit it. A NULL foreign key does not violate referential\u00a0integrity. So, option (b) is correct.\nDeleting a tuple from the parent table does not necessarily require deleting all referencing\u00a0tuples from the child table. The deletion behaviour depends on the specified referential action,\u00a0such as CASCADE, RESTRICT, NO ACTION or SET NULL. So, option (c) is incorrect.\nA foreign key constraint establishes and enforces a relationship between tables by ensuring\u00a0that non-NULL foreign key values correspond to valid referenced values. So, option (d) is\u00a0correct.\n\nTherefore, options (a) and (c) are incorrect.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 12,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 52\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nIn a relation R(A1, A2, ..... An). The set of attributes \u2211 \u2286 R{A1, A2, ..... An} is called a superkey if :\n\nA.\n\n\u2211+ = R{A2, A3, ..... An} and \u2211 may not minimal.\n\nB.\n\n\u2211+ = R{A1, A2, ..... An-1} and \u2211 is\u00a0 minimal.\n\nMarked Answer\nC.\n\n\u2211+ = R{A1, A2, ..... An} and \u2211 may not minimal.\n\nD.\n\n\u2211+ = R{A1, A3, ..... An} and \u2211 is\u00a0 minimal.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 68.13% students)\nAvg Attempt Rate:72.54%\nAvg Time Taken:\n59.56\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\n[Superkey = Candidate key + Optional attributes]\nA candidate key is always a super key but a super key may not be a minimal candidate key (it\nmay have extra attributes).\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 13,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 341\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider a relation R(A, B, C, D, E, F) with the following functional dependencies.\u00a0 {AB \u2192 C, C \u2192 D, AF \u2192 B, B \u2192 E}\nWhich of the following is/are true?\n\nMarked Answer\nA.\n\nRelation is in 2NF, but not in 3NF.\n\nB.\n\n{B \u2192 E} is a partial dependency, so relation violates 2NF.\n\nMarked Answer\nC.\n\nThe FD : {C \u2192 D} violates BCNF, as C is not a super key.\n\nD.\n\nReplacing {C \u2192 D} with {AB \u2192 D} and keeping all other FD\u2019s, make the relation BCNF\u00a0complaint.\n\nAvg Attempt Rate:80.64%\nAvg Time Taken:\n158.14\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, C\n\nAF is the only candidate key.\n\u2022 No partial dependency exist, so relation is in 2NF.\n\u2022 There exist transitive dependency from AF \u2192 B \u2192 E hence relation is not in 3NF.\n\u2022 Replacing FD : {C \u2192 D} with {AB \u2192 D} do not make relation in BCNF.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 14,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 185\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nConsider a relation R(A, B, C, D, E) with the following set of FD\u2019s.\nF = {A \u2192 BC, AB \u2192 D, B \u2192 E, AC \u2192 D, C \u2192 B, D \u2192 E, A \u2192 C}\nWhich of the following are correct canonical covers (minimal FD\u2019s) of the given set of functional\ndependencies?\n\nA.\n\n{B \u2192 E, AC \u2192 D, D \u2192 E, C \u2192 B, A \u2192 C}\n\nB.\n\n{A \u2192 D, C \u2192 B, A \u2192 C, B \u2192 E, D \u2192 E}\n\nC.\n\n{B \u2192 E, AB \u2192 D, D \u2192 E, C \u2192 B, A \u2192 C}\n\nD.\n\n{A \u2192 D, B \u2192 E, D \u2192 C, C \u2192 B, A \u2192 C}\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 64.4% students)\nAvg Attempt Rate:72.25%\nAvg Time Taken:\n188.1\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nTo check which options are valid canonical covers,\n\u2022 The closure of each option is equal to the closure of original FD\u2019s.\n\u2022 There are no extraneous attributes.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 15,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 54\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nConsider an ER model A, X, B, Y are the entity sets connected by relationship.\nR1 (M : 1), R2 (M : 1), R3 (1 : M), R4 (M : N), R5 (1 : 1)\n\nMinimum number of relation generates, in relational model is R and all relations are in 3NF.\u00a0Then number of foreign keys present in R?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:47.4%\nAvg Time Taken:\n73.07\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 8\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png",
+   "q15_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip44-1775202300995.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip45-1775202332763.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 163\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nMarked Answer\nA.\n\nInserting the tuple (NULL, X) in R, where X does not exists in D in S.\n\nMarked Answer\nB.\n\nUpdating the tuple (X, Y) with (Z, Y) in S where X does not exist in A in R.\n\nMarked Answer\nC.\n\nDeleting the tuple (X, Y) in R, where X exist in C is S but Y does not exist in D in S.\n\nD.\n\nInserting the tuple (X, Y) in R, where X does not exists in C in S.\n\nAvg Attempt Rate:60.98%\nAvg Time Taken:\n110.68\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png",
+   "q16_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip42-1775202100849.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip43-1775202115258.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 10\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nConsider an ER model with multiple entries and relation. [None of the attribute entry is NULL]\u00a0Suppose a relational schema is derived from this ER model.\n\nX : Minimum number of relations generated if all the resulting relation are in 3NF and allow\u00a0NULL values.\nY : Minimum number of relations generated if all the resulting are in 3NF and do not allow\u00a0NULL values.\nValues of X and Y are?\n\nA.\n\nX = 3, Y = 5\n\nB.\n\nX = 4, Y = 6\n\nC.\n\nX = 3, Y = 6\n\nD.\n\nX = 4, Y = 6\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 45.28% students)\nAvg Attempt Rate:30.64%\nAvg Time Taken:\n64.32\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q17_fig1.png",
+   "q17_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip40-1775201938583.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip41-1775202005240.png"
+  ]
+ }
+]
