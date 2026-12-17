@@ -1,0 +1,167 @@
+[
+ {
+  "n": 1,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 52\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nconsider the following statements:\n1. Loop instructions cannot be interrupted till they complete.\n2. Nearest cylinder next disk scheduling strategy gives the best throughput in comparison to\u00a0first come first serve scheduling strategy.\n3. Using large file block size in a fixed block size file system leads to poor disk throughput.\nWhich of the above statements are false?\n\nA.\n\nOnly 1\n\nB.\n\nOnly 1, 2 and 3\n\nC.\n\nOnly 1 and 3\n\nD.\n\nOnly 2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 43.02% students)\nAvg Attempt Rate:70.78%\nAvg Time Taken:\n95.92\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nCPU senses interrupt request line after every instruction.\n2. Nearest cylinder next disk scheduling strategy gives the best throughput but the only problem\u00a0is it can lead to starvation.\n3. Using large file block size in a fixed block size file system leads to better disk throughput but\u00a0poor disk space utilization.\n\nReport Solution\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 410\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider a system allocate fixed four frames to a process P. Process P references following pages\u00a0in given sequence:\n1, 5, 3, 8, 3, 6, 5, 1, 7, 8, 3, 5, 1, 3, 5\nLet n and m are number of page faults occurs for First-In-First-Out (FIFO) and Least-RecentlyUsed\u00a0(LRU) page replacement policies respectively used by system on execution of P\u00a0as shown\u00a0above.\u00a0The value of n\u00a0+ m\u00a0is ________. (Initially frames are empty)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:90.53%\nAvg Time Taken:\n283.22\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 20\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q02_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip25-1775308862730.png"
+  ]
+ },
+ {
+  "n": 3,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 134\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nConsider the following code with two threads, Producer and Consumer, that can run parallel.\u00a0Further, S and Q are binary semaphore equipped with the standards P (Wait) and V (Signal)\u00a0operations.\nsemaphore S = 1, Q = 0; and integer x;\n\nWhich of the following is TRUE about the program above?\n\nA.\n\nThe process can deadlock\n\n\n\nB.\n\nOne of the threads can starve\n\n\n\nC.\n\nSome of the items produced by the producer may be lost\n\n\n\nMarked Answer\nD.\n\nValues generated and stored in \u2018x\u2019 by the producer will always be consumed before the\u00a0producer can generate a new value\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 83.08% students)\nAvg Attempt Rate:82.72%\nAvg Time Taken:\n126.48\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nSince there is a strict alteration between producer and consumer. So values generated and stored\u00a0in \u2018x\u2019 by producer will always be consumed before the producer can generate a new value.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip24-1775308736384.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 80\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nWhich of the following statements are not true with respect to deadlocks?\n\nA.\n\nCircular wait is a necessary condition for the formation of deadlock.\n\nMarked Answer\nB.\n\nIn a system where each resource has more than one instance, a cycle in the wait for graph\u00a0indicates the presence of a deadlock.\n\nMarked Answer\nC.\n\nIf the current allocation of resources to processes leads the system to unsafe state, then deadlock\u00a0will necessarily occur.\n\nD.\n\nIn the resource allocation graph of a system, if every edge is an assignment edge, then the\u00a0system is not in deadlock state.\n\nAvg Attempt Rate:94.24%\nAvg Time Taken:\n103.09\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, C\n\n(a) Circular wait is one of the four necessary conditions for deadlock to happen.\u00a0\n\n(b) A cycle in a multi instance resource is necessary but isn\u2019t sufficient condition for a deadlock. False\n(c) If system is in an unsafe state then deadlock may or may not occur. But, if system is in safe\u00a0state then deadlock will definitely not occur. False\n(d) If there are no request edges in the Resource Allocation Graph then resource requirements\u00a0for all the processes are satisfied. True\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 120\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nWhich of the following is/are correct?\n\nMarked Answer\nA.\n\nAging method is used to remove starvation problem in priority based scheduling.\n\nMarked Answer\nB.\n\nIn terms of response time, Round-Robin scheduling is better than FCFS scheduling.\n\nC.\n\nMultilevel feedback queue schedulings are preemptive type scheduling methods.\n\nMarked Answer\nD.\n\nWhich process will move next from ready state to running state is decided by CPU scheduler.\n\nAvg Attempt Rate:94.65%\nAvg Time Taken:\n84.16\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, A, C, D\n\nRR provides CPU depending on quantum time. So, it generally provides CPU first time before\u00a0completion of some other processes.\nCPU scheduler decides which process will run next, and dispatcher allocates the resources\u00a0accordingly.\nOption (a) and (c) are also correct.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 6,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 107\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider a system uses TLB, two-level page table, and stores page table in memory. TLB and\u00a0memory access time are 20 nanoseconds (ns) and 100 ns respectively. TLB have a cache hit ratio of\u00a095%. What is effective access time of memory in nanoseconds?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:89.3%\nAvg Time Taken:\n131.12\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 130\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip23-1775308487882.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 385\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nMarked Answer\nA.\n\nAbove snapshot of system is in safe state.\n\nB.\n\nOnly one order of processes possible to complete the execution of all processes.\n\nC.\n\nAt this snapshot, P1 requests for (R0, R1, R2) = (0, 0, 1) instances and system allocate requested\nresources to P1. Now, system still in safe state.\n\nMarked Answer\nD.\nAt this snapshot, P0 requests for (R0 , R1, R2) = (0, 0, 1) instances and system allocate requested\u00a0resources to P0. Now, system still in safe state.\nAvg Attempt Rate:82.72%\nAvg Time Taken:\n291.67\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png",
+   "q07_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip21-1775308232598.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip22-1775308393829.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 91\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nConsider a process has following segment table:\n\nLogical address for above system represented as <segment number, offset>. Which of the following\nlogical address for above process is invalid and lead to an error?\n\nA.\n\n<0, 301>\n\nB.\n\n<1, 89>\n\nMarked Answer\nC.\n\n<2, 845>\n\nD.\n<4, 149>\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 62.78% students)\nAvg Attempt Rate:74.07%\nAvg Time Taken:\n81.39\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png",
+   "q08_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip20-1775308039252.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1777630143209.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 272\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nA.\n\nX = 1, Y = 7\n\nMarked Answer\nB.\n\nX = 3, Y = 8\n\nC.\n\nX = 2, Y = 9\n\nD.\nX = 3, Y = 9\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 65.45% students)\nAvg Attempt Rate:78.6%\nAvg Time Taken:\n184.14\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nX = 1, 2, 3\nY = 1, 2, 3, 4, 5, 6, 7, 8, 9\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q09_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip19-1775307968446.png"
+  ]
+ },
+ {
+  "n": 10,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 119\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider the following process states in an operating system. New, Ready, Running, Blocked, Terminated.\nConsider the following statements:\n1. A process in the running state may involuntarily give up the CPU when time slice expires and transition to ready state.\n2. A blocked process can transition to ready state once the resource becomes available.\n3. Process move from running state to blocked state if it requests an I/O operation.\n4. A process can not move from blocked state to running state without transitioning through the\u00a0ready state.\nWhich of the following is not false?\n\nA.\n\n1, 2 and 4\n\nB.\n\n2 and 3\n\nC.\n\n1 and 2\n\nMarked Answer\nD.\nAll of the statements\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 87.84% students)\nAvg Attempt Rate:91.36%\nAvg Time Taken:\n93.49\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\n\u2022 A process voluntarily give up the CPU e.g.: when its finishes time slice or calls a system call.\n\u2022 Preemption does not change process state from running to block, it requires system call and\u00a0interrupt. Preemption means forcibly taking CPU away from a process, usually by the schedules.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 92\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nConsider a process P invokes the exec( ) system call on UNIX system. Which of following\u00a0informations of Process Control Block (PCB) of P will change after successful invoke of exec( )?\n\nMarked Answer\nA.\n\nProcess identifier (PID)\n\nB.\n\nValue of program counter stored within user space context on Kernel stack\n\nMarked Answer\nC.\n\nPID of parent process\n\nMarked Answer\nD.\nPage table entries\nAvg Attempt Rate:73.66%\nAvg Time Taken:\n67.8\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, D\n\nexec( ) system call used to replace the process\u2019s memory space with new program. New memory\u00a0space will lead to new program counter, now page tables, etc.\u00a0PID of P and its parent have nothing to do with new program.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 12,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 136\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nWhich of the following statements is/are correct?\nA. Mutual exclusion and no deadlock imply progress.\nB. A thread can read/write to another threads if no memory protection used in same process.\nC. A context switch is triggered by an interrupt and independent of process dispatching.\nD. Multi-level feedback queue may suffer from starvation.\n\nA.\n\nA, B and D\n\nB.\n\nA and B\n\nC.\n\nB and D\n\nD.\nA, C and D\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 52.17% students)\nAvg Attempt Rate:75.72%\nAvg Time Taken:\n94.64\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nME and no deadlock not necessary means progress.\n\u2022 Context switching is the result of dispatching of process when schedular schedule new process,\nbut independent when process moves from running to blocked state.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 13,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 328\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider the processes with arrival time (in ms) and CPU burst time (in ms) in following table:\n\nCPU schedular uses Round-Robin scheduling with time quantum of 3 ms. Which of the following\u00a0is/are correct for schedule of above processes?\n\nA.\n\nAverage turn around time is 15.5 ms\n\nB.\n\nP3 terminate before P4\n\nMarked Answer\nC.\n\nP2 terminate before P3\n.\n\nMarked Answer\nD.\nP2 first time schedule for CPU at 6 ms.\nAvg Attempt Rate:88.48%\nAvg Time Taken:\n285.4\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png",
+   "q13_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip16-1775307560496.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip18-1775307654483.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 70\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nWhich of the following is/are correct?\n\nMarked Answer\nA.\n\nTwo or more processes can concurrently execute the same program.\n\nB.\n\nA process and its child process share the code/program at physical memory because it is static.\n\nMarked Answer\nC.\n\nA process in user mode cannot execute priviledged instructions.\n\nMarked Answer\nD.\nThreads of a process share the code/program at physical memory because it is static.\nAvg Attempt Rate:87.24%\nAvg Time Taken:\n70.58\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, C, D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1777630340769.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 143\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nIn a concurrent system, two semaphore are used:\n\u2022 Mutex initialized to 1.\n\u2022 Flag initialized to 0.\n\u2022 \u201cShared\u201d is a global variable initialized with 1.\nThree threads executes the following code concurrently.\n\nMarked Answer\nA.\n\nIf thread A runs before thread C, thread B may block forever.\n\nB.\n\nIf thread A runs first, thread B is guaranteed to enter its critical section.\u00a0\n\nC.\n\nThread B may enter the critical section even if thread A does not execute.\n\nMarked Answer\nD.\nThe flag semaphore act as a signal mechanism dependent on shared\u2019s value.\nAvg Attempt Rate:67.08%\nAvg Time Taken:\n141.25\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, D\n\n\u2022 If thread A runs before thread C then shared == 0 condition gets fail and flag remain zero. So\nthread B will never reach critical section.\n\u2022 Flag semaphore is acting as a conditional signal based valued of shared.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip15-1775307369789.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 59\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nA system uses Round-Robin scheduling with a time quantum Q, context switch overhead S, and\u00a0average process burst time before I/O block is T. Which of the following always ensures maximum\u00a0CPU efficiency? (All process are identical)\n\nA.\n\nTime quantum is less, and context switching time is high.\n\nB.\n\nTime quantum is less, and context switching time is also less.\n\nC.\n\nTime quantum is large, and context switching time is also large.\n\nMarked Answer\nD.\n\nTime quantum is large, and context switching time is less.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 54.82% students)\nAvg Attempt Rate:81.07%\nAvg Time Taken:\n74.2\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip14-1775307299748.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 78\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nWhich of the following is not directly related to the Process Management (PM) function of an operating system?\n\nA.\n\nChoosing which process run on the CPU next.\n\nB.\n\nHelping process to communicate with each other.\n\nC.\n\nSuspending and resuming process during execution.\n\nD.\n\nGiving memory space to process when they are created.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 54.19% students)\nAvg Attempt Rate:83.54%\nAvg Time Taken:\n49\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\n\u2022 CPU scheduling, Inter Process Communication (IPC) manage by process management.\n\u2022 Memory allocation is done by the memory manager.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ }
+]

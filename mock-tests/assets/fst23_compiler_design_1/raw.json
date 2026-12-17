@@ -1,0 +1,179 @@
+[
+ {
+  "n": 1,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 110\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nWhich of the following statements about attribute grammars and their evaluation is FALSE?\n\nA.\n\nSynthesized attributes can be evaluated during bottom-up parsing without extra passes.\n\nB.\n\nL-attributed grammars require multiple passes for evaluation in top-down parsing.\n\nC.\n\nSome attribute grammars cannot be evaluated for in a single pass regardless of parsing strategy.\n\nD.\n\nInherited attributes are computed from parent node to child nodes in the parse tree.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 39.15% students)\nAvg Attempt Rate:71.86%\nAvg Time Taken:\n112.11\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\n\u2022 Synthesized attributes depend only on children nodes and can be computed bottom-up in one\u00a0pass.\n\u2022 L-attributed grammars are designed so inherited attributes can be evaluated in a single leftto\u00a0right top-down pass.\n\u2022\u00a0Some attribute grammars are inherently non-linear or circular and cannot be evaluated in one\u00a0pass by any parser without extra mechanisms.\n\u2022 Inherited attributes flow from parents (or left sibling) to children.\n\nReport Solution\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 36\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nCode improving transformation can be done at which of the following stages?\n\nA.\n\nSource code\n\nB.\n\nIntermediate code\n\nC.\n\nTarget code\n\nMarked Answer\nD.\n\nAll of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 48.99% students)\nAvg Attempt Rate:93.92%\nAvg Time Taken:\n41.86\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 3,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 548\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nConsider the following expression grammar \u2018G\u2019:\nA \u2192 B | a | CBD\nB \u2192 C | b\nC \u2192 A | c\nD \u2192 d\nWhich of the following grammar is non-left recursive but is equivalent to G?\n\nA.\n\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 44.74% students)\nAvg Attempt Rate:57.79%\nAvg Time Taken:\n240.7\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png",
+   "q03_fig2.png",
+   "q03_fig3.png",
+   "q03_fig4.png",
+   "q03_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip146-1775473884596.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip147-1775473893631.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip148-1775473902227.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip149-1775473910202.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip150-1775473920455.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 78\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nWhich of the following statements about lexical error handling is/are TRUE?\n\nMarked Answer\nA.\n\nLexical analyzers may use finite automata with error transitions to recognize malformed\u00a0tokens.\n\nB.\n\nSkipping characters until a delimiter is found is a common lexical error recovery strategy.\n\nC.\n\nLexical error recovery always guarantees syntactic correctness in later phases.\n\nMarked Answer\nD.\n\nA lookahead buffer in a lexical analyzer can delay token finalization to reduce misclassification.\n\nAvg Attempt Rate:79.47%\nAvg Time Taken:\n95.15\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, D\n\n(a) Error transitions in finite automata help recognize invalid token sequences.\n(b) This is a commonly used strategy \u2014 skip till a whitespace, semicolon, or another known\u00a0delimiter to resume scanning.\n(c) Lexical fixes don\u2019t ensure syntactic validity; they only help scanning continue.\n(d) Lookahead buffers help reduce premature or incorrect token recognition.\ne.g. distinguish between similar tokens (like \u201c=\u201d vs \u201c==\u201d) and reduces misclassification.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 71\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nConsider the following code:\nx = a + b;\nwhile (x > 0) {\ny = x \u2217 c;\nif (y < d)\nz = y + b;\nelse\nz = y \u2013 a;\nx = x \u2013 1;\n}\nAssuming only register allocation optimization is applied (no other optimizations) and no memory\u00a0spills occur, what is the minimum number of registers required to execute this code?\n\nA.\n\n4\n\nB.\n\n5\n\nC.\n\n6\n\nD.\n\n7\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 31.17% students)\nAvg Attempt Rate:58.56%\nAvg Time Taken:\n143.41\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 6,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 94\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider the following statements and choose the option which are not correct about parsers\n\nA.\n\nOperator precedence parsers can parsed some ambiguous grammars.\n\nMarked Answer\nB.\n\nLR(1) grammars can not be LL(1) but can be LR(0).\n\nC.\n\nCLR(1) don\u2019t have SR conflict.\n\nD.\n\nBoth (b) and (c)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 66.53% students)\nAvg Attempt Rate:92.02%\nAvg Time Taken:\n72.64\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nSome LR(1) grammars can also be LL(1).\nSo option (b) is incorrect.\n\nOption (c) is wrong because in CLR(1) parsers SR conflicts can occur.\nSo, option (d) is correct.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip145-1775473596711.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 125\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider the expression:\n((x + y) \u2217 ((z \u2013 x) + y)) + (w \u2217 (x + y) + z)\nWhat is the minimum number of temporary variables required to convert the above expression\u00a0into Static Single Assignment (SSA) form?\n\nA.\n\n8\n\nMarked Answer\nB.\n\n7\n\nC.\n\n9\n\nD.\n\n10\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 70.92% students)\nAvg Attempt Rate:74.52%\nAvg Time Taken:\n163.46\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nt1 = x + y\nt2 = z \u2013 x\nt3 = t2 + y\nt4 = t1 \u2217 t3\nt5 = w \u2217 t1\nt6 = t5 + z\nt7 = t4 + t6\nTotal temporaty variables = 7\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 8,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 187\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nConsider the following grammar:\n\n\nThe number of productions in simplified CFG is _________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:76.43%\nAvg Time Taken:\n118.43\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 8\n\nS \u2192 Ba|B\nB \u2192 a|bC\n\nFirst remove null production i.e. C \u2192 \u2208, then resultant grammar is\nS \u2192 Ba|B\nB \u2192 a | bC |b\nC \u2192 a\nSecond remove unit production i.e. S \u2192 B, then resultant grammar is\nS \u2192 Ba | a | bC | b\nB \u2192 a | bC | b\nC \u2192 a\nThere is no useless production so simplified CFG is\nS \u2192 Ba | a | bC | b\nB \u2192 a | bC | b\nC \u2192 a\nSo, the number of production is 8.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png",
+   "q08_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip142-1775473023290.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip143-1775473074447.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 216\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nConsider the following program:\u00a0int rate;\nvoid main( ) {\nint break = 5;\u00a0 \u00a0 \u00a0 \u00a0// Line 1\nfro (rate = 5)\u00a0 \u00a0 \u00a0 \u00a0 // Line 2\nprintf(\u201cValid\\n\u201d);\nfloat _1value = 4\u00a0 // Line 3\n}\nWhich of the following statements is/are true?\n\nA.\n\nThere is a semantic error at Line 2.\n\nMarked Answer\nB.\n\nThere is a syntax error at Line 3.\n\nC.\n\nThere is a lexical error at Line 1.\n\nD.\n\nLine 2 will cause lexical error.\n\nAvg Attempt Rate:90.11%\nAvg Time Taken:\n121.31\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B, A, D\n\n\u2022 Normal assignment operation inside fro function.\n\u2022 There is syntax error because of missing \u2018;\u2019.\n\u2022 Lexical error as break is reserved keyword.\n\u2022 Fro is treated as a function so no lexical error.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 136\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider the following expression:\n((a + b) \u2217 (a + c)) + ((b + c) \u2217 (a + b))\nThe minimum number of nodes and edges present in the DAG representation of the above\u00a0expression.\n\nA.\n\n10 nodes, 12 edges\n\nB.\n\n8 nodes, 10 edges\n\nMarked Answer\nC.\n\n9 nodes, 12 edges\n\nD.\n\n9 nodes, 10 edges\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 69.08% students)\nAvg Attempt Rate:78.71%\nAvg Time Taken:\n172.95\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q10_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip141-1775472829244.png"
+  ]
+ },
+ {
+  "n": 11,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 23\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nLet G be a grammar with the following productions\n\nE \u2192 E + T|T\nT \u2192 T \u2217 F|F\nT \u2192 (E)|T \u2013 F\nF \u2192 id\n\nIf LR(1) Parser is used to construct the DFA using the above productions, then how many look-aheads\u00a0are present for an item T \u2192\u00a0iT\u00a0\u2217F in the initial state?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:58.17%\nAvg Time Taken:\n119.74\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 4\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip140-1775472740945.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 177\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nConsider the following CFG, with S as start symbol:\n\n\nWhich of the following is correct?\n\nMarked Answer\nA.\n\nB.\n\nC.\n\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 84.1% students)\nAvg Attempt Rate:90.87%\nAvg Time Taken:\n155.09\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q12_fig1.png",
+   "q12_fig2.png",
+   "q12_fig3.png",
+   "q12_fig4.png",
+   "q12_fig5.png",
+   "q12_fig6.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip134-1775472571721.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip135-1775472584495.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip136-1775472591079.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip137-1775472597727.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip138-1775472605558.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip139-1775472623333.png"
+  ]
+ },
+ {
+  "n": 13,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 406\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nConsider the following attributed grammar:\n\nWhat value does (P.val) have when the given annotated parse tree is evaluated for the expression\n(5 \u2013 (4) + 6 \u2013 (1 \u2013 3 + 12))\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:49.05%\nAvg Time Taken:\n349.79\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 260\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png",
+   "q13_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip132-1775472450928.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip133-1775472467317.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 174\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nConsider the following SDT, where (A \u22c5 i) = f(S \u22c5 i)\nQ1\u00a0: S \u2192 AB where, i = f(S \u22c5 i)\n\u00a0 \u00a0 \u00a0 \u00a0 B.i = f(A \u22c5 s)\n\u00a0 \u00a0 \u00a0 \u00a0 S \u22c5 s = f(B \u22c5 s)\nQ2 : P \u2192 QR\n\u00a0 \u00a0 \u00a0 \u00a0 R \u22c5 i = f(P \u22c5 i)\n\u00a0 \u00a0 \u00a0 \u00a0 Q \u22c5 i = f(R \u22c5 s)\nHere \u22c5 i and \u22c5 s corresponds to inherited and synthesized attributes respectively. Which of the\u00a0following is correct?\n\nMarked Answer\nA.\n\nQ1 is L-attributed but not Q2\n\nB.\n\nQ2 is L-attributed but not Q1\n\nC.\n\nBoth are L-attributed\n\nD.\n\nNone of them is L-attributed\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 76% students)\nAvg Attempt Rate:76.05%\nAvg Time Taken:\n101.14\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nLet the production be, X \u2192 Y1Y2 ... Yi YL+1 ... Yj\nSDD is L-attributed iff:\nInherited attributes of YL:\n1. Should only be derived from any attribute of {Y1... Yi\u20131}\n2. Only inherited attributes of X.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 15,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 49\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nConsider the following statements:\nS1 : Grammar parsed by LL(1) parser must be parsed by SLR(1) parser.\nS2 : Grammar parsed by LL(1) parser must be parsed by CLR(1) parser.\nS3 : Grammar which is not parsed by LALR(1) parser cannot be parsed by LL(1) parser.\nWhich of the following is true?\n\nA.\n\nOnly S1\n\nB.\n\nOnly S1and S2\u00a0\u00a0\n\nC.\n\nOnly S2and S3\u00a0\u00a0\n\nMarked Answer\nD.\n\nOnly S2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 45.54% students)\nAvg Attempt Rate:80.99%\nAvg Time Taken:\n73.77\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nRelation between LL(1), SLR(1) and CLR(1) and LALR(1) given below:\n\nS1 is false, S2 is true and S3 is false.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip131-1775472053898.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 98\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nCount the number of tokens in following C code segment:\nx += a++ ++ + \u2013\u2013b \u2013 c\u2013\u2013 \u2217 ++ d;\nresult += (x ? func1(x, c) : func1(a, d)) \u2013 ++u;\n\nA.\n\n35\n\nB.\n\n36\n\nC.\n\n37\n\nMarked Answer\nD.\n\n38\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 75.85% students)\nAvg Attempt Rate:78.71%\nAvg Time Taken:\n86.55\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip130-1775471579480.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 64\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nWhich phase of the compiler will generate an error in the following code?\nvoid main( ) {\nint x = 10;\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 // line 1\nfloat y = x + \u201c5.0\u201d;\u00a0 \u00a0 \u00a0// line 2\nprintf(\u201c%f\u201d, y);\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 // line 3\n}\n\nA.\n\nLexical analysis\n\nB.\n\nSyntax analysis\n\nMarked Answer\nC.\n\nSemantic analysis\n\nD.\n\nNo error\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 67.11% students)\nAvg Attempt Rate:86.69%\nAvg Time Taken:\n54.69\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nType mismatch: int + string is invalid in line 3.\nCaught in semantic phase.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ }
+]

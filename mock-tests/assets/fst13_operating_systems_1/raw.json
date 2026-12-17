@@ -1,0 +1,163 @@
+[
+ {
+  "n": 1,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 103\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 1\n\nA surveillance system stores video recordings of unknown length, written sequentially. File grow\u00a0over time and random access is rarely needed. Metadata overhead should be minimum.\nWhich file allocation method is most suitable?\n\nA.\n\nContiguous allocation, due to minimal metadata and optimal access time.\n\nMarked Answer\nB.\n\nLinked allocation, as it allows dynamic growth with low overhead.\n\nC.\n\nIndexed allocation, for scalability and block level direct access.\n\nD.\n\nContiguous allocation, since fragmentation is avoided and access is predictable.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 53.99% students)\nAvg Attempt Rate:82.14%\nAvg Time Taken:\n97.5\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nLinked allocation allows sequential access, dynamic growth and low metadata overhead.\n\nReport Solution\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 161\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 2\n\nConsider a system with the below resource allocation graph:\n\nConsider the following statements:\nS1 : Given system is in deadlock.\nS2 : One more instance of R3 required to make system deadlock free.\nS3 : Their are two unique safe sequence exist for given system.\nS4 : Mutual exclusion and hold-wait condition violated deadlock here.\nNumber of the correct statement(s)?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:72.92%\nAvg Time Taken:\n207.51\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 1\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q02_fig1.png",
+   "q02_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip12-1775306420808.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip13-1775306505360.png"
+  ]
+ },
+ {
+  "n": 3,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 238\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 3\n\nA disk has 200 cylinders, numbered from 0 to 199. The current head position is at cylinder 85 and\u00a0the previous request was at 100, so the direction of head movement is towards lower cylinder\u00a0number. The queue of pending disk requests (in order of arrival) is\n[10, 123, 34, 62, 178, 85, 90, 150, 38]\nEach cylinder movement takes 1 msec and every request serviced takes an additional 3 msec.\u00a0Which is the total time taken by shortest seek time first, look and C-SCAN.\n\nA.\n\n<285, 280, 417>\n\nB.\n\n<280, 270, 420>\n\nC.\n\n<285, 270, 417>\n\nD.\n\n<288, 280, 420>\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 68.42% students)\nAvg Attempt Rate:50.89%\nAvg Time Taken:\n309.83\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 196\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 4\n\nConsider a unix inode which maintains 5 direct disk blocks, 1 single indirect, 1 double indirect\u00a0and 1 triple indirect DBA. Disk block size is 4 KB and disk block address is 32 bits. Which of the\u00a0following is maximum possible file size using triple indirect in the TB ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:56.25%\nAvg Time Taken:\n119.63\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 4\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q04_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip11-1775306291457.png"
+  ]
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 91\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 5\n\nWhich of the following statements is/are true?\n\nMarked Answer\nA.\n\nIn dynamic partition (variable partition) external fragmentation is the problem and solution is\u00a0compaction.\n\nMarked Answer\nB.\n\nIn fixed partitions degree of multiprogramming is restricted by number of partitions in the\u00a0memory.\n\nC.\n\nPaging is memory management scheme that supports user view of memory.\n\nMarked Answer\nD.\n\nA process is thrashing if it is spending more time paging than execution.\n\nAvg Attempt Rate:86.61%\nAvg Time Taken:\n73.72\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, D\n\n(a) The variable size partitioning initially process are contiguous but as processes leave their\u00a0space, these partitions may not suit the new processes for allocation. Those unused partition\u00a0is called external fragmentation.\n(b) Degree of multiprogramming or number of partitions.\n(c) False, as segmentation is memory management scheme that supports user view of memory.\n(d) True, high paging activity is called thrashing.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip10-1775306213462.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 235\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 6\n\nConsider five memory partitions of size 100 KB, 500 KB, 200 KB, 450 KB and 600 KB in same\u00a0order. If sequence of requests for blocks of size 212 KB, 417 KB, 112 KB, 426 KB and 280 KB in\u00a0same order come and partitioning can be done in block, then which of the following algorithm\nsatisfy all the block requests?\n\nA.\n\nBest fit algorithm\n\nMarked Answer\nB.\n\nNeither first nor best fit algorithm\n\nC.\n\nBoth next fit and best fit results in same\n\nD.\n\nNone of the above\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 58.76% students)\nAvg Attempt Rate:86.61%\nAvg Time Taken:\n184.72\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 221\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 7\n\nConsider the following snapshot of a system using the Banker\u2019s algorithm.\n\nWhich of the following statements is/are true?\n\nA.\n\nSystem is in unsafe state\n\nB.\n\nSystem is in deadlock\n\nMarked Answer\nC.\n\nSystem is in safe state\n\nD.\n\nNone of the above\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 89.97% students)\nAvg Attempt Rate:86.01%\nAvg Time Taken:\n172.76\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nGiven system have multiple safe sequences. If no request is their.\u00a0Request R1 and R2 are invalid, as R1 exceeds maximum limit of process R2 and R2 grant leads\u00a0system is deadlock.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip9-1775305941817.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 291\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 8\n\nConsider a system with physical address of 46 bit, virtual address of 64 GB, page size is 16 KB, if\u00a0the last level page table will fit into one page, number of page table level required is ________\n\nA.\n\n1\n\nMarked Answer\nB.\n\n2\n\nC.\n\n3\n\nD.\n\n4\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 66.96% students)\nAvg Attempt Rate:66.67%\nAvg Time Taken:\n167.08\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip7-1775305873128.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 29\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 9\n\nWhich of the following is correct?\n\nMarked Answer\nA.\n\nIn demand paging, a given instruction can lead to page faults.\n\nMarked Answer\nB.\n\nDemand paging brings a page into the memory only when it is needed.\n\nC.\n\nDemand paging requires more main memory than normal paging.\n\nMarked Answer\nD.\n\nDemand paging may bring entire process into memory at load time (for very smaller processes).\n\nAvg Attempt Rate:86.01%\nAvg Time Taken:\n55.41\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A, B, D\n\n\u2022The process of loading the page into memory on demand (whenever page fault occurs) is\u00a0known as demand paging.\n\u2022 Lazy swapper concept is implemented in demand paging in which a page is not swapped into\u00a0the memory unless it is required. So option (b) is correct.\n\u2022 Option (c) is false because a process larger than the main memory can be executed because of\u00a0demand paging. The OS itself loads pages of a process in main memory as required.\n\u2022 More processes may be maintained in the main memory: Because we are going to load only\u00a0some of the pages of any particular process, there is room for more processes. This leads to\u00a0more efficient utilization of the processor because it is more likely that at least one of the\u00a0more numerous processes will be in the ready state at any particular time.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 131\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 10\n\nConsider a 2-level paging hardware with TLB. Assume that the entire page table and all the\u00a0pages are in the physical memory. It takes 50 \u00b5s to search the TLB and 40 milliseconds to access\u00a0the physical memory. If the TLB hit ratio is 0.6 and there are no page faults, the effective memory\u00a0access time (in milliseconds) is ________.\n\nA.\n\n84.06\n\nB.\n\n87.06\n\nMarked Answer\nC.\n\n72.05\n\nD.\n\n92.08\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 86.7% students)\nAvg Attempt Rate:55.95%\nAvg Time Taken:\n199.78\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\nTLB access time (t) = 50 \u00b5s\nMemory access time (m) = 40 msec = 40000 \u00b5s\nTLB miss rate (p) = 0.3\nLevel of paging (k) =2\nEffective access time = TLB hit (TLB time + Main memory time) + TLB miss\n(TLB time + 3 \u00d7 Main memory time)\n= 0.6 [50 + 40000] + 0.4 (50 + 3 \u00d7 40000) = 24030 + 48020\n= 72050 \u00b5s = 72.050 ms\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 11,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 152\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 11\n\nIn a system with n process P1, P2, ....., Pn, each process Pi\nrequests upto i resources. The system\u00a0has a total of R resources. (All resources are identical)\u00a0Which of the following statement is true regarding the system?\n\nA.\n\nB.\n\nC.\n\nMarked Answer\nD.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 46.08% students)\nAvg Attempt Rate:60.71%\nAvg Time Taken:\n98.48\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png",
+   "q11_fig2.png",
+   "q11_fig3.png",
+   "q11_fig4.png",
+   "q11_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1775305423116.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1775305431298.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip4-1775305445696.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1775305463773.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip6-1775305476743.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 102\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 12\n\nWhich of the following tasks is/are the responsibility of the Memory Management Unit (MMU):\nT1 : Translating a virtual address to a physical address using both the outer and inner page tables.\nT2 : Allocating memory for the inner page table when a new page is accessed for the first time.\nT3 : Raising a page fault of a required virtual page is not present in the inner page table.\nT4 : Updating the outer page table when a new page table is allocated for a new memory segment.\n\nMarked Answer\nA.\n\nT1 only\n\nB.\n\nT1, T3 and T4\n\nC.\n\nT1and T3\n\nD.\n\nT1, T2 and T3\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nB (Chosen by 33.92% students)\nAvg Attempt Rate:67.56%\nAvg Time Taken:\n64.71\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: C\n\n\u2022The MMU does not allocate memory, it only uses page tables for translation.\n\u2022 The MMU does not modify page tables, it only reads, them.\u00a0The OS updates the outer page table when a new segment/page table is created.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 13,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 210\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 13\n\nA 32 bit machine uses a virtual memory system using single level paging.\nThe virtual address space is 4 GB and the physical memory size is 1 GB. Each physical page\u00a0(frame) is of size 4 KB. Each page table entry contains the physical frame number, along with\u00a03 control bits and 1 unused bit.\nCalculate the size (in MB) of the page table required for a single process access. (Upto 2 decimal\u00a0places)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:60.71%\nAvg Time Taken:\n119.58\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: 2.75\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1775305103340.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 246\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 14\n\nConsider a scenario, having fixed partition allocation scheme where each partition is of size 100\u00a0kB, 500 kB, 200 kB, 300 kB and 600 kB. In these partitions, the processes that are needed to be\u00a0placed are 212 kB, 417 kB, 112 kB and 426 kB (in order). How many partitions will remain\u00a0unallocatted after placing the processes in each of first fit, best fit and worst fit algorithm\nrespectively. Also, which policy(s) will be successful in placing all these processes.\n\nA.\n\n4, 1, 2 ; Best fit and First fit\n\nMarked Answer\nB.\n\n2, 1, 2 ; Best fit\n\nC.\n\n4, 2, 3 ; Best fit\n\nD.\n\n3, 2, 3 ; Best fit and First fit\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 81.5% students)\nAvg Attempt Rate:67.56%\nAvg Time Taken:\n132.58\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1775305034050.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 209\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 15\n\nA process generates the following page reference string 7, 0, 1, 2, 0, 3, 0, 4, 2, 3, 0, 3\u00a0Assume the system used 3 frames and all frames are initially empty. The page replacement\u00a0algorithms considered are Optimal (OPT), Least Recently Used (LRU) and First-in_First-out (FIFO).\nWhich of the following statements are incorrect?\n\nA.\n\nLRU and optimal replacement algorithm result in the same number of page faults.\n\nB.\n\nFIFO result in less page faults than LRU.\n\nC.\n\nIncreasing the number of frames from 3 to 4 leads Belady\u2019s anomaly in FIFO.\n\nD.\n\nAll of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 56.25% students)\nAvg Attempt Rate:61.9%\nAvg Time Taken:\n174.48\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\n(a) Optimal has 7 page faults.\nLRU has 9 page faults.\n(b) FIFO has 9 page faults more than LRU.\n(c) Increasing frames, increases page fault in FIFO.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 16,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 15\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 16\n\nA system uses segmentation with paging. The page size is 4 KB and each page table entry (PTE)\u00a0is 4 B. A process has 5 segments, each accessing 300 unique pages. For each segment, a page table\u00a0is stored in one page. The segment table is also stored in one page.\u00a0No pages is swapped out; all are in main memory. Let X be the number of pages used for the\u00a0segment and page tables and Y be the number of data pages access. What is X + Y?\n\nA.\n\n1506\n\nB.\n\n1505\n\nC.\n\n1501\n\nD.\n\n1507\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 61.4% students)\nAvg Attempt Rate:16.96%\nAvg Time Taken:\n41.51\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: A\n\nData pages (Y):\nProcess access 5 segments\nEach segment has 300 data pages\nTotal data pages accessed = 5 \u00d7 300\nY = 1500\nSegment table: 1 page is allocated for the segment table (given).\nPage table: Each of the 5 segment has its own page table, and each page table occupies 1 page.\nTotal pages for segment and page tables\nX = 1 + 5 (page tables for each segment) = 6\nTotal pages used = X + Y\n= 6 + 1500 = 1506\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 17,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 25\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nQuestion No. 17\n\nIn a system, there are n resource, R1, R2, ..... Rn, each protected by a binary semaphore S1, S2, .....Sn respectively.\u00a0There are large number of processes and each process can request one or more resource at a time. Each process must request resources in the order: R1 \u2192 R2 \u2192 R3 ..... Rn. A process will request resource using P(Si) for each resource and then release with V(Si).Which of the following statements is correct for this system?\n\nA.\n\nDeadlock can still occur because mutual exclusion and hold-wait condition remain.\n\nB.\n\nDeadlock is possible due to violation of the no-preemption rule.\n\nC.\n\nDeadlock is still possible if multiple process requests all n resources simultaneously.\n\nD.\n\nDeadlock is prevented because the circular wait condition is avoided.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 65% students)\nAvg Attempt Rate:47.62%\nAvg Time Taken:\n53.43\ni\nTime-related metrics are sourced from online mode attempts only. Data from offline attempts is not included in these figures.\nSolution\nCorrect Answer: D\n\nThe rule (R1 \u2192 R2 \u2192 R3) breaks circular wait condition.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ }
+]
