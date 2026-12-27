@@ -1,0 +1,1259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made Easy GATE 2026 Topicwise Test-9 · Engineering Mathematics-1 · Solutions</title>
+<style>
+  :root{
+    --ink:#172b40; --muted:#4a6073; --line:#d0dde5; --paper:#fff;
+    --teal:#00695f; --mint:#eaf7f2; --mist:#f4f8fb;
+    --amber:#9a4818; --peach:#fff3e8;
+    --red:#a61b1b; --rose:#fdecec;
+    --blue:#235d85; --sky:#edf5fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e6edf1;color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif}
+  nav{max-width:56rem;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:.82rem}
+  nav strong{margin-right:auto}
+  a{color:var(--teal);text-underline-offset:3px}
+  main{max-width:56rem;margin:0 auto 48px;padding:0 14px}
+
+  .qpage{
+    background:var(--paper);
+    padding:34px 40px 28px;
+    margin:0 0 26px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px #172b400a;
+  }
+  .strap{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+    border-top:5px solid var(--teal);padding-top:11px;margin-bottom:14px;
+    color:var(--muted);font-size:.74em;letter-spacing:.07em;font-weight:700;text-transform:uppercase
+  }
+  .strap span:first-child{color:var(--teal)}
+  .qhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h1{margin:0;color:var(--ink);font:700 2.05rem/1.12 Georgia,serif;letter-spacing:-.025em}
+  h2{margin:0;color:var(--ink);font:700 1.45rem/1.2 Georgia,serif;letter-spacing:-.02em}
+  h3{font-size:1.03em;margin:18px 0 8px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:4px}
+  .deck{margin:.5em 0 0;color:var(--muted);font-size:1.04em}
+  p{margin:8px 0}
+  ul,ol{margin:6px 0;padding-left:1.4em}
+  li{margin:5px 0}
+  code,pre{font-family:Consolas,'Courier New',monospace;font-size:.9em}
+  code{background:var(--mist);padding:1px 5px;border-radius:4px;border:1px solid #dce6ec}
+  pre{background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:11px 14px;overflow-x:auto;margin:8px 0;line-height:1.42}
+
+  .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .badge{font-size:.73em;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .b-wrong{background:var(--rose);color:var(--red);border:1px solid #f5c2c2}
+  .b-skip{background:var(--peach);color:var(--amber);border:1px solid #f3cfb2}
+  .b-meta{background:var(--sky);color:var(--blue);border:1px solid #c5dcf0}
+  .b-bug{background:#fff3cd;color:#7a5200;border:1px solid #f0d78c}
+
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+  .stat{border:1px solid var(--line);border-radius:8px;padding:11px 13px;background:var(--mist)}
+  .stat .k{font-size:.73em;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  .stat .v{font-size:1.25em;font-weight:800;color:var(--ink);margin-top:3px}
+
+  .qbox{
+    border:1px solid #c6d5df;border-radius:9px;padding:14px 16px;
+    background:#fafcfe;margin:10px 0 14px;
+  }
+  .qbox-label{font-size:.72em;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  .qimg{
+    display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:left top;
+    border-radius:6px;background:#fff;
+  }
+  .opts{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0 2px;font-size:.95em}
+  .opts.two-col{grid-template-columns:1fr 1fr}
+  .opt{padding:6px 10px;border-radius:6px;background:#fff;border:1px solid #dce6ec}
+  .opt.key{background:var(--mint);border-color:#9dd6c4;font-weight:600}
+  .opt.user-bad{background:var(--rose);border-color:#f2bcbc}
+
+  .ansbar{
+    display:flex;gap:18px;flex-wrap:wrap;
+    background:var(--mist);border:1px solid var(--line);border-radius:8px;
+    padding:8px 14px;margin:0 0 14px;font-size:.93em
+  }
+  .callout{border-left:4px solid var(--teal);background:var(--mint);padding:10px 14px;margin:14px 0 6px;border-radius:0 7px 7px 0;break-inside:avoid}
+  .callout.warn{border-left-color:var(--amber);background:var(--peach)}
+  .callout.bug{border-left-color:#b8860b;background:#fff8e1}
+  .callout p{margin:3px 0}
+
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.89em;break-inside:avoid}
+  th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--mist);font-weight:700}
+
+  .qfoot{
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);padding-top:9px;margin-top:20px;
+    color:var(--muted);font-size:.74em;letter-spacing:.06em;font-weight:700;text-transform:uppercase
+  }
+
+  @media screen and (max-width:650px){
+    .qpage{padding:20px 16px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.two-col{grid-template-columns:1fr}
+  }
+  @page{size:A4;margin:13mm 15mm 12mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:10.8pt;line-height:1.48}
+    nav{display:none}
+    main{max-width:none;margin:0;padding:0}
+    .qpage{
+      margin:0;padding:0;border:0;box-shadow:none;border-radius:0;
+      break-after:page;
+    }
+    .qpage:last-child{break-after:auto}
+    h1{font-size:22pt}
+    h2{font-size:15pt}
+    .qimg{max-height:300px}
+    .qbox{padding:11px 13px;margin:8px 0 11px}
+    .qfoot{margin-top:14px}
+  }
+
+  svg{display:block;max-width:100%;height:auto;margin:10px 0;background:#fafcfe;border:1px solid #dce6ec;border-radius:8px;break-inside:avoid}
+  img.qimg{border:1px solid #dce6ec;padding:4px}
+  .callout{overflow-wrap:anywhere}
+  @media print{ pre{break-inside:avoid;font-size:8.6pt} h3{break-after:avoid} .qpage{font-size:10pt} table{font-size:8.8pt} }
+  pre{white-space:pre-wrap;word-break:break-word}
+
+  .terms{border:1px solid #c5dcf0;background:var(--sky);border-radius:9px;padding:10px 14px;margin:10px 0 12px}
+  .terms .qbox-label{color:var(--blue)}
+  .terms dl{margin:0;display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,.68fr);gap:3px 12px;font-size:.84em;line-height:1.4}
+  .terms dt{font-weight:700;color:var(--ink)}
+  .terms dd{margin:0;color:#233a50}
+  .terms dd,.terms dt{padding:3px 0;border-top:1px solid #d9e8f4}
+  .terms dt:first-of-type,.terms dt:first-of-type+dd{border-top:0}
+  .gl{break-inside:auto}
+  .gl td:first-child{white-space:nowrap;font-weight:700;width:24%}
+  .gl td:last-child{width:11%;font-size:.9em}
+  @media print{ .terms dl{font-size:8.6pt} .gl{font-size:8.4pt} .gl tr{break-inside:avoid} }
+  @media print{ .qpage.brief{font-size:9pt;line-height:1.38} .brief pre{font-size:7.6pt;padding:7px 10px;margin:5px 0} .brief .terms dl{font-size:7.8pt} .brief .terms,.brief .qbox{padding:8px 11px;margin:6px 0 8px} .brief h3{margin:9px 0 4px} .brief svg{max-height:135px;margin:6px 0} .brief .callout{margin:8px 0 4px} .brief .qimg{max-height:90px} .brief .qfoot{margin-top:8px} .brief p{margin:5px 0} }
+  .b-ok{background:var(--mint);color:var(--teal);border:1px solid #9dd6c4}
+</style>
+<meta name="portal-title" content="Engineering Mathematics-1: Full Solutions">
+<meta name="portal-description" content="Made Easy GATE 2026 Topicwise Test-9: worked solutions with verified Python checks for all 17 questions: the 10 answered wrongly or skipped in full (Poisson, binomial, normal and uniform distributions, matrix powers, orthogonal matrices, consistency of linear systems, rank) and the 7 answered correctly in brief (drawing without replacement, inverse of a matrix, expectation and variance, number of solutions, discrete and continuous distributions).">
+</head>
+<body>
+<nav aria-label="Contents"><strong>GATE 2027 · Made Easy Topicwise-9 EM-1</strong><a href="#summary">Summary</a><a href="#q1">Q1</a><a href="#q3">Q3</a><a href="#q6">Q6</a><a href="#q8">Q8</a><a href="#q9">Q9</a><a href="#q13">Q13</a><a href="#q14">Q14</a><a href="#q15">Q15</a><a href="#q16">Q16</a><a href="#q17">Q17</a><a href="#sectionB">Section B</a><a href="#q2">Q2</a><a href="#q4">Q4</a><a href="#q5">Q5</a><a href="#q7">Q7</a><a href="#q10">Q10</a><a href="#q11">Q11</a><a href="#q12">Q12</a><a href="#glossary">Glossary</a></nav>
+<main>
+  <!-- SUMMARY -->
+  <article class="qpage" id="summary">
+    <div class="strap"><span>Made Easy · GATE 2026 Topicwise Test-9</span><span>Engineering Mathematics-1 · All 17 questions</span></div>
+    <h1>Engineering Mathematics-1: Full Solutions</h1>
+    <p class="deck">Every question of the test is solved, in two sections. <strong>Section A</strong> has the <strong>10 questions you answered wrongly or skipped</strong>, with one full page each: the question as printed, a short list of terms you must know, a walkthrough that builds the answer from a concrete example with a runnable Python check, an option-by-option review, and a takeaway. <strong>Section B</strong> has the <strong>7 questions you answered correctly</strong> (Q2, Q4, Q5, Q7, Q10, Q11 and Q12), with shorter pages that confirm the answer and show a quicker route where there is one. An A&ndash;Z glossary closes the document.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="k">Score</div><div class="v">7.67 / 25</div></div>
+      <div class="stat"><div class="k">Rank</div><div class="v">59 / 180</div></div>
+      <div class="stat"><div class="k">Percentile</div><div class="v">67.22%</div></div>
+      <div class="stat"><div class="k">Time taken</div><div class="v">44 min</div></div>
+      <div class="stat"><div class="k">Correct</div><div class="v">7</div></div>
+      <div class="stat"><div class="k">Incorrect</div><div class="v">4</div></div>
+      <div class="stat"><div class="k">Unattempted</div><div class="v">6</div></div>
+      <div class="stat"><div class="k">Covered here</div><div class="v">17 of 17</div></div>
+    </div>
+    <p style="font-size:.85em;color:var(--muted)">How the score adds up: the seven correct answers were worth 8 marks in total (Q4 is a 2-mark question and the other six are 1-mark questions), and Q15 cost 0.33 marks, giving 8 &minus; 0.33 = 7.67. The incorrect numerical-answer question types (NAT, where you type a number) and the incorrect multiple-select question (MSQ, where more than one option can be correct) carry no negative marks, and skipped questions score zero. The portal does not show the marks of each question that was not answered correctly, so per-question marks are not quoted below, except Q15, whose 0.33 penalty shows it is a 1-mark multiple-choice question (MCQ).</p>
+
+    <h3>Question index, Section A: answered wrongly or skipped (10)</h3>
+    <table>
+      <thead><tr><th>Q</th><th>Status</th><th>Topic</th><th>Yours</th><th>Key</th><th>Cause of the error</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#q1">Q1</a></td><td>Skipped</td><td>Poisson approximation of a binomial tail</td><td>Skipped</td><td><strong>B (0.0137)</strong></td><td>You spent 314 seconds on it and left it blank. The method has only three steps: find the mean np, then add the Poisson probabilities for 0 to 10, then subtract the total from 1.</td></tr>
+        <tr><td><a href="#q3">Q3</a></td><td>Incorrect</td><td>Mean of a continuous distribution given its density</td><td>4</td><td><strong>2</strong></td><td>4 is exactly what you get by integrating x times e<sup>&minus;x/2</sup> and forgetting the constant factor 1/2 in front of the density. This is our reading; the exact slip cannot be recovered.</td></tr>
+        <tr><td><a href="#q6">Q6</a></td><td>Skipped</td><td>Normal distribution: a tail beyond two standard deviations</td><td>Skipped</td><td><strong>B (0.025)</strong></td><td>Skipped after 25 seconds. The only work is turning the variance into a standard deviation of 300 and noticing that 1800 is two standard deviations above the mean.</td></tr>
+        <tr><td><a href="#q8">Q8</a></td><td>Skipped</td><td>Power of a lower-triangular matrix</td><td>Skipped</td><td><strong>B (103)</strong></td><td>The pattern in P<sup>n</sup> is visible after computing P<sup>2</sup> and P<sup>3</sup>. You spent 351 seconds and did not commit to an answer.</td></tr>
+        <tr><td><a href="#q9">Q9</a></td><td>Skipped</td><td>Binomial distribution: mean and variance</td><td>Skipped</td><td><strong>B (27, 2/3)</strong></td><td>Skipped after 59 seconds. Dividing the variance by the mean gives the failure probability q directly.</td></tr>
+        <tr><td><a href="#q13">Q13</a></td><td>Incorrect</td><td>Orthogonal matrix: the ratio &beta;/(&alpha;&gamma;)</td><td>0</td><td><strong>1 (disputed)</strong></td><td>The magnitude is 1, but the sign depends on the signs of &alpha;, &beta; and &gamma;, which the question does not fix. Both 1 and &minus;1 are possible. See the answer-key note.</td></tr>
+        <tr><td><a href="#q14">Q14</a></td><td>Skipped</td><td>Poisson approximation: at least 3 successes in 51 trials</td><td>Skipped</td><td><strong>0.575 to 0.577</strong></td><td>Skipped after 14 seconds. It needs the probability of two diamonds, then a mean of 3, then three Poisson terms.</td></tr>
+        <tr><td><a href="#q15">Q15</a></td><td>Incorrect (&minus;0.33)</td><td>Inconsistent linear system with a parameter</td><td>A (&minus;1/2)</td><td><strong>B (&minus;3) (disputed)</strong></td><td>You picked &minus;1/2. Our check shows that &minus;1/2 also makes the system inconsistent, so options A and B are both correct and the key lists only B. See the answer-key note.</td></tr>
+        <tr><td><a href="#q16">Q16</a></td><td>Skipped</td><td>Standard deviation of a uniform distribution</td><td>Skipped</td><td><strong>A</strong></td><td>You spent 208 seconds without answering. The formula is (b &minus; a)/&radic;12, and the options differ only in the width of the interval.</td></tr>
+        <tr><td><a href="#q17">Q17</a></td><td>Incorrect (MSQ)</td><td>Rank of a matrix with a parameter</td><td>A, B</td><td><strong>A, B, C</strong></td><td>You found two of the three values of x. The third value, &minus;12, was missing, and in a multiple-select question every correct option must be chosen.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Question index, Section B: answered correctly (7), <a href="#sectionB">starts here</a></h3>
+    <table>
+      <thead><tr><th>Q</th><th>Status</th><th>Topic</th><th>Yours</th><th>Key</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#q2">Q2</a></td><td>Correct</td><td>Probability without replacement</td><td>C</td><td><strong>C (44/91)</strong></td><td>Multiply 12/15, 11/14 and 10/13, or divide C(12, 3) by C(15, 3).</td></tr>
+        <tr><td><a href="#q4">Q4</a></td><td>Correct (2 marks)</td><td>Values of x with no inverse</td><td>A</td><td><strong>A (0, 3)</strong></td><td>The determinant is &minus;x(x &minus; 3)<sup>2</sup>; the roots are the eigenvalues of a fixed matrix.</td></tr>
+        <tr><td><a href="#q5">Q5</a></td><td>Correct</td><td>Standardising a random variable</td><td>B</td><td><strong>B</strong></td><td>a = 1/5 from the variance, then b = 2 from the mean.</td></tr>
+        <tr><td><a href="#q7">Q7</a></td><td>Correct</td><td>Number of solutions of a linear system</td><td>B</td><td><strong>B (1)</strong></td><td>The fourth equation is twice the first; three independent equations give one solution.</td></tr>
+        <tr><td><a href="#q10">Q10</a></td><td>Correct</td><td>Mean of a discrete distribution</td><td>D</td><td><strong>D (3)</strong></td><td>b = 0.1 from the total probability, then a = 3 from the mean.</td></tr>
+        <tr><td><a href="#q11">Q11</a></td><td>Correct</td><td>Variance of a variable taking 0 and 1</td><td>C</td><td><strong>C (0.24)</strong></td><td>Took 197 seconds; the product 0.4 &times; 0.6 gives it at once.</td></tr>
+        <tr><td><a href="#q12">Q12</a></td><td>Correct</td><td>Constant in a piecewise density</td><td>C</td><td><strong>C (1/8)</strong></td><td>The graph is a trapezium of area 8k.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>Patterns across Section A:</strong> (1) <strong>Six of the ten are skips on questions that are a few lines of work</strong> (Q6, Q9, Q14, Q16 and, with a little more work, Q1 and Q8). The skips at 14 and 25 seconds suggest the questions were not read through. A first pass that finishes each of these in under two minutes would have earned several marks. (2) <strong>Standard formulas for distributions</strong> (Q1, Q3, Q6, Q9, Q14, Q16) are worth a single revision sheet: binomial, Poisson, uniform, normal and exponential, each with its mean and variance. (3) <strong>Parameter problems</strong> (Q15, Q17) are solved by finding where a determinant becomes zero, then checking each such value separately. (4) Q13 and Q15 have <strong>answer-key problems</strong>, explained on their pages.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Page 1 · Summary</span></div>
+  </article>
+
+  <!-- Q1 -->
+  <article class="qpage" id="q1">
+    <div class="strap"><span>Q1 · Probability, Poisson distribution</span><span>A · 1 / 10</span></div>
+    <div class="qhead">
+      <h2>Poisson approximation: cotter pins in a box</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 314s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B (0.0137)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The Poisson distribution as an approximation of the binomial distribution when there are many trials and a small success probability. <em>Notes:</em> <code>Notes/01_engineering-mathematics/33_discrete-probability-distributions-uniform-binomial-poisson.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A manufacturer of cotter pins knows that 5% of his product is defective. Pins are sold in boxes of 100. He guarantees that not more than 10 pins will be defective. What is the approximate probability that a box will fail to meet the guaranteed quality?</p>
+      <div class="opts two-col">
+        <div class="opt">A. 0.0140</div>
+        <div class="opt key">B. 0.0137</div>
+        <div class="opt">C. 0.0157</div>
+        <div class="opt">D. 0.0130</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q1)</div><dl>
+      <dt>Binomial distribution</dt><dd>The distribution of the number of successes in n independent trials, each succeeding with the same probability p. Here a "success" is "this pin is defective", so n = 100 and p = 0.05.</dd>
+      <dt>Poisson distribution</dt><dd>The distribution of the number of events when events are rare. If the average number of events is &lambda;, then P(X = k) = e<sup>&minus;&lambda;</sup>&lambda;<sup>k</sup>/k!. Example: for &lambda; = 5, P(X = 0) = e<sup>&minus;5</sup> = 0.0067.</dd>
+      <dt>Poisson approximation of a binomial</dt><dd>When n is large and p is small, a binomial distribution with parameters n and p behaves almost like a Poisson distribution with &lambda; = np. This is why the question says "approximate".</dd>
+      <dt>Mean &lambda; = np</dt><dd>The average number of defective pins in one box. Here 100 &times; 0.05 = 5.</dd>
+      <dt>"Not more than 10"</dt><dd>This means at most 10, that is X &le; 10. The box fails the guarantee when X is greater than 10, that is, 11 or more.</dd>
+      <dt>Complement rule</dt><dd>P(X &gt; 10) = 1 &minus; P(X &le; 10). It is easier to add the 11 small probabilities for 0 to 10 than the infinitely many for 11 and above.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Running example: one box of 100 pins. Each pin is defective with probability 0.05, so on average 100 &times; 0.05 = <strong>5</strong> pins in a box are defective. The box fails the guarantee if it contains 11 or more defective pins. Because defective pins are rare, we use the Poisson distribution with &lambda; = 5.</p>
+    <p>Step 1: P(X &le; 10) is the sum of e<sup>&minus;5</sup>5<sup>k</sup>/k! for k from 0 to 10. Step 2: the failure probability is 1 minus that sum. The picture shows the probabilities; the bars for 11 and above are red, and they are tiny.</p>
+
+    <svg id="q1svg" viewBox="0 0 680 230" width="100%" role="img" aria-label="Bar chart of the Poisson distribution with mean 5. Bars for 0 to 10 are blue and bars for 11 to 15 are red.">
+      <style>#q1svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q1svg .s{font-size:11px;fill:#4a6073}</style>
+      <line x1="40" y1="185" x2="660" y2="185" stroke="#4a6073"/>
+      <rect x="40" y="45" width="28" height="140" fill="#235d85"/><text x="45" y="203" class="s">0</text>
+      <rect x="78" y="158" width="28" height="27" fill="#235d85"/><text x="83" y="203" class="s">1</text>
+      <rect x="116" y="118" width="28" height="67" fill="#235d85"/><text x="121" y="203" class="s">2</text>
+      <rect x="154" y="73" width="28" height="112" fill="#235d85"/><text x="159" y="203" class="s">3</text>
+      <rect x="192" y="45" width="28" height="140" fill="#235d85"/><text x="197" y="203" class="s">4</text>
+      <rect x="230" y="45" width="28" height="140" fill="#235d85"/><text x="235" y="203" class="s">5</text>
+      <rect x="268" y="68" width="28" height="117" fill="#235d85"/><text x="273" y="203" class="s">6</text>
+      <rect x="306" y="101" width="28" height="84" fill="#235d85"/><text x="311" y="203" class="s">7</text>
+      <rect x="344" y="133" width="28" height="52" fill="#235d85"/><text x="349" y="203" class="s">8</text>
+      <rect x="382" y="156" width="28" height="29" fill="#235d85"/><text x="387" y="203" class="s">9</text>
+      <rect x="420" y="171" width="28" height="14" fill="#235d85"/><text x="422" y="203" class="s">10</text>
+      <rect x="458" y="178" width="28" height="7" fill="#a61b1b"/><text x="460" y="203" class="s">11</text>
+      <rect x="496" y="182" width="28" height="3" fill="#a61b1b"/><text x="498" y="203" class="s">12</text>
+      <rect x="534" y="184" width="28" height="1" fill="#a61b1b"/><text x="536" y="203" class="s">13</text>
+      <text x="572" y="203" class="s">14</text><text x="610" y="203" class="s">15</text>
+      <text x="40" y="222">Number of defective pins in a box (k)</text>
+      <text x="430" y="55">Blue: the box meets the guarantee (k at most 10).</text>
+      <text x="430" y="72" style="fill:#a61b1b">Red: the box fails (k is 11 or more). Total 0.0137.</text>
+      <text x="48" y="38" class="s">The tallest bars (k = 4 and k = 5) each have probability 0.1755.</text>
+    </svg>
+
+    <pre>import math
+from scipy import stats
+pm=[stats.poisson.pmf(k,5) for k in range(11)]
+print("lambda = 100*0.05 =",100*0.05)
+print("P(X&lt;=10) =",round(sum(pm),4)); print("P(X&gt;10)  =",round(1-sum(pm),4))
+print("exact binomial P(X&gt;10) =",round(1-stats.binom.cdf(10,100,.05),4))
+
+lambda = 100*0.05 = 5.0
+P(X&lt;=10) = 0.9863
+P(X&gt;10)  = 0.0137
+exact binomial P(X&gt;10) = 0.0115</pre>
+    <p>The Poisson answer is 0.0137, which is option B. The exact binomial answer is 0.0115, which is a little different; that is why the question says "approximate", and none of the options is the exact binomial value.</p>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (0.0140)</strong> is close to the right value but is not the Poisson sum, which rounds to 0.0137.</li>
+      <li><strong>B (0.0137)</strong> is the Poisson probability that more than 10 pins are defective, and matches the output above.</li>
+      <li><strong>C (0.0157) and D (0.0130)</strong> are nearby numbers that do not correspond to any natural slip, so the exact sum matters. The answer needs four decimal places, so a quick estimate cannot choose between the options.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> When n is large and p is small, replace the binomial by a Poisson distribution with &lambda; = np. "Not more than 10" means at most 10, so the failure probability is 1 minus the sum of the probabilities from 0 to 10. All four options are close together, so this question rewards a careful calculation, which takes about two minutes with a calculator.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q1</span></div>
+  </article>
+
+  <!-- Q3 -->
+  <article class="qpage" id="q3">
+    <div class="strap"><span>Q3 · Probability, expectation</span><span>A · 2 / 10</span></div>
+    <div class="qhead">
+      <h2>Mean of an exponential density</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-wrong">Incorrect (0) · 306s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 4</span><span><strong>Correct:</strong> 2</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The expected value of a continuous random variable and the exponential distribution. <em>Notes:</em> <code>Notes/01_engineering-mathematics/32_random-variables-and-expectation.md</code> and <code>Notes/01_engineering-mathematics/34_continuous-probability-distributions-uniform-normal-exponential.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/09_continuous-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <img class="qimg" style="max-height:150px;width:auto" src="assets/topicwise09_engineering_mathematics_1/q03_fig1.png" alt="Density f(x) = (1/2) e^(-x/2) for x at least 0, and 0 otherwise. The equation E(x) is ______.">
+      <p style="font-size:.88em;color:var(--muted)">In the image the condition reads "n &ge; 0"; this is a typing slip for "x &ge; 0". The question asks for E(x), the expected value of X.</p>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q3)</div><dl>
+      <dt>Probability density function (PDF)</dt><dd>A function f(x) whose area over an interval gives the probability that the random variable lies in that interval. The total area under it is always 1. Here f(x) = (1/2)e<sup>&minus;x/2</sup> for x at least 0.</dd>
+      <dt>Expected value E(X)</dt><dd>The long-run average value of X. For a continuous variable it is the integral of x times f(x) over all x. It is a single number, and it equals the mean.</dd>
+      <dt>Exponential distribution</dt><dd>A distribution with density &lambda;e<sup>&minus;&lambda;x</sup> for x at least 0. Its mean is 1/&lambda;. Here &lambda; = 1/2, so the mean is 2.</dd>
+      <dt>Integration by parts</dt><dd>The rule that the integral of u dv equals uv minus the integral of v du. It is used to integrate x times e<sup>&minus;x/2</sup>.</dd>
+      <dt>Normalising constant</dt><dd>The constant factor (here 1/2) that makes the total area equal 1. It must be kept when computing E(X).</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Running example: the density f(x) = (1/2)e<sup>&minus;x/2</sup> on x at least 0. First check that it is a valid density: the integral of (1/2)e<sup>&minus;x/2</sup> from 0 to infinity is 1. Then the mean is E(X) = integral from 0 to infinity of x &middot; (1/2)e<sup>&minus;x/2</sup> dx.</p>
+    <p>Pull out the factor 1/2: E(X) = (1/2) &times; integral of x e<sup>&minus;x/2</sup> dx. Integration by parts with u = x and dv = e<sup>&minus;x/2</sup> dx gives the integral as [&minus;2x e<sup>&minus;x/2</sup>] from 0 to infinity plus 2 &times; integral of e<sup>&minus;x/2</sup> dx = 0 + 2 &times; 2 = 4. Multiplying by the factor 1/2 gives <strong>E(X) = 2</strong>.</p>
+    <p>A shortcut: for the exponential density &lambda;e<sup>&minus;&lambda;x</sup> the mean is 1/&lambda;. Here &lambda; = 1/2, so the mean is 1/(1/2) = 2.</p>
+
+    <svg id="q3svg" viewBox="0 0 620 220" width="100%" role="img" aria-label="Graph of the density 0.5 e^(-x/2) for x from 0 to 10 with a dashed vertical line at the mean x = 2.">
+      <style>#q3svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q3svg .s{font-size:11px;fill:#4a6073}</style>
+      <line x1="50" y1="180" x2="580" y2="180" stroke="#4a6073"/><line x1="50" y1="20" x2="50" y2="180" stroke="#4a6073"/>
+      <polyline fill="none" stroke="#235d85" stroke-width="2.5" points="50,30 100,89 150,125 200,146.5 250,159.7 300,167.7 350,172.5 400,175.5 450,177.2 500,178.3 550,179"/>
+      <line x1="150" y1="20" x2="150" y2="180" stroke="#a61b1b" stroke-dasharray="5 4"/>
+      <text x="158" y="36" style="fill:#a61b1b">mean E(X) = 2</text>
+      <text x="56" y="24" class="s">f(0) = 0.5</text>
+      <text x="46" y="198" class="s">0</text><text x="146" y="198" class="s">2</text><text x="246" y="198" class="s">4</text><text x="346" y="198" class="s">6</text><text x="446" y="198" class="s">8</text><text x="546" y="198" class="s">10</text>
+      <text x="270" y="214">x</text>
+    </svg>
+
+    <pre>import sympy as sp
+x=sp.symbols('x',positive=True)
+print("E(X) =",sp.integrate(x*sp.Rational(1,2)*sp.exp(-x/2),(x,0,sp.oo)),"; total area =",sp.integrate(sp.Rational(1,2)*sp.exp(-x/2),(x,0,sp.oo)),"; without the 1/2 factor:",sp.integrate(x*sp.exp(-x/2),(x,0,sp.oo)))
+
+E(X) = 2 ; total area = 1 ; without the 1/2 factor: 4</pre>
+    <p>The last number in the output is 4, exactly your answer. This suggests (it cannot be proved) that the factor 1/2 in front of the density was left out when you computed the integral.</p>
+
+    <h3>Option by option (numerical answer)</h3>
+    <ul><li>The answer 4 is the integral of x e<sup>&minus;x/2</sup> alone. It is not the expected value, because dropping the factor 1/2 turns the density into a function whose total area is 2 instead of 1. Always keep the constant factor of the density.</li></ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> For a density written as &lambda;e<sup>&minus;&lambda;x</sup> the mean is 1/&lambda; and the variance is 1/&lambda;<sup>2</sup>. Here the density has the form (1/2)e<sup>&minus;x/2</sup>, so &lambda; = 1/2 and the mean is 2. A quick check is that the mean of any such density must be finite and positive, and the factor in front of the exponential must equal the rate in the exponent.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q3</span></div>
+  </article>
+
+  <!-- Q6 -->
+  <article class="qpage" id="q6">
+    <div class="strap"><span>Q6 · Probability, normal distribution</span><span>A · 3 / 10</span></div>
+    <div class="qhead">
+      <h2>Normal distribution: more than 1800 tigers</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 25s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B (0.025)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The normal distribution and the 68&ndash;95&ndash;99.7 rule. <em>Notes:</em> <code>Notes/01_engineering-mathematics/34_continuous-probability-distributions-uniform-normal-exponential.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/09_continuous-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Number of tigers in a reserve is normally distributed with mean &amp; variance respectively as 1200 and 9 &times; 10<sup>4</sup>. The probability of finding more than 1800 tigers is approximately</p>
+      <div class="opts two-col">
+        <div class="opt">A. 0.0125</div>
+        <div class="opt key">B. 0.025</div>
+        <div class="opt">C. 0.05</div>
+        <div class="opt">D. None of these</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q6)</div><dl>
+      <dt>Normal distribution</dt><dd>The bell-shaped distribution with mean &mu; and standard deviation &sigma;. It is symmetric around &mu;, so the area to the right of &mu; plus a distance equals the area to the left of &mu; minus the same distance.</dd>
+      <dt>Variance &sigma;<sup>2</sup> and standard deviation &sigma;</dt><dd>The variance is the average squared distance from the mean, and the standard deviation is its square root. Here the variance is 90000, so &sigma; = 300.</dd>
+      <dt>68&ndash;95&ndash;99.7 rule</dt><dd>About 68% of the area lies within one standard deviation of the mean, about 95% within two, and about 99.7% within three. Here "within two" means between 600 and 1800.</dd>
+      <dt>z-score</dt><dd>The number of standard deviations a value lies above the mean: z = (x &minus; &mu;)/&sigma;. For 1800 it is (1800 &minus; 1200)/300 = 2.</dd>
+      <dt>Tail probability</dt><dd>The area under the curve beyond a value. The right tail beyond z = 2 is one of the two equal tails outside the 95% region.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Running example: mean 1200, standard deviation 300. The value 1800 is (1800 &minus; 1200)/300 = 2 standard deviations above the mean. About 95% of the tigers counts lie between 1200 &minus; 600 = 600 and 1200 + 600 = 1800, so the remaining 5% is split equally between the two tails (below 600 and above 1800). Each tail is 2.5%, that is <strong>0.025</strong>.</p>
+
+    <svg id="q6svg" viewBox="0 0 620 230" width="100%" role="img" aria-label="Normal curve with mean 1200 and standard deviation 300. The right tail beyond 1800 is shaded and labelled 0.025.">
+      <style>#q6svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q6svg .s{font-size:11px;fill:#4a6073}</style>
+      <line x1="40" y1="170" x2="580" y2="170" stroke="#4a6073"/>
+      <polygon points="460,170 460,151 500,164 540,169 540,170" fill="#a61b1b" opacity=".55"/>
+      <polygon points="60,170 60,169 100,164 140,151 140,170" fill="#a61b1b" opacity=".55"/>
+      <polyline fill="none" stroke="#235d85" stroke-width="2.5" points="60,169 100,164 140,151 180,131 220,97 260,64 300,50 340,64 380,97 420,131 460,151 500,164 540,169"/>
+      <line x1="300" y1="50" x2="300" y2="170" stroke="#4a6073" stroke-dasharray="4 3"/>
+      <text x="136" y="188" class="s">600</text><text x="216" y="188" class="s">900</text><text x="288" y="188" class="s">1200</text><text x="376" y="188" class="s">1500</text><text x="456" y="188" class="s">1800</text>
+      <text x="480" y="140" style="fill:#a61b1b">tail above 1800</text><text x="480" y="156" style="fill:#a61b1b">about 0.025</text>
+      <text x="60" y="140" style="fill:#a61b1b">tail below 600</text><text x="60" y="156" style="fill:#a61b1b">about 0.025</text>
+      <text x="200" y="40">Between 600 and 1800: about 0.95 of the area</text>
+      <text x="262" y="215" class="s">number of tigers</text>
+    </svg>
+
+    <pre>import math
+from scipy import stats
+print("sigma =",math.sqrt(9e4)); print("z =",(1800-1200)/300)
+print("exact P(X&gt;1800) =",round(stats.norm.sf(2),5)); print("P(|Z|&lt;2) =",round(stats.norm.cdf(2)-stats.norm.cdf(-2),5),"-&gt; half of the rest =",round((1-0.95)/2,5))
+
+sigma = 300.0
+z = 2.0
+exact P(X&gt;1800) = 0.02275
+P(|Z|&lt;2) = 0.9545 -&gt; half of the rest = 0.025</pre>
+
+    <div class="callout bug"><p><strong>Minor answer-key note:</strong> the exact tail probability is 0.02275, not 0.025. The value 0.025 comes from using the rounded 95% of the 68&ndash;95&ndash;99.7 rule instead of the exact 95.45%. Because the question says "approximately" and the exact value 0.0228 is nearer to 0.025 than to 0.0125 or 0.05, option B is the best answer. A strict reader could argue for option D ("None of these"), but the key and the popular choice (61.29% of students) is B.</p></div>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (0.0125)</strong> is half of the correct tail. It would be right for a value 2.24 standard deviations above the mean, not 2.</li>
+      <li><strong>B (0.025)</strong> is half of 5%, the area outside two standard deviations, because only the upper tail is needed.</li>
+      <li><strong>C (0.05)</strong> is the area in <em>both</em> tails together. It forgets that the question asks for only the upper tail.</li>
+      <li><strong>D (None of these)</strong> would be correct only if none of the first three values were close to the true tail probability of 0.0228. Since 0.025 is close, the question intends option B.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Convert to the z-score first. Two standard deviations above the mean leaves about 2.5% in the upper tail; one standard deviation leaves about 16%; three leaves about 0.15%. Remember to halve the outside area when only one tail is wanted.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q6</span></div>
+  </article>
+
+  <!-- Q8 -->
+  <article class="qpage" id="q8">
+    <div class="strap"><span>Q8 · Linear algebra, matrix powers</span><span>A · 4 / 10</span></div>
+    <div class="qhead">
+      <h2>The matrix P<sup>50</sup> &minus; Q = I</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 351s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B (103)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Powers of a matrix by finding a pattern; lower-triangular matrices. <em>Notes:</em> <code>Notes/01_engineering-mathematics/18_matrices-types-operations-rank.md</code> and <code>Notes/01_engineering-mathematics/23_matrix-diagonalization-cayley-hamilton.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/06_diagonalization-cayley-hamilton.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <img class="qimg" style="max-height:150px;width:auto" src="assets/topicwise09_engineering_mathematics_1/q08_fig1.png" alt="Let P be the matrix with rows (1,0,0), (4,1,0), (16,4,1) and I the identity matrix of order 3. If Q = [q_ij] is a matrix such that P^50 minus Q equals I, then (q31 + q32)/q21 equals">
+      <div class="opts two-col">
+        <div class="opt">A. 52</div>
+        <div class="opt key">B. 103</div>
+        <div class="opt">C. 201</div>
+        <div class="opt">D. 205</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q8)</div><dl>
+      <dt>Identity matrix I</dt><dd>The square matrix with 1 on the diagonal and 0 elsewhere. Multiplying by it changes nothing.</dd>
+      <dt>Lower-triangular matrix</dt><dd>A square matrix with only zeros above the diagonal. The product of two lower-triangular matrices is again lower-triangular.</dd>
+      <dt>Matrix power P<sup>n</sup></dt><dd>P multiplied by itself n times. For a large exponent such as 50, one finds a pattern for small exponents and proves or trusts it.</dd>
+      <dt>Entry q<sub>ij</sub></dt><dd>The entry of Q in row i and column j. So q<sub>21</sub> is in row 2, column 1; q<sub>31</sub> in row 3, column 1; q<sub>32</sub> in row 3, column 2.</dd>
+      <dt>Sum of the first n whole numbers</dt><dd>1 + 2 + ... + n = n(n + 1)/2. For n = 50 this is 1275.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>From P<sup>50</sup> &minus; Q = I we get Q = P<sup>50</sup> &minus; I. So the entries of Q are the entries of P<sup>50</sup>, except that the diagonal entries are reduced by 1. The three entries we need (q<sub>21</sub>, q<sub>31</sub>, q<sub>32</sub>) are below the diagonal, so they are simply the entries of P<sup>50</sup>.</p>
+    <p>Multiply out a few powers. The Python output below shows that P<sup>2</sup> has 8 in the (2,1) position and 48 in the (3,1) position, and P<sup>3</sup> has 12 and 96. The pattern is: the (2,1) entry is 4n, the (3,2) entry is 4n, and the (3,1) entry is 16 times (1 + 2 + ... + n) = 16 &times; n(n + 1)/2. Check for n = 3: 16 &times; 6 = 96, which matches.</p>
+    <p>For n = 50: q<sub>21</sub> = 4 &times; 50 = 200, q<sub>32</sub> = 200, and q<sub>31</sub> = 16 &times; 50 &times; 51/2 = 16 &times; 1275 = 20400. Then (q<sub>31</sub> + q<sub>32</sub>)/q<sub>21</sub> = (20400 + 200)/200 = 20600/200 = <strong>103</strong>.</p>
+
+    <table>
+      <thead><tr><th>Power n</th><th>Entry (2,1) = 4n</th><th>Entry (3,2) = 4n</th><th>Entry (3,1) = 16 &times; n(n + 1)/2</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>4</td><td>4</td><td>16</td></tr>
+        <tr><td>2</td><td>8</td><td>8</td><td>48</td></tr>
+        <tr><td>3</td><td>12</td><td>12</td><td>96</td></tr>
+        <tr><td>5</td><td>20</td><td>20</td><td>240</td></tr>
+        <tr><td>50</td><td>200</td><td>200</td><td>20400</td></tr>
+      </tbody>
+    </table>
+
+    <pre>import sympy as sp
+P=sp.Matrix([[1,0,0],[4,1,0],[16,4,1]])
+for k in (2,3,5): print("P^%d ="%k,P**k)
+Q=P**50-sp.eye(3); print("q21,q31,q32 =",Q[1,0],Q[2,0],Q[2,1]); print("(q31+q32)/q21 =",(Q[2,0]+Q[2,1])/Q[1,0]); print("16*50*51/2 =",16*50*51//2)
+
+P^2 = Matrix([[1, 0, 0], [8, 1, 0], [48, 8, 1]])
+P^3 = Matrix([[1, 0, 0], [12, 1, 0], [96, 12, 1]])
+P^5 = Matrix([[1, 0, 0], [20, 1, 0], [240, 20, 1]])
+q21,q31,q32 = 200 20400 200
+(q31+q32)/q21 = 103
+16*50*51/2 = 20400</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (52)</strong> does not equal 20600/200. We could not identify a natural slip that leads to it.</li>
+      <li><strong>B (103)</strong> matches the calculation above.</li>
+      <li><strong>C (201) and D (205)</strong> also do not equal 20600/200, so they are wrong.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> To find a high power of a triangular matrix with a unit diagonal, write it as I + N, where N has only entries below the diagonal. Then compute the first few powers and read off the pattern. Notice that only entries below the diagonal were needed, so the "&minus; I" in the question did not matter. A shortcut for the ratio: q<sub>31</sub>/q<sub>21</sub> = 16 &times; n(n + 1)/2 divided by 4n, which equals 2(n + 1) = 102 for n = 50, and q<sub>32</sub>/q<sub>21</sub> = 1, so the total is 103.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q8</span></div>
+  </article>
+
+  <!-- Q9 -->
+  <article class="qpage" id="q9">
+    <div class="strap"><span>Q9 · Probability, binomial distribution</span><span>A · 5 / 10</span></div>
+    <div class="qhead">
+      <h2>Binomial distribution: find n and q</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 59s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B (27, 2/3)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Mean and variance of the binomial distribution. <em>Notes:</em> <code>Notes/01_engineering-mathematics/33_discrete-probability-distributions-uniform-binomial-poisson.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>In a binomial distribution, the mean is 9 and the standard deviation (&sigma;) is &radic;6. The value of n (total number of trials) and q (probability of failure of the event in each trial) respectively are:</p>
+      <div class="opts two-col">
+        <div class="opt">A. 27, 1/3</div>
+        <div class="opt key">B. 27, 2/3</div>
+        <div class="opt">C. 36, 3/4</div>
+        <div class="opt">D. 18, 1/2</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q9)</div><dl>
+      <dt>Binomial parameters n, p, q</dt><dd>n is the number of independent trials, p the probability of success in one trial, and q = 1 &minus; p the probability of failure in one trial.</dd>
+      <dt>Mean of a binomial</dt><dd>The expected number of successes, equal to np.</dd>
+      <dt>Variance of a binomial</dt><dd>The spread of the number of successes, equal to npq. The standard deviation &sigma; is its square root, so the variance is &sigma;<sup>2</sup>.</dd>
+      <dt>Probability of failure q</dt><dd>The question asks for q, not p. Reading the options for p instead of q is the usual trap here.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The mean gives np = 9. The standard deviation is the square root of 6, so the variance is npq = 6. Dividing the second equation by the first gives (npq)/(np) = q = 6/9 = <strong>2/3</strong>. Then p = 1 &minus; 2/3 = 1/3, and np = 9 gives n = 9/(1/3) = <strong>27</strong>.</p>
+    <p>Check each option by computing its mean np = n(1 &minus; q) and variance npq. The output shows only option B has mean 9 and variance 6.</p>
+    <pre>import sympy as sp
+n,p=sp.symbols('n p'); print("solve np=9, npq=6:",sp.solve([n*p-9,n*p*(1-p)-6],[n,p])); print("check options (n,q):")
+for nn,qq in [(27,sp.Rational(1,3)),(27,sp.Rational(2,3)),(36,sp.Rational(3,4)),(18,sp.Rational(1,2))]:
+    print(nn,qq,"mean",nn*(1-qq),"var",nn*(1-qq)*qq)
+
+solve np=9, npq=6: [(27, 1/3)]
+check options (n,q):
+27 1/3 mean 18 var 6
+27 2/3 mean 9 var 6
+36 3/4 mean 9 var 27/4
+18 1/2 mean 9 var 9/2</pre>
+    <p>The solver returns n = 27 and p = 1/3, which means q = 2/3.</p>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (27, 1/3)</strong> gives the right n but uses p = 1/3 as if it were q. With q = 1/3 the mean would be 27 &times; 2/3 = 18, not 9. This is the trap in the question.</li>
+      <li><strong>B (27, 2/3)</strong> has mean 27 &times; 1/3 = 9 and variance 27 &times; 1/3 &times; 2/3 = 6.</li>
+      <li><strong>C (36, 3/4)</strong> has mean 9 but variance 36 &times; 1/4 &times; 3/4 = 6.75, not 6.</li>
+      <li><strong>D (18, 1/2)</strong> has mean 9 but variance 18 &times; 1/2 &times; 1/2 = 4.5, not 6.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Variance divided by mean is q for a binomial distribution. Always read whether the question asks for p or q before choosing among options that look the same.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q9</span></div>
+  </article>
+
+  <!-- Q13 -->
+  <article class="qpage" id="q13">
+    <div class="strap"><span>Q13 · Linear algebra, orthogonal matrices</span><span>A · 6 / 10</span></div>
+    <div class="qhead">
+      <h2>Orthogonal matrix: the value of &beta;/(&alpha;&gamma;)</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-wrong">Incorrect (0) · 76s</span><span class="badge b-bug">Key disputed</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 0</span><span><strong>Made Easy key:</strong> 1</span><span><strong>Our derivation:</strong> 1 or &minus;1, depending on signs</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Orthogonal matrices (A times A-transpose equals I). <em>Notes:</em> <code>Notes/01_engineering-mathematics/18_matrices-types-operations-rank.md</code> (matrix types) and <code>Notes/01_engineering-mathematics/22_eigenvalues-and-eigenvectors.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/01_matrices-and-rank.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <img class="qimg" style="max-height:150px;width:auto" src="assets/topicwise09_engineering_mathematics_1/q13_fig1.png" alt="If matrix A with rows (0, 2 beta, gamma), (alpha, beta, -gamma), (alpha, -beta, gamma) is orthogonal, then the value of beta/(alpha gamma) is">
+      <p style="font-size:.88em;color:var(--muted)">Numerical answer. The page showed no answer options.</p>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q13)</div><dl>
+      <dt>Transpose A<sup>T</sup></dt><dd>The matrix obtained by swapping rows and columns. The first row of A becomes the first column of A<sup>T</sup>.</dd>
+      <dt>Orthogonal matrix</dt><dd>A square real matrix A with A times A<sup>T</sup> equal to the identity matrix I. This says the rows are perpendicular to each other and each row has length 1 (that is, squares of its entries add to 1).</dd>
+      <dt>Dot product of two rows</dt><dd>Multiply the entries in matching positions and add. For perpendicular rows the dot product is 0; for a row with itself it is 1 when the matrix is orthogonal.</dd>
+      <dt>Sign choice</dt><dd>Because the conditions involve only squares of &alpha;, &beta;, &gamma; (see below), each of them may be positive or negative independently.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Compute A times A<sup>T</sup> entry by entry. The dot product of each row with itself gives: row 1: 4&beta;<sup>2</sup> + &gamma;<sup>2</sup>; row 2: &alpha;<sup>2</sup> + &beta;<sup>2</sup> + &gamma;<sup>2</sup>; row 3: &alpha;<sup>2</sup> + &beta;<sup>2</sup> + &gamma;<sup>2</sup>. Each must equal 1. The dot product of row 1 with row 2 is 2&beta;<sup>2</sup> &minus; &gamma;<sup>2</sup>, and with row 3 is &minus;2&beta;<sup>2</sup> + &gamma;<sup>2</sup>. These must be 0, so &gamma;<sup>2</sup> = 2&beta;<sup>2</sup>. The dot product of row 2 with row 3 is &alpha;<sup>2</sup> &minus; &beta;<sup>2</sup> &minus; &gamma;<sup>2</sup>, which must also be 0.</p>
+    <p>Substitute &gamma;<sup>2</sup> = 2&beta;<sup>2</sup> into 4&beta;<sup>2</sup> + &gamma;<sup>2</sup> = 1 to get 6&beta;<sup>2</sup> = 1, so &beta;<sup>2</sup> = 1/6, &gamma;<sup>2</sup> = 1/3, and from &alpha;<sup>2</sup> = &beta;<sup>2</sup> + &gamma;<sup>2</sup> we get &alpha;<sup>2</sup> = 1/2. So the sizes are |&alpha;| = 1/&radic;2, |&beta;| = 1/&radic;6, |&gamma;| = 1/&radic;3. The size of the ratio is |&beta;|/(|&alpha;||&gamma;|) = (1/&radic;6)/(1/&radic;6) = 1, since &radic;2 &times; &radic;3 = &radic;6.</p>
+    <p>The sign of the ratio is the product of the signs of &alpha;, &beta; and &gamma;. None of the conditions above fixes those signs, because they involve only squares. The table below tries all eight sign choices and checks each one is truly orthogonal.</p>
+
+    <table>
+      <thead><tr><th>Sign of &alpha;</th><th>Sign of &beta;</th><th>Sign of &gamma;</th><th>Is A orthogonal?</th><th>Value of &beta;/(&alpha;&gamma;)</th></tr></thead>
+      <tbody>
+        <tr><td>+</td><td>+</td><td>+</td><td>Yes</td><td>1</td></tr>
+        <tr><td>+</td><td>+</td><td>&minus;</td><td>Yes</td><td>&minus;1</td></tr>
+        <tr><td>+</td><td>&minus;</td><td>+</td><td>Yes</td><td>&minus;1</td></tr>
+        <tr><td>+</td><td>&minus;</td><td>&minus;</td><td>Yes</td><td>1</td></tr>
+        <tr><td>&minus;</td><td>+</td><td>+</td><td>Yes</td><td>&minus;1</td></tr>
+        <tr><td>&minus;</td><td>+</td><td>&minus;</td><td>Yes</td><td>1</td></tr>
+        <tr><td>&minus;</td><td>&minus;</td><td>+</td><td>Yes</td><td>1</td></tr>
+        <tr><td>&minus;</td><td>&minus;</td><td>&minus;</td><td>Yes</td><td>&minus;1</td></tr>
+      </tbody>
+    </table>
+
+    <pre>import sympy as sp, itertools
+a,b,g=sp.symbols('a b g',real=True)
+A=sp.Matrix([[0,2*b,g],[a,b,-g],[a,-b,g]]); print("A*A^T =",(A*A.T).applyfunc(sp.expand))
+for sa,sb,sg in itertools.product((1,-1),repeat=3):
+    M=A.subs({a:sa/sp.sqrt(2),b:sb/sp.sqrt(6),g:sg/sp.sqrt(3)}); ok=sp.simplify(M*M.T)==sp.eye(3)
+    print("signs",sa,sb,sg,"orthogonal:",ok,"beta/(alpha*gamma) =",sp.simplify(M[1,1]/(M[1,0]*M[0,2])))
+
+A*A^T = Matrix([[4*b**2 + g**2, 2*b**2 - g**2, -2*b**2 + g**2], [2*b**2 - g**2, a**2 + b**2 + g**2, a**2 - b**2 - g**2], [-2*b**2 + g**2, a**2 - b**2 - g**2, a**2 + b**2 + g**2]])
+signs 1 1 1 orthogonal: True beta/(alpha*gamma) = 1
+signs 1 1 -1 orthogonal: True beta/(alpha*gamma) = -1
+signs 1 -1 1 orthogonal: True beta/(alpha*gamma) = -1
+signs 1 -1 -1 orthogonal: True beta/(alpha*gamma) = 1
+signs -1 1 1 orthogonal: True beta/(alpha*gamma) = -1
+signs -1 1 -1 orthogonal: True beta/(alpha*gamma) = 1
+signs -1 -1 1 orthogonal: True beta/(alpha*gamma) = 1
+signs -1 -1 -1 orthogonal: True beta/(alpha*gamma) = -1</pre>
+
+    <div class="callout bug"><p><strong>Answer-key disagreement:</strong> Made Easy's solution takes every one of &alpha;, &beta; and &gamma; with a plus-or-minus sign, and then simply uses the positive values, getting 1. Our check shows that the matrix is orthogonal for all eight sign choices, and the ratio &beta;/(&alpha;&gamma;) is 1 for four of them and &minus;1 for the other four. So the question as printed has no single answer, and 1 is correct only if &alpha;, &beta; and &gamma; are assumed positive. Your answer, 0, is wrong in any case, because the ratio is never 0: &beta; cannot be 0, since 4&beta;<sup>2</sup> + &gamma;<sup>2</sup> = 1 and &gamma;<sup>2</sup> = 2&beta;<sup>2</sup> force &beta;<sup>2</sup> = 1/6. In the real exam, a question like this would either state positive values or accept an answer set. This note is worth reporting through the portal's "Report Solution" button.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> For an orthogonal matrix, every row has length 1 and different rows are perpendicular. Equations that contain only squares fix the sizes of the unknowns but not their signs. A ratio such as &beta;/(&alpha;&gamma;) can still be 1 or &minus;1 depending on the signs, so check the sign before writing a numerical answer.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q13</span></div>
+  </article>
+
+  <!-- Q14 -->
+  <article class="qpage" id="q14">
+    <div class="strap"><span>Q14 · Probability, Poisson approximation</span><span>A · 7 / 10</span></div>
+    <div class="qhead">
+      <h2>Two diamonds at least 3 times in 51 trials</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-skip">Skipped (0) · 14s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> 0.575 to 0.577 (0.577 to three decimals)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Counting probabilities with combinations, then the Poisson approximation. <em>Notes:</em> <code>Notes/01_engineering-mathematics/33_discrete-probability-distributions-uniform-binomial-poisson.md</code> and <code>Notes/01_engineering-mathematics/30_basic-probability-sample-spaces-events-axioms.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>If two cards are drawn from a pack of 52 cards, using Poisson approximation find the probability of getting two diamonds at least 3 times in 51 consecutive trials of two cards drawing each time ________. (Upto three decimal places)</p>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q14)</div><dl>
+      <dt>Combination C(n, r)</dt><dd>The number of ways to choose r items from n without regard to order. The number of ways to choose 2 cards from 52 is C(52, 2) = 1326, and to choose 2 diamonds from the 13 diamonds is C(13, 2) = 78.</dd>
+      <dt>Trial</dt><dd>One repetition of the experiment. Here one trial is "draw two cards" and it is repeated 51 times, with the cards returned each time so the trials are independent.</dd>
+      <dt>Success probability p</dt><dd>The chance that one trial gives two diamonds: 78/1326 = 3/51.</dd>
+      <dt>Poisson approximation</dt><dd>Replace the binomial distribution with n = 51 trials and success probability p by a Poisson distribution whose mean is &lambda; = np = 3.</dd>
+      <dt>"At least 3"</dt><dd>This means 3 or more, so the probability is 1 minus the probabilities of exactly 0, 1 and 2.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>One trial: the probability of two diamonds is C(13, 2)/C(52, 2) = 78/1326 = 3/51 = 0.0588. With 51 trials, the average number of "two diamond" draws is &lambda; = 51 &times; 3/51 = <strong>3</strong>. We want P(X &ge; 3) = 1 &minus; [P(0) + P(1) + P(2)] = 1 &minus; e<sup>&minus;3</sup>(1 + 3 + 9/2) = 1 &minus; 8.5e<sup>&minus;3</sup> = 1 &minus; 0.42319 = <strong>0.5768</strong>, which rounds to 0.577.</p>
+
+    <svg id="q14svg" viewBox="0 0 620 220" width="100%" role="img" aria-label="Bar chart of the Poisson distribution with mean 3. Bars for 0, 1 and 2 are grey and bars for 3 and above are blue.">
+      <style>#q14svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q14svg .s{font-size:11px;fill:#4a6073}</style>
+      <line x1="40" y1="180" x2="580" y2="180" stroke="#4a6073"/>
+      <rect x="45" y="150" width="34" height="30" fill="#9fb4c3"/><text x="58" y="198" class="s">0</text>
+      <rect x="95" y="90" width="34" height="90" fill="#9fb4c3"/><text x="108" y="198" class="s">1</text>
+      <rect x="145" y="46" width="34" height="134" fill="#9fb4c3"/><text x="158" y="198" class="s">2</text>
+      <rect x="195" y="46" width="34" height="134" fill="#235d85"/><text x="208" y="198" class="s">3</text>
+      <rect x="245" y="79" width="34" height="101" fill="#235d85"/><text x="258" y="198" class="s">4</text>
+      <rect x="295" y="120" width="34" height="60" fill="#235d85"/><text x="308" y="198" class="s">5</text>
+      <rect x="345" y="150" width="34" height="30" fill="#235d85"/><text x="358" y="198" class="s">6</text>
+      <rect x="395" y="167" width="34" height="13" fill="#235d85"/><text x="408" y="198" class="s">7</text>
+      <rect x="445" y="175" width="34" height="5" fill="#235d85"/><text x="458" y="198" class="s">8</text>
+      <text x="400" y="60">Blue: X is 3 or more, total 0.5768</text><text x="400" y="78" class="s">Grey: X is 0, 1 or 2, total 0.4232</text>
+      <text x="40" y="214">Number of times two diamonds appear in 51 trials (k)</text>
+    </svg>
+
+    <pre>import math
+from scipy import stats
+print("p =",math.comb(13,2),"/",math.comb(52,2),"=",round(math.comb(13,2)/math.comb(52,2),5),"= 3/51; lambda =",51*math.comb(13,2)/math.comb(52,2))
+print("P(0),P(1),P(2) =",[round(stats.poisson.pmf(k,3),5) for k in range(3)]); print("P(X&gt;=3) =",round(stats.poisson.sf(2,3),5),"; closed form 1-8.5e^-3 =",round(1-8.5*math.exp(-3),5)); print("exact binomial =",round(stats.binom.sf(2,51,3/51),5))
+
+p = 78 / 1326 = 0.05882 = 3/51; lambda = 3.0
+P(0),P(1),P(2) = [0.04979, 0.14936, 0.22404]
+P(X&gt;=3) = 0.57681 ; closed form 1-8.5e^-3 = 0.57681
+exact binomial = 0.58361</pre>
+    <p>The answer is 0.577 by the Poisson approximation, as the question requires. The exact binomial value, 0.584, is not what is asked.</p>
+
+    <h3>Option by option (numerical answer)</h3>
+    <ul><li>Writing 0.584 (the exact binomial value) would be outside the accepted range 0.575 to 0.577. The question says "using Poisson approximation", so the approximate method is the one to follow.</li></ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> First find the probability of one success, then the mean &lambda; = np, and then use the Poisson terms. For "at least k" take 1 minus the sum of the terms below k. Here the three terms are e<sup>&minus;3</sup>, 3e<sup>&minus;3</sup> and 4.5e<sup>&minus;3</sup>.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q14</span></div>
+  </article>
+
+  <!-- Q15 -->
+  <article class="qpage" id="q15">
+    <div class="strap"><span>Q15 · Linear algebra, systems of equations</span><span>A · 8 / 10</span></div>
+    <div class="qhead">
+      <h2>When is the system inconsistent?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ · 1 Mark (inferred)</span><span class="badge b-wrong">Incorrect (&minus;0.33) · 156s</span><span class="badge b-bug">Key disputed</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A (&minus;1/2)</span><span><strong>Made Easy key:</strong> B (&minus;3)</span><span><strong>Our derivation:</strong> both A and B</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The rank test (Rouch&eacute;&ndash;Capelli) for consistency of a linear system. <em>Notes:</em> <code>Notes/01_engineering-mathematics/20_systems-of-linear-equations.md</code> (section 4, the rank test, and the parameter examples). <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/03_systems-of-equations.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>If the system of equations x + 2y &minus; 3z = 1, (&lambda; + 3)z = 3, (2&lambda; + 1)x + z = 0 is inconsistent, then the value of &lambda; is equal to</p>
+      <div class="opts two-col">
+        <div class="opt user-bad">A. &minus;1/2</div>
+        <div class="opt key">B. &minus;3</div>
+        <div class="opt">C. 2</div>
+        <div class="opt">D. 0</div>
+      </div>
+      <p style="font-size:.85em;color:var(--muted)">Option A is shown as it was printed in the image: a minus sign and the fraction 1/2.</p>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q15)</div><dl>
+      <dt>Consistent and inconsistent</dt><dd>A system is consistent if at least one set of values satisfies all equations at once, and inconsistent if none does. Example: x = 1 and x = 2 together are inconsistent.</dd>
+      <dt>Coefficient matrix A and augmented matrix [A|b]</dt><dd>A holds the numbers multiplying the unknowns. [A|b] is A with the right-hand side added as an extra column. Here A has rows (1, 2, &minus;3), (0, 0, &lambda; + 3), (2&lambda; + 1, 0, 1) and b is (1, 3, 0).</dd>
+      <dt>Rank</dt><dd>The number of independent rows, found by row reduction. The rank of A is never larger than the rank of [A|b].</dd>
+      <dt>Rouch&eacute;&ndash;Capelli test</dt><dd>The system is inconsistent exactly when the rank of A is smaller than the rank of [A|b]. If the two ranks are equal, there is at least one solution.</dd>
+      <dt>Determinant</dt><dd>A number computed from a square matrix. It is zero exactly when the rows are dependent, so the rank is below 3. Here the determinant of A is 2(&lambda; + 3)(2&lambda; + 1).</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The system can be inconsistent only if the rank of A is less than 3, so the determinant of A must be zero. The Python output shows that det A = 2(&lambda; + 3)(2&lambda; + 1). It is zero when &lambda; = &minus;3 or &lambda; = &minus;1/2. These are the only two candidates, and each must be checked.</p>
+    <ul>
+      <li><strong>&lambda; = &minus;3:</strong> the second equation becomes 0 &times; z = 3, which is impossible. The system is inconsistent.</li>
+      <li><strong>&lambda; = &minus;1/2:</strong> then 2&lambda; + 1 = 0, so the third equation becomes z = 0. The second equation becomes (&minus;1/2 + 3)z = 5z/2 = 3, so z = 6/5. The two equations give z = 0 and z = 6/5, a contradiction. The system is also inconsistent.</li>
+    </ul>
+    <p>Other values of &lambda; give rank 3 for A (determinant not zero), so the system has exactly one solution, and it is consistent.</p>
+
+    <table>
+      <thead><tr><th>Value of &lambda;</th><th>Rank of A</th><th>Rank of [A|b]</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td>&minus;1/2</td><td>2</td><td>3</td><td>Inconsistent, because the ranks differ.</td></tr>
+        <tr><td>&minus;3</td><td>2</td><td>3</td><td>Inconsistent, because the ranks differ.</td></tr>
+        <tr><td>2</td><td>3</td><td>3</td><td>Consistent, with exactly one solution.</td></tr>
+        <tr><td>0</td><td>3</td><td>3</td><td>Consistent, with exactly one solution.</td></tr>
+      </tbody>
+    </table>
+
+    <pre>import sympy as sp
+l=sp.symbols('l'); print("det A =",sp.factor(sp.Matrix([[1,2,-3],[0,0,l+3],[2*l+1,0,1]]).det()))
+for lv in (sp.Rational(-1,2),-3,2,0):
+    Aa=sp.Matrix([[1,2,-3],[0,0,lv+3],[2*lv+1,0,1]]); Ab=Aa.row_join(sp.Matrix([1,3,0]))
+    print("lambda =",lv,"rank A =",Aa.rank(),"rank [A|b] =",Ab.rank())
+
+det A = 2*(l + 3)*(2*l + 1)
+lambda = -1/2 rank A = 2 rank [A|b] = 3
+lambda = -3 rank A = 2 rank [A|b] = 3
+lambda = 2 rank A = 3 rank [A|b] = 3
+lambda = 0 rank A = 3 rank [A|b] = 3</pre>
+
+    <div class="callout bug"><p><strong>Answer-key disagreement:</strong> the key lists only B (&minus;3). Made Easy's solution row-swaps and sees the zero row with right-hand side 3 for &lambda; = &minus;3, but it does not test &lambda; = &minus;1/2, which is the other value at which the determinant is zero. At &lambda; = &minus;1/2 the third equation forces z = 0 while the second forces z = 6/5, so the system is inconsistent there as well. Options A and B are therefore both correct, and this is a multiple-choice question with one allowed answer. Your answer A is mathematically correct, and the 0.33 penalty was a result of a flawed question. Worth reporting through "Report Solution". Under the key as published, you lose the marks, so for exam purposes you must still know the usual intended answer. In the real GATE, a question like this would normally be withdrawn or marked "multiple correct answers".</p></div>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (&minus;1/2)</strong> makes the third equation z = 0, which contradicts the second equation. This is a correct answer, although not in the key.</li>
+      <li><strong>B (&minus;3)</strong> makes the second equation 0 = 3. This is correct and is the key.</li>
+      <li><strong>C (2) and D (0)</strong> give a non-zero determinant, so the system has a unique solution and is consistent.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> To find where a system with a parameter is inconsistent, compute the determinant, find every value that makes it zero, and test each one separately. Never stop after the first value that works. If the key and your own check disagree, write down your check, as done here.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q15</span></div>
+  </article>
+
+  <!-- Q16 -->
+  <article class="qpage" id="q16">
+    <div class="strap"><span>Q16 · Probability, uniform distribution</span><span>A · 9 / 10</span></div>
+    <div class="qhead">
+      <h2>Standard deviation of a uniform variable on (0, 1/2)</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 208s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> A (1/(2&radic;12))</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The uniform distribution: its mean, variance and standard deviation. <em>Notes:</em> <code>Notes/01_engineering-mathematics/34_continuous-probability-distributions-uniform-normal-exponential.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/09_continuous-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>What is the standard deviation of a uniformly distributed variable between 0 and 1/2?</p>
+      <div class="opts two-col">
+        <div class="opt key">A. 1/(2&radic;12)</div>
+        <div class="opt">B. 1/&radic;12</div>
+        <div class="opt">C. 2/&radic;12</div>
+        <div class="opt">D. 1/&radic;6</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q16)</div><dl>
+      <dt>Uniform distribution on (a, b)</dt><dd>A variable that is equally likely to take any value between a and b. Its density is the constant 1/(b &minus; a) on that interval. Here the density is 1/(1/2) = 2.</dd>
+      <dt>Variance of a uniform variable</dt><dd>(b &minus; a)<sup>2</sup>/12. Here it is (1/2)<sup>2</sup>/12 = (1/4)/12 = 1/48.</dd>
+      <dt>Standard deviation</dt><dd>The square root of the variance, equal to (b &minus; a)/&radic;12. Here it is (1/2)/&radic;12 = 1/(2&radic;12), about 0.1443.</dd>
+      <dt>Width of the interval</dt><dd>The length b &minus; a. The standard deviation is proportional to it, so halving the width halves the standard deviation.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Running example: the interval from 0 to 1/2 has width 1/2. The variance is (1/2)<sup>2</sup>/12 = 1/48, and the standard deviation is &radic;(1/48) = 1/(&radic;48) = 1/(2&radic;12), because 48 = 4 &times; 12. Numerically this is 0.1443. The standard deviation of a uniform variable on the interval 0 to 1 is 1/&radic;12 = 0.2887, which is exactly twice as large, as expected from an interval twice as wide.</p>
+
+    <svg id="q16svg" viewBox="0 0 560 200" width="100%" role="img" aria-label="Rectangle of height 2 over the interval from 0 to 1/2 showing the uniform density, with the mean 1/4 marked.">
+      <style>#q16svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q16svg .s{font-size:11px;fill:#4a6073}</style>
+      <line x1="40" y1="160" x2="520" y2="160" stroke="#4a6073"/><line x1="100" y1="20" x2="100" y2="160" stroke="#4a6073"/>
+      <rect x="100" y="40" width="300" height="120" fill="#eaf7f2" stroke="#00695f" stroke-width="2"/>
+      <line x1="250" y1="40" x2="250" y2="160" stroke="#a61b1b" stroke-dasharray="5 4"/>
+      <text x="108" y="34" class="s">density = 2</text>
+      <text x="96" y="178" class="s">0</text><text x="240" y="178" class="s">1/4</text><text x="392" y="178" class="s">1/2</text>
+      <text x="256" y="100" style="fill:#a61b1b">mean = 1/4</text>
+      <text x="410" y="100" class="s">area = 2 x 1/2 = 1</text>
+    </svg>
+
+    <pre>import math
+from scipy import stats
+print("sd =",stats.uniform(0,.5).std(),"; 1/(2*sqrt(12)) =",1/(2*math.sqrt(12)),"; 1/sqrt(12) =",1/math.sqrt(12),"; 2/sqrt(12) =",2/math.sqrt(12),"; 1/sqrt(6) =",1/math.sqrt(6))
+
+sd = 0.14433756729740643 ; 1/(2*sqrt(12)) = 0.14433756729740646 ; 1/sqrt(12) = 0.2886751345948129 ; 2/sqrt(12) = 0.5773502691896258 ; 1/sqrt(6) = 0.4082482904638631</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (1/(2&radic;12))</strong> equals 0.1443, which matches the value computed by the library.</li>
+      <li><strong>B (1/&radic;12)</strong> equals 0.2887. It is the standard deviation for the interval from 0 to 1, so it forgets that the width here is 1/2.</li>
+      <li><strong>C (2/&radic;12)</strong> equals 0.5774, the standard deviation for the interval from 0 to 2. It multiplies by 2 instead of dividing.</li>
+      <li><strong>D (1/&radic;6)</strong> equals 0.4082. It would be the standard deviation if the variance were 1/6, but the variance here is 1/48.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> For a uniform distribution on (a, b), the standard deviation is (b &minus; a)/&radic;12. Only the width matters, not the position of the interval. The options differ by factors of 2, so check the width first.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q16</span></div>
+  </article>
+
+  <!-- Q17 -->
+  <article class="qpage" id="q17">
+    <div class="strap"><span>Q17 · Linear algebra, rank</span><span>A · 10 / 10</span></div>
+    <div class="qhead">
+      <h2>Rank of a matrix with a parameter</h2>
+      <div class="badges"><span class="badge b-meta">MSQ</span><span class="badge b-wrong">Incorrect (0) · 165s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A, B (0 and &minus;1)</span><span><strong>Correct:</strong> A, B, C (0, &minus;1 and &minus;12)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Rank of a matrix and its relation to determinants. <em>Notes:</em> <code>Notes/01_engineering-mathematics/18_matrices-types-operations-rank.md</code> and <code>Notes/01_engineering-mathematics/19_determinants.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/01_matrices-and-rank.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <img class="qimg" style="max-height:150px;width:auto" src="assets/topicwise09_engineering_mathematics_1/q17_fig1.png" alt="Matrix A with rows (3+x, 5, 2), (1, 7+x, 6), (2, 5, 3+x)">
+      <p>If rank of matrix A is 2, then the possible value of x is __________. (Multiple select: more than one option can be correct.)</p>
+      <div class="opts two-col">
+        <div class="opt key">A. 0 (correct, and chosen by you)</div>
+        <div class="opt key">B. &minus;1 (correct, and chosen by you)</div>
+        <div class="opt key">C. &minus;12 (correct, but you did not choose it)</div>
+        <div class="opt">D. 2</div>
+      </div>
+      <p style="font-size:.85em;color:var(--muted)">The portal marks options A and B as chosen by you. The key is A, B and C. Your selection is incorrect only because option C was missed.</p>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q17)</div><dl>
+      <dt>Rank</dt><dd>The size of the largest square sub-matrix (minor) whose determinant is not zero. A 3 by 3 matrix has rank 3 if its determinant is not zero, and rank 2 or less if the determinant is zero.</dd>
+      <dt>Minor</dt><dd>The determinant of a square sub-matrix obtained by deleting some rows and columns. A 2 by 2 minor is the determinant of two chosen rows and two chosen columns.</dd>
+      <dt>Rank exactly 2</dt><dd>The determinant of the whole matrix is 0 (so the rank is at most 2) and at least one 2 by 2 minor is not zero (so the rank is at least 2).</dd>
+      <dt>MSQ (multiple select question)</dt><dd>A question in which one or more options may be correct. Marks are given only when exactly the right set of options is chosen, and there is no negative marking. Choosing some of the right options earns nothing.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The matrix is 3 by 3, so its rank is 2 only if the determinant is zero. Compute the determinant: subtract row 3 from row 1, then add column 1 to column 3, then expand along the first row. The result is x(x + 1)(x + 12), as shown below. So the determinant is zero for exactly three values: x = 0, x = &minus;1 and x = &minus;12. For any other x, such as 2, the rank is 3.</p>
+    <p>Now check that the rank is exactly 2, not 1, at each of those values. For x = 0 the matrix has rows (3, 5, 2), (1, 7, 6), (2, 5, 3), and the minor from the first two rows and columns, 3 &times; 7 &minus; 5 &times; 1 = 16, is not zero. For x = &minus;1 the matrix has rows (2, 5, 2), (1, 6, 6), (2, 5, 2), and the minor 2 &times; 6 &minus; 5 &times; 1 = 7 is not zero. For x = &minus;12 the matrix has rows (&minus;9, 5, 2), (1, &minus;5, 6), (2, 5, &minus;9), and the minor (&minus;9)(&minus;5) &minus; 5 &times; 1 = 40 is not zero.</p>
+
+    <table>
+      <thead><tr><th>Value of x</th><th>Determinant of A</th><th>Rank of A</th><th>Is this option correct?</th></tr></thead>
+      <tbody>
+        <tr><td>0</td><td>0</td><td>2</td><td>Yes (option A).</td></tr>
+        <tr><td>&minus;1</td><td>0</td><td>2</td><td>Yes (option B).</td></tr>
+        <tr><td>&minus;12</td><td>0</td><td>2</td><td>Yes (option C). This was the one you missed.</td></tr>
+        <tr><td>2</td><td>2 &times; 3 &times; 14 = 84, not 0</td><td>3</td><td>No (option D).</td></tr>
+      </tbody>
+    </table>
+
+    <pre>import sympy as sp
+x=sp.symbols('x'); A=sp.Matrix([[3+x,5,2],[1,7+x,6],[2,5,3+x]]); print("det A =",sp.factor(A.det()))
+for xv in (0,-1,-12,2):
+    print("x =",xv,"rank =",A.subs(x,xv).rank())
+
+det A = x*(x + 1)*(x + 12)
+x = 0 rank = 2
+x = -1 rank = 2
+x = -12 rank = 2
+x = 2 rank = 3</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (0)</strong> is correct, as the rank is 2 at x = 0. You chose it correctly.</li>
+      <li><strong>B (&minus;1)</strong> is correct, as the rank is 2 at x = &minus;1. You chose it correctly.</li>
+      <li><strong>C (&minus;12)</strong> is correct, as the rank is 2 at x = &minus;12. Not choosing it made your answer incomplete. The determinant factors as x times (x + 1) times (x + 12), so each of the three factors gives one value.</li>
+      <li><strong>D (2)</strong> is wrong because the determinant at x = 2 is 84, so the rank is 3, not 2.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> To find the values of a parameter for which a square matrix has a given lower rank, factor the determinant completely and test every root. A cubic determinant has up to three roots, so for a multiple-select question all three should be checked before submitting.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q17</span></div>
+  </article>
+
+  <!-- SECTION B DIVIDER -->
+  <article class="qpage" id="sectionB">
+    <div class="strap"><span>Section B</span><span>Answered correctly</span></div>
+    <h1>Section B: the 7 questions you answered correctly</h1>
+    <p class="deck">Section A above covered the 10 questions you answered wrongly or skipped. Section B covers Q2, Q4, Q5, Q7, Q10, Q11 and Q12, in question order. Each page is shorter: the question with your correct pick marked, a short terms box, a verified walkthrough with a Python check, and a shortcut where one exists. Every page also shows how long you took, next to the class average time, because a very short time on a correct answer can mean a lucky guess.</p>
+    <table>
+      <thead><tr><th>Q</th><th>Topic</th><th>Your answer</th><th>Your time</th><th>Class average time</th><th>Marks</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#q2">Q2</a></td><td>Probability without replacement</td><td>C (44/91)</td><td>89 s</td><td>143.81 s</td><td>1</td></tr>
+        <tr><td><a href="#q4">Q4</a></td><td>When a matrix has no inverse</td><td>A (0, 3)</td><td>150 s</td><td>231.14 s</td><td>2</td></tr>
+        <tr><td><a href="#q5">Q5</a></td><td>Standardising a random variable</td><td>B (a = 0.2, b = 2)</td><td>103 s</td><td>99.33 s</td><td>1</td></tr>
+        <tr><td><a href="#q7">Q7</a></td><td>Number of solutions of a linear system</td><td>B (1)</td><td>196 s</td><td>150.57 s</td><td>1</td></tr>
+        <tr><td><a href="#q10">Q10</a></td><td>Probability distribution with an unknown value</td><td>D (3)</td><td>114 s</td><td>116.45 s</td><td>1</td></tr>
+        <tr><td><a href="#q11">Q11</a></td><td>Variance of a two-valued variable</td><td>C (0.24)</td><td>197 s</td><td>60.64 s</td><td>1</td></tr>
+        <tr><td><a href="#q12">Q12</a></td><td>Constant in a piecewise density</td><td>C (1/8)</td><td>127 s</td><td>79.59 s</td><td>1</td></tr>
+      </tbody>
+    </table>
+    <div class="callout">
+      <p><strong>What the times say:</strong> None of the seven answers was given so quickly that it looks like a guess, so none is flagged as right by luck. Q11 stands out the other way: you took 197 seconds on a question that takes under a minute with the formula for the variance, while the class average was about 61 seconds. Q12 and Q2 also took longer than average. The shortcuts on these pages are meant to bring those times down.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Section B</span></div>
+  </article>
+
+  <!-- Q2 -->
+  <article class="qpage brief" id="q2">
+    <div class="strap"><span>Q2 · Probability, drawing without replacement</span><span>B · 1 / 7</span></div>
+    <div class="qhead">
+      <h2>Three good oranges in a row from a box of 15</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+1) · 89s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C (44/91)</span><span><strong>Correct:</strong> C (44/91)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Probability of successive events when items are drawn without replacement. <em>Notes:</em> <code>Notes/01_engineering-mathematics/30_basic-probability-sample-spaces-events-axioms.md</code> and <code>Notes/01_engineering-mathematics/31_conditional-probability-and-bayes-theorem.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/07_probability-random-variables-expectation.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A box of oranges is inspected by examining three randomly selected oranges drawn without replacement. If all the three oranges are good, the box is approved for sale, otherwise, it is rejected. Find the probability that a box containing 15 oranges out of which 12 are good and 3 are bad ones will be approved for sale?</p>
+      <div class="opts two-col">
+        <div class="opt">A. 25/46</div>
+        <div class="opt">B. 4/25</div>
+        <div class="opt key">C. 44/91 (your pick, correct)</div>
+        <div class="opt">D. 4/81</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q2)</div><dl>
+      <dt>Without replacement</dt><dd>An orange that has been drawn is not put back, so the box has one fewer orange, and one fewer good orange if a good one was drawn, for the next draw.</dd>
+      <dt>Combination C(n, r)</dt><dd>The number of ways to choose r items from n items when the order does not matter. For example C(15, 3) = 455 is the number of ways to pick 3 oranges from 15.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The first orange is good with probability 12/15. If it was good, 11 good oranges remain among 14, so the second is good with probability 11/14. Then 10 good remain among 13, so the third is good with probability 10/13. Multiplying gives (12/15) &times; (11/14) &times; (10/13) = 1320/2730 = 44/91, which is about 0.4835.</p>
+    <p><strong>Shortcut:</strong> count the favourable groups of three directly. There are C(12, 3) = 220 groups of three good oranges and C(15, 3) = 455 groups of three oranges in total, so the probability is 220/455 = 44/91.</p>
+<pre>from fractions import Fraction as F
+from math import comb
+print("count method:", F(comb(12,3), comb(15,3)), "=", float(F(comb(12,3), comb(15,3))))
+print("product method:", F(12,15)*F(11,14)*F(10,13))
+print("if the oranges were replaced:", (12/15)**3)
+
+count method: 44/91 = 0.4835164835164835
+product method: 44/91
+if the oranges were replaced: 0.5120000000000001</pre>
+    <p><strong>Why the other options are wrong:</strong> 4/25 and 4/81 are far too small, and 25/46 is about 0.543, which is larger than the true value of 0.4835. Multiplying 12/15 by itself three times gives 0.512 because it wrongly puts the drawn oranges back.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> When the draws are without replacement, both the number of good oranges and the total shrink after each draw. The combination count C(12, 3) divided by C(15, 3) gives the same answer in one step.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q2</span></div>
+  </article>
+
+  <!-- Q4 -->
+  <article class="qpage brief" id="q4">
+    <div class="strap"><span>Q4 · Linear algebra, inverse of a matrix</span><span>B · 2 / 7</span></div>
+    <div class="qhead">
+      <h2>Values of x for which A<sup>&minus;1</sup> does not exist</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+2) · 150s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A (0, 3)</span><span><strong>Correct:</strong> A (0, 3)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The determinant and the inverse of a matrix; eigenvalues. <em>Notes:</em> <code>Notes/01_engineering-mathematics/19_determinants.md</code> and <code>Notes/01_engineering-mathematics/22_eigenvalues-and-eigenvectors.md</code>. <em>Concept Bytes:</em> <code>Concept Bytes/Engineering Mathematics/02_determinants-and-inverses.html</code> and <code>Concept Bytes/Engineering Mathematics/05_eigenvalues-eigenvectors.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A 3 &times; 3 matrix is defined as</p>
+      <img class="qimg" src="assets/topicwise09_engineering_mathematics_1/q04_fig1.png" alt="The matrix A with rows (3 minus x, 2, 2), (2, 4 minus x, 1) and (minus 2, minus 4, minus 1 minus x)" style="max-height:80px;width:auto">
+      <p>The values of x required for which A<sup>&minus;1</sup> can&rsquo;t be determined will be</p>
+      <div class="opts two-col">
+        <div class="opt key">A. 0, 3 (your pick, correct)</div>
+        <div class="opt">B. 0, 1, 3</div>
+        <div class="opt">C. 0, &minus;1, 4</div>
+        <div class="opt">D. 1, &minus;1, 3</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q4)</div><dl>
+      <dt>Inverse A<sup>&minus;1</sup></dt><dd>The matrix that multiplies with A to give the identity matrix. It exists only when the determinant of A is not zero.</dd>
+      <dt>Eigenvalue</dt><dd>A number x for which the determinant of (B &minus; xI) is zero, where I is the identity matrix. The sum of the eigenvalues of a matrix equals its trace, the sum of its diagonal entries.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The inverse does not exist exactly when the determinant of A is zero, so we need the values of x that make the determinant zero. Expanding the determinant gives &minus;x(x &minus; 3)<sup>2</sup>, so it is zero at x = 0 and at x = 3, where 3 is a repeated root.</p>
+    <p><strong>Shortcut:</strong> the matrix A is the fixed matrix B with rows (3, 2, 2), (2, 4, 1), (&minus;2, &minus;4, &minus;1) minus x times the identity. So the determinant of A is zero exactly when x is an eigenvalue of B. The trace of B is 3 + 4 &minus; 1 = 6 and its determinant is 0, so one eigenvalue is 0 and the other two add up to 6. The computation shows they are both 3.</p>
+<pre>import sympy as sp
+x=sp.symbols('x'); A=sp.Matrix([[3-x,2,2],[2,4-x,1],[-2,-4,-1-x]])
+print("det =",sp.factor(A.det()), "; roots", sp.solve(A.det(),x))
+print("det at x = 0, 1, 3, -1, 4:",[A.det().subs(x,v) for v in (0,1,3,-1,4)])
+B=sp.Matrix([[3,2,2],[2,4,1],[-2,-4,-1]])
+print("trace B =",B.trace(),"det B =",B.det(),"eigenvalues of B:",B.eigenvals())
+
+det = -x*(x - 3)**2 ; roots [0, 3]
+det at x = 0, 1, 3, -1, 4: [0, -4, 0, 16, -4]
+trace B = 6 det B = 0 eigenvalues of B: {3: 2, 0: 1}</pre>
+    <p><strong>Why the other options are wrong:</strong> Each of them contains a value where the determinant is not zero: 1 (determinant &minus;4), &minus;1 (determinant 16) or 4 (determinant &minus;4).</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> A matrix of the form B &minus; xI has no inverse exactly at the eigenvalues of B, and the trace is a quick check.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q4</span></div>
+  </article>
+
+  <!-- Q5 -->
+  <article class="qpage brief" id="q5">
+    <div class="strap"><span>Q5 · Probability, expectation and variance</span><span>B · 3 / 7</span></div>
+    <div class="qhead">
+      <h2>Making Y = aX &minus; b have mean 0 and variance 1</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+1) · 103s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B (a = 0.2, b = 2)</span><span><strong>Correct:</strong> B</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Expectation and variance of a linear function of a random variable. <em>Notes:</em> <code>Notes/01_engineering-mathematics/32_random-variables-and-expectation.md</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Consider X be a random variable with E(X) = 10 and Var(X) = 25. What is the positive value of a and b such that Y = aX &minus; b has expectation 0 and variance 1?</p>
+      <div class="opts two-col">
+        <div class="opt">A. a = 1, b = 2</div>
+        <div class="opt key">B. a = 0.2, b = 2 (your pick, correct)</div>
+        <div class="opt">C. a = 0.2, b = 1</div>
+        <div class="opt">D. a = 0.2, b = 0.5</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q5)</div><dl>
+      <dt>E(aX &minus; b)</dt><dd>The expectation of a linear function equals a times E(X) minus b. Here it is 10a &minus; b.</dd>
+      <dt>Var(aX &minus; b)</dt><dd>The variance is a<sup>2</sup> times Var(X). The constant b does not change the variance, because shifting every value by the same amount does not change how spread out they are. Here it is 25a<sup>2</sup>.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The variance condition 25a<sup>2</sup> = 1 gives a<sup>2</sup> = 1/25, and the positive value is a = 1/5 = 0.2. The mean condition 10a &minus; b = 0 then gives b = 10 &times; 0.2 = 2. Only option B has both values, and the standard deviation of X is 5, so a = 1/5 is the usual scaling that gives standard deviation 1.</p>
+<pre>import sympy as sp
+a,b=sp.symbols('a b',positive=True)
+print(sp.solve([10*a-b, 25*a**2-1],[a,b]))
+
+[(1/5, 2)]</pre>
+    <p><strong>Why the other options are wrong:</strong> Option A has a = 1, which gives variance 25 instead of 1. Options C and D have the correct a but give means of 10 &times; 0.2 &minus; 1 = 1 and 10 &times; 0.2 &minus; 0.5 = 1.5, not 0.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> To standardise a variable, subtract the mean and divide by the standard deviation: Y = (X &minus; 10)/5 = 0.2X &minus; 2. Here that is exactly aX &minus; b with a = 0.2 and b = 2.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q5</span></div>
+  </article>
+
+  <!-- Q7 -->
+  <article class="qpage brief" id="q7">
+    <div class="strap"><span>Q7 · Linear algebra, systems of equations</span><span>B · 4 / 7</span></div>
+    <div class="qhead">
+      <h2>How many solutions do four equations in three unknowns have?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+1) · 196s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B (1)</span><span><strong>Correct:</strong> B (1)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The rank test for the number of solutions of a linear system. <em>Notes:</em> <code>Notes/01_engineering-mathematics/20_systems-of-linear-equations.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/03_systems-of-equations.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>The number of solutions of the system of equations: x + 2y + z = 2, 3x + y &minus; 2z = 1, 4x &minus; 3y &minus; z = 3 and 2x + 4y + 2z = 4 is</p>
+      <div class="opts two-col">
+        <div class="opt">A. 2</div>
+        <div class="opt key">B. 1 (your pick, correct)</div>
+        <div class="opt">C. 0</div>
+        <div class="opt">D. infinite</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q7)</div><dl>
+      <dt>Rank</dt><dd>The number of independent rows of a matrix, that is, rows that cannot be built from the others by adding multiples.</dd>
+      <dt>Rank test</dt><dd>A system is consistent when the rank of the coefficient matrix equals the rank of the augmented matrix. It then has one solution if that rank equals the number of unknowns, and infinitely many if the rank is smaller.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>The fourth equation, 2x + 4y + 2z = 4, is exactly 2 times the first equation, so it adds no new information and can be dropped. The first three equations have a coefficient determinant of &minus;30, which is not zero, so they have exactly one solution: x = 1, y = 0, z = 1. This solution also satisfies the fourth equation, since 2 + 0 + 2 = 4.</p>
+    <p><strong>Shortcut:</strong> notice that the fourth row is twice the first, then check that three independent equations in three unknowns have a non-zero determinant. The answer is a unique solution.</p>
+<pre>import sympy as sp
+M=sp.Matrix([[1,2,1],[3,1,-2],[4,-3,-1],[2,4,2]]); r=sp.Matrix([2,1,3,4]); Mb=M.row_join(r)
+print("rank A =",M.rank(),"; rank [A|b] =",Mb.rank(),"; unknowns = 3")
+print("solution:",sp.linsolve((M,r),*sp.symbols('x y z')))
+M3=sp.Matrix([[1,2,1],[3,1,-2],[4,-3,-1]]); print("det of first three equations =",M3.det())
+
+rank A = 3 ; rank [A|b] = 3 ; unknowns = 3
+solution: {(1, 0, 1)}
+det of first three equations = -30</pre>
+    <p><strong>Why the other options are wrong:</strong> There are not 2 solutions, because a linear system never has exactly two. There are not 0 solutions, because the ranks agree at 3. There are not infinitely many, because the rank 3 equals the number of unknowns.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> More equations than unknowns does not mean there is no solution. Compare the rank of the coefficient matrix with the rank of the augmented matrix, and with the number of unknowns.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q7</span></div>
+  </article>
+
+  <!-- Q10 -->
+  <article class="qpage brief" id="q10">
+    <div class="strap"><span>Q10 · Probability, discrete distribution</span><span>B · 5 / 7</span></div>
+    <div class="qhead">
+      <h2>Finding a from the mean of a distribution</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+1) · 114s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> D (3)</span><span><strong>Correct:</strong> D (3)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The total probability and the mean of a discrete distribution. <em>Notes:</em> <code>Notes/01_engineering-mathematics/32_random-variables-and-expectation.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A random variable x has the following probability distribution. If the mean of x is 0.8, then a =</p>
+      <table style="width:auto">
+        <tr><th>x</th><td>&minus;2</td><td>&minus;1</td><td>0</td><td>1</td><td>2</td><td>a</td></tr>
+        <tr><th>P(x)</th><td>0.1</td><td>b</td><td>0.2</td><td>2b</td><td>0.3</td><td>b</td></tr>
+      </table>
+      <div class="opts two-col">
+        <div class="opt">A. 5</div>
+        <div class="opt">B. 1.5</div>
+        <div class="opt">C. 4</div>
+        <div class="opt key">D. 3 (your pick, correct)</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q10)</div><dl>
+      <dt>Total probability</dt><dd>The probabilities of all the values of a discrete variable add up to 1.</dd>
+      <dt>Mean E(x)</dt><dd>The sum of each value multiplied by its probability.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Step 1, find b from the total probability: 0.1 + b + 0.2 + 2b + 0.3 + b = 0.6 + 4b = 1, so b = 0.1. Step 2, use the mean: (&minus;2)(0.1) + (&minus;1)(0.1) + 0(0.2) + 1(0.2) + 2(0.3) + a(0.1) = &minus;0.2 &minus; 0.1 + 0 + 0.2 + 0.6 + 0.1a = 0.5 + 0.1a. Setting this equal to 0.8 gives 0.1a = 0.3, so a = 3.</p>
+<pre>import sympy as sp
+b,a=sp.symbols('b a')
+bv=sp.solve(0.1+b+0.2+2*b+0.3+b-1,b)[0]; print("b =",bv)
+print("a =",sp.solve(-2*0.1-1*bv+0+1*2*bv+2*0.3+a*bv-0.8,a)[0])
+
+b = 0.100000000000000
+a = 3.00000000000000</pre>
+    <p><strong>Why the other options are wrong:</strong> The mean for a = 5, 1.5 and 4 would be 0.5 + 0.5 = 1.0, 0.5 + 0.15 = 0.65 and 0.5 + 0.4 = 0.9, and none of these is 0.8.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> When a table has unknown probabilities, first use the fact that they add up to 1, and only then use the mean. Note that a here is a value of x, not a probability.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q10</span></div>
+  </article>
+
+  <!-- Q11 -->
+  <article class="qpage brief" id="q11">
+    <div class="strap"><span>Q11 · Probability, variance</span><span>B · 6 / 7</span></div>
+    <div class="qhead">
+      <h2>Variance of a variable that takes only 0 and 1</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+1) · 197s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C (0.24)</span><span><strong>Correct:</strong> C (0.24)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Mean and variance of a discrete variable; the Bernoulli distribution. <em>Notes:</em> <code>Notes/01_engineering-mathematics/32_random-variables-and-expectation.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>The probability mass function of a random variable X is given as P(X = 0) = a, P(X = 1) = 1 &minus; a, and 0 otherwise. If a = 0.6, then the variance of X is ________.</p>
+      <div class="opts two-col">
+        <div class="opt">A. 0</div>
+        <div class="opt">B. 0.36</div>
+        <div class="opt key">C. 0.24 (your pick, correct)</div>
+        <div class="opt">D. 0.76</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q11)</div><dl>
+      <dt>Variance</dt><dd>E(X<sup>2</sup>) minus the square of E(X). It measures how far the values are from the mean on average, squared.</dd>
+      <dt>Bernoulli variable</dt><dd>A variable that takes only the values 1 (with probability p) and 0 (with probability 1 &minus; p). Its mean is p and its variance is p(1 &minus; p).</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>With a = 0.6, X is 0 with probability 0.6 and 1 with probability 0.4. Then E(X) = 0 &times; 0.6 + 1 &times; 0.4 = 0.4. Because 0 and 1 are their own squares, E(X<sup>2</sup>) = 0.4 as well. The variance is 0.4 &minus; 0.4<sup>2</sup> = 0.4 &minus; 0.16 = 0.24.</p>
+    <p><strong>Shortcut:</strong> this is a Bernoulli variable with p = 0.4, so the variance is p(1 &minus; p) = 0.4 &times; 0.6 = 0.24, with no need to build E(X<sup>2</sup>). The same product is a(1 &minus; a) = 0.6 &times; 0.4.</p>
+<pre>p=[0.6,0.4]
+E=sum(i*q for i,q in enumerate(p)); E2=sum(i*i*q for i,q in enumerate(p))
+print("E =",E,"; E2 =",E2,"; Var =",round(E2-E**2,4),"; a(1-a) =",round(0.6*0.4,4))
+
+E = 0.4 ; E2 = 0.4 ; Var = 0.24 ; a(1-a) = 0.24</pre>
+    <p><strong>Why the other options are wrong:</strong> 0.36 is the square of 0.6, which is the probability of the value 0 rather than a variance. 0.76 is one minus the correct variance, so it comes from subtracting in the wrong place. 0 would mean that X is constant, but both values 0 and 1 have positive probability.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> For a variable that takes only 0 and 1, the variance is the product of the two probabilities. This took you 197 seconds, and the shortcut brings it under 30 seconds.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q11</span></div>
+  </article>
+
+  <!-- Q12 -->
+  <article class="qpage brief" id="q12">
+    <div class="strap"><span>Q12 · Probability, continuous density</span><span>B · 7 / 7</span></div>
+    <div class="qhead">
+      <h2>Finding k so that the density has total area 1</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (+1) · 127s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C (1/8)</span><span><strong>Correct:</strong> C (1/8)</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The probability density function and its total area. <em>Notes:</em> <code>Notes/01_engineering-mathematics/32_random-variables-and-expectation.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/09_continuous-distributions.html</code>.</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>If x is a continuous random variable with p.d.f. given by f(x) = kx for 0 &le; x &le; 2, f(x) = 2k for 2 &le; x &le; 4, and f(x) = &minus;kx + 6k for 4 &le; x &le; 6, the value of k is</p>
+      <div class="opts two-col">
+        <div class="opt">A. 1/2</div>
+        <div class="opt">B. 1/4</div>
+        <div class="opt key">C. 1/8 (your pick, correct)</div>
+        <div class="opt">D. 1/16</div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q12)</div><dl>
+      <dt>Probability density function (p.d.f.)</dt><dd>A function whose total area over all values of x is 1. Probabilities are areas under it.</dd>
+      <dt>Trapezium</dt><dd>A shape with two parallel sides. Its area is the average of the parallel sides times the distance between them.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Integrating each piece: from 0 to 2, the area under kx is k &times; 2<sup>2</sup>/2 = 2k. From 2 to 4, the area under 2k is 2k &times; 2 = 4k. From 4 to 6, the area under &minus;kx + 6k is &minus;k(36 &minus; 16)/2 + 6k &times; 2 = &minus;10k + 12k = 2k. The total is 2k + 4k + 2k = 8k, and setting 8k = 1 gives k = 1/8.</p>
+    <p><strong>Shortcut by geometry:</strong> the graph rises from 0 at x = 0 to 2k at x = 2, stays flat at 2k until x = 4, and falls back to 0 at x = 6. This is a trapezium with parallel sides of length 6 (along the axis) and 2 (the flat top) and height 2k. Its area is (6 + 2)/2 &times; 2k = 8k, the same result with no integration.</p>
+    <svg id="q12svg" viewBox="0 0 560 190" width="100%" role="img" aria-label="Trapezium: the density rises from 0 at x equals 0 to 2k at x equals 2, stays at 2k until x equals 4 and falls to 0 at x equals 6.">
+      <style>#q12svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q12svg .s{font-size:11px;fill:#4a6073}</style>
+      <line x1="40" y1="150" x2="520" y2="150" stroke="#4a6073"/><line x1="60" y1="20" x2="60" y2="150" stroke="#4a6073"/>
+      <polygon points="60,150 200,50 340,50 480,150" fill="#eaf7f2" stroke="#00695f" stroke-width="2"/>
+      <text x="56" y="168" class="s">0</text><text x="196" y="168" class="s">2</text><text x="336" y="168" class="s">4</text><text x="476" y="168" class="s">6</text>
+      <text x="8" y="54" class="s">2k</text>
+      <text x="230" y="100">area = 8k = 1</text>
+    </svg>
+<pre>import sympy as sp
+x,k=sp.symbols('x k')
+tot=sp.integrate(k*x,(x,0,2))+sp.integrate(2*k,(x,2,4))+sp.integrate(-k*x+6*k,(x,4,6))
+print("total area =",sp.simplify(tot),"; k =",sp.solve(tot-1,k))
+
+total area = 8*k ; k = [1/8]</pre>
+    <p><strong>Why the other options are wrong:</strong> k = 1/2, 1/4 and 1/16 give total areas of 4, 2 and 1/2, and none of these is 1.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> When the density is built from straight lines, draw it and use areas of triangles and rectangles or a trapezium. Always check that the pieces meet: at x = 2 both kx and 2k equal 2k, and at x = 4 the last piece gives &minus;4k + 6k = 2k.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-9 EM-1</span><span>Q12</span></div>
+  </article>
+
+  <article class="qpage" id="glossary">
+    <div class="strap"><span>EM-1 glossary, A&ndash;Z</span><span>Revision sheet</span></div>
+    <h2>EM-1 glossary, A&ndash;Z</h2>
+    <p class="deck" style="font-size:.92em">Every term defined in the terms boxes of the individual questions, in alphabetical order, with the questions in which it appears.</p>
+    <table class="gl"><thead><tr><th>Term</th><th>Definition and example</th><th>Used in</th></tr></thead><tbody>
+      <tr><th colspan="3" style="background:#eaf7f2">#</th></tr>
+      <tr><td>68&ndash;95&ndash;99.7 rule</td><td>For a normal distribution, about 68% of the area lies within one standard deviation of the mean, about 95% within two and about 99.7% within three.</td><td><a href="#q6">Q6</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">A</th></tr>
+      <tr><td>"At least k"</td><td>The count is k or more. Its probability is 1 minus the probabilities of 0 up to k &minus; 1. Example: at least 3 is 1 minus P(0), P(1) and P(2).</td><td><a href="#q14">Q14</a></td></tr>
+      <tr><td>Augmented matrix [A|b]</td><td>The coefficient matrix with the right-hand side added as an extra column.</td><td><a href="#q15">Q15</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">B</th></tr>
+      <tr><td>Bernoulli variable</td><td>A variable that takes only the values 1 (with probability p) and 0 (with probability 1 &minus; p). Its mean is p and its variance is p(1 &minus; p). Example: p = 0.4 gives variance 0.24.</td><td><a href="#q11">Q11</a></td></tr>
+      <tr><td>Binomial distribution</td><td>The number of successes in n independent trials with success probability p. Its mean is np and its variance is npq.</td><td><a href="#q1">Q1</a>, <a href="#q9">Q9</a>, <a href="#q14">Q14</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">C</th></tr>
+      <tr><td>Combination C(n, r)</td><td>The number of ways to choose r items from n, ignoring order. Example: C(13, 2) = 78.</td><td><a href="#q2">Q2</a>, <a href="#q14">Q14</a></td></tr>
+      <tr><td>Complement rule</td><td>P(not E) = 1 minus P(E). Used to avoid summing many terms.</td><td><a href="#q1">Q1</a>, <a href="#q14">Q14</a></td></tr>
+      <tr><td>Consistent and inconsistent</td><td>A linear system is consistent if some solution satisfies every equation, and inconsistent if none does.</td><td><a href="#q15">Q15</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">D</th></tr>
+      <tr><td>Determinant</td><td>A number computed from a square matrix; it is zero exactly when the rows are dependent. Example: det A = x(x + 1)(x + 12) in Q17.</td><td><a href="#q4">Q4</a>, <a href="#q7">Q7</a>, <a href="#q15">Q15</a>, <a href="#q17">Q17</a></td></tr>
+      <tr><td>Dot product of two rows</td><td>Multiply matching entries and add. It is 0 for perpendicular rows.</td><td><a href="#q13">Q13</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">E</th></tr>
+      <tr><td>Eigenvalue</td><td>A number x for which the determinant of (B &minus; xI) is zero. The eigenvalues add up to the trace of the matrix. Example: the matrix B in Q4 has eigenvalues 0, 3 and 3.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><td>Entry q<sub>ij</sub></td><td>The entry in row i and column j of the matrix Q.</td><td><a href="#q8">Q8</a></td></tr>
+      <tr><td>Exponential distribution</td><td>Density &lambda;e<sup>&minus;&lambda;x</sup> for x at least 0, with mean 1/&lambda; and variance 1/&lambda;<sup>2</sup>.</td><td><a href="#q3">Q3</a></td></tr>
+      <tr><td>Expected value E(X)</td><td>The long-run average of X: the integral of x times the density for a continuous variable, or the sum of each value times its probability for a discrete one. For a linear function, E(aX &minus; b) = aE(X) &minus; b.</td><td><a href="#q3">Q3</a>, <a href="#q5">Q5</a>, <a href="#q10">Q10</a>, <a href="#q11">Q11</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">I</th></tr>
+      <tr><td>Identity matrix I</td><td>The matrix with 1 on the diagonal and 0 elsewhere.</td><td><a href="#q8">Q8</a>, <a href="#q13">Q13</a></td></tr>
+      <tr><td>Integration by parts</td><td>The integral of u dv equals uv minus the integral of v du.</td><td><a href="#q3">Q3</a></td></tr>
+      <tr><td>Inverse A<sup>&minus;1</sup></td><td>The matrix that multiplies with A to give the identity matrix. It exists only when the determinant of A is not zero.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">L</th></tr>
+      <tr><td>Lower-triangular matrix</td><td>A square matrix with only zeros above the diagonal.</td><td><a href="#q8">Q8</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">M</th></tr>
+      <tr><td>Mean of a binomial</td><td>np, the expected number of successes.</td><td><a href="#q9">Q9</a></td></tr>
+      <tr><td>Mean of a discrete variable</td><td>The sum of each value multiplied by its probability. Example: in Q10 the mean 0.5 + 0.1a equals 0.8 when a = 3.</td><td><a href="#q10">Q10</a>, <a href="#q11">Q11</a></td></tr>
+      <tr><td>Minor</td><td>The determinant of a square sub-matrix. A rank-2 matrix has a non-zero 2 by 2 minor.</td><td><a href="#q17">Q17</a></td></tr>
+      <tr><td>MSQ</td><td>Multiple select question: one or more options may be correct, with no negative marks and full marks only for the exact set.</td><td><a href="#q17">Q17</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">N</th></tr>
+      <tr><td>Normal distribution</td><td>The symmetric bell-shaped distribution with mean &mu; and standard deviation &sigma;.</td><td><a href="#q6">Q6</a></td></tr>
+      <tr><td>Normalising constant</td><td>The constant factor that makes a density integrate to 1.</td><td><a href="#q3">Q3</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">O</th></tr>
+      <tr><td>Orthogonal matrix</td><td>A real square matrix A with A times A-transpose equal to I: its rows are perpendicular and have length 1.</td><td><a href="#q13">Q13</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">P</th></tr>
+      <tr><td>Poisson approximation</td><td>For large n and small p, a binomial distribution is approximated by a Poisson distribution with &lambda; = np.</td><td><a href="#q1">Q1</a>, <a href="#q14">Q14</a></td></tr>
+      <tr><td>Poisson distribution</td><td>P(X = k) = e<sup>&minus;&lambda;</sup>&lambda;<sup>k</sup>/k!, with mean and variance both equal to &lambda;.</td><td><a href="#q1">Q1</a>, <a href="#q14">Q14</a></td></tr>
+      <tr><td>Probability density function (PDF)</td><td>A function whose area over an interval gives the probability of that interval; its total area is 1.</td><td><a href="#q3">Q3</a>, <a href="#q12">Q12</a>, <a href="#q16">Q16</a></td></tr>
+      <tr><td>Power of a matrix</td><td>P<sup>n</sup> is P multiplied by itself n times.</td><td><a href="#q8">Q8</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">R</th></tr>
+      <tr><td>Rank</td><td>The size of the largest square sub-matrix with a non-zero determinant, equal to the number of independent rows.</td><td><a href="#q7">Q7</a>, <a href="#q15">Q15</a>, <a href="#q17">Q17</a></td></tr>
+      <tr><td>Rank test</td><td>A system is consistent when the rank of the coefficient matrix equals the rank of the augmented matrix. It then has one solution if that rank equals the number of unknowns, and infinitely many if the rank is smaller.</td><td><a href="#q7">Q7</a></td></tr>
+      <tr><td>Rouch&eacute;&ndash;Capelli test</td><td>A system is consistent exactly when the rank of A equals the rank of [A|b].</td><td><a href="#q15">Q15</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">S</th></tr>
+      <tr><td>Standard deviation &sigma;</td><td>The square root of the variance.</td><td><a href="#q5">Q5</a>, <a href="#q6">Q6</a>, <a href="#q9">Q9</a>, <a href="#q16">Q16</a></td></tr>
+      <tr><td>Sum of the first n whole numbers</td><td>n(n + 1)/2. Example: for n = 50 it is 1275.</td><td><a href="#q8">Q8</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">T</th></tr>
+      <tr><td>Tail probability</td><td>The area under a density beyond a given value.</td><td><a href="#q6">Q6</a></td></tr>
+      <tr><td>Total probability</td><td>The probabilities of all the values of a discrete variable add up to 1. Example: in Q10, 0.6 + 4b = 1 gives b = 0.1.</td><td><a href="#q10">Q10</a></td></tr>
+      <tr><td>Transpose A<sup>T</sup></td><td>The matrix with rows and columns swapped.</td><td><a href="#q13">Q13</a></td></tr>
+      <tr><td>Trapezium</td><td>A shape with two parallel sides. Its area is the average of the parallel sides times the distance between them. Example: in Q12 the area is (6 + 2)/2 &times; 2k = 8k.</td><td><a href="#q12">Q12</a></td></tr>
+      <tr><td>Trial</td><td>One repetition of an experiment, such as one draw of two cards.</td><td><a href="#q14">Q14</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">U</th></tr>
+      <tr><td>Uniform distribution on (a, b)</td><td>Equally likely values between a and b; the variance is (b &minus; a)<sup>2</sup>/12.</td><td><a href="#q16">Q16</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">V</th></tr>
+      <tr><td>Variance</td><td>The average squared distance from the mean. For a binomial it is npq. Variance of aX &minus; b is a<sup>2</sup> times the variance of X. For a variable taking only 0 and 1 it is the product of the two probabilities.</td><td><a href="#q5">Q5</a>, <a href="#q6">Q6</a>, <a href="#q9">Q9</a>, <a href="#q11">Q11</a>, <a href="#q16">Q16</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">W</th></tr>
+      <tr><td>Without replacement</td><td>A drawn item is not put back, so the counts for the next draw change. Example: after one good orange is drawn from 12 good among 15, 11 good remain among 14.</td><td><a href="#q2">Q2</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">Z</th></tr>
+      <tr><td>z-score</td><td>(x &minus; &mu;)/&sigma;, the number of standard deviations from the mean.</td><td><a href="#q6">Q6</a></td></tr>
+    </tbody></table>
+  </article>
+</main>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>

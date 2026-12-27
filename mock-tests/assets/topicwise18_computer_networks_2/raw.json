@@ -1,0 +1,163 @@
+[
+ {
+  "n": 1,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 210\ni\nQuestion No. 1\n\nConsider a network system consisting of three networks connected with two routers. NetworkA\u00a0has MTU of 1500 bytes, Network-B has MTU of 620 bytes, Network-C has MTU of 1500 bytes\u00a0(MTU\u00a0includes header size).\n\nStation-1 needs to send a segment of1380 bytes. The Total size of the packets received at NetworkC\u00a0is _________ bytes if the header size is 20 B.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:83.87%\nAvg Time Taken:\n215.6\ni\nSolution\nCorrect Answer: 1440\n\nFor station-1 (at network layer) : Total packet size is 1400 bytes. (1380 B data + 20 B header = 1400B)\u00a0\n\nAt network-2 : MTU = Data + Header\nor,\u00a0 \u00a0 \u00a0Data = MTU \u2013 Header\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 = 620 \u2013 20 = 600 bytes\n\n1st fragment data = 596 B + 20 B (616 B)\n2nd fragment data = 596 B + 20 B (616 B)\n3rd fragment data = 188 B + 20 B (208 B)\nTotal size received = 616 + 616 + 208 = 1440 Bytes\n\nReport Solution\nNext\nBack to Results",
+  "figs": [
+   "q01_fig1.png",
+   "q01_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip37-1775457944352.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip38-1775458240849.png"
+  ]
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 122\ni\nQuestion No. 2\n\nWhich of the following statements is true?\n\nA.\n\nThe size of TCP receiver window never change throughout the duration of connection.\n\nMarked Answer\nB.\n\nSuppose host A is sending a large file to host B over a TCP connection. The number of\u00a0unacknowledged bytes that host A send cannot exceeds the size of advertised receiver buffer.\n\nC.\n\nWhen a strict routing has been specified by the source but can\u2019t be followed by the intermediate\u00a0routers, such events will not be reported by ICMP.\n\nD.\n\nSymmetric encryption algorithm is same as public key encryption algorithm.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 81.69% students)\nAvg Attempt Rate:76.34%\nAvg Time Taken:\n101.67\ni\nSolution\nCorrect Answer: B\n\n\u2022 Receiver window is used to give the sender an idea of how much free buffer space is available\u00a0at receiver. So, as the receiver buffer changed receiver window also change.\n\u2022 TCP does not allow to host to send more data than receiver buffer requirement which restrict\u00a0the data overflow.\n\u2022 When a strict routing has been specified by the source but can\u2019t be followed by the intermediate\u00a0routers, such events will be reported by ICMP.\n\u2022 Secret key encryption algorithm are often referred to as symmetric encryption algorithm as\u00a0the same key can be used in bidirectional communication between sender and receiver.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 3,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 140\ni\nQuestion No. 3\n\nConsider the following socket API functionalities:\nS1\u00a0: It is used on the server side and causes a bound TCP socket to enter listening state.\nS2: It is used on the server side, and associates a socket with a socket address structure.\nS3: It is used on the client side, and assigns a free local port number to the socket.\nS4 : It causes the system to release resources allocated to a socket.\nWhich of the following is correct?\n\nA.\n\n(a)\n\nB.\n\n(b)\n\nMarked Answer\nC.\n\n(c)\n\nD.\n\n(d)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 70.63% students)\nAvg Attempt Rate:67.74%\nAvg Time Taken:\n109.13\ni\nSolution\nCorrect Answer: C\n\n\u2022 Listen ( ): Used on server side, cause a bound TCP socket to enter listening state.\n\u2022 Bind ( ): Associates a socket with socket address structure.\n\u2022 Connect ( ): It assigns a free local port number to a socket. In case of TCP socket, it causes an\u00a0attempt to establish a new TCP connection.\n\u2022 Close ( ): It terminates the connection.\n\u2022 Socket ( ): Creates a new socket of certain socket type.\n\u2022 Poll ( ): Used to check on the state of a socket.\n\u2022 Accept ( ): Accepts a received incoming attempt to create a new TCP connection from the\u00a0remote client.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip36-1775457690972.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 91\ni\nQuestion No. 4\n\nWhich of the following is true?\n\nA.\n\nICMP error message generated only for the first fragment.\n\nB.\n\nDistance vector is inter domain protocol.\n\nC.\n\nLink state routing uses Bellman Ford algorithm to compute distance.\n\nD.\n\nOSPF is inter domain protocol.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 46.41% students)\nAvg Attempt Rate:82.26%\nAvg Time Taken:\n72.56\ni\nSolution\nCorrect Answer: A\n\nICMP error message generated only for the first fragment.\nDistance vector is intra domain protocol, LSR uses Dijkstra\u2019s algorithm.\nOSPF is intra domain protocol based on link state routing.\u00a0So option (a) is correct.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 182\ni\nQuestion No. 5\n\nConsider a router that interconnects three subnets:\nSubnet 1, Subnet 2 and Subnet 3. Suppose all of the interfaces in each of these three subnets are\nrequired to have the prefix 223.1.17/24.\n[Also suppose that subnet-1 is required to support upto 125 interfaces and subnet-2 and 3 are each\u00a0required to support upto 60 interfaces].\nWhich one of the following options represents a feasible set of subnet address / subnet mask\u00a0pairs?\n\nA.\n\n223.1.17.0 / 25 and 223.1.17.128 / 26 and 223.1.17.64 / 26\n\nB.\n\n223.1.17.128 / 25 and 223.1.17.192 / 26 and 223.1.17. 0 / 26\n\nMarked Answer\nC.\n\n223.1.17.128 / 25 and 223.1.17.0 / 26 and 223.1.17.64 / 26\n\nD.\n\n223.1.17.192 / 26 and 223.1.17.0 / 25 and 223.1.17.128 / 25\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 76.64% students)\nAvg Attempt Rate:73.66%\nAvg Time Taken:\n203.52\ni\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png",
+   "q05_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip34-1775457401459.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip35-1775457410841.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 172\ni\nQuestion No. 6\n\nLet the size of congestion window of a TCP connection be 38 KB when a timeout occurs. The\u00a0propagation time of the connection is 100 msec and the maximum segment size used is 2 KB. The\u00a0time taken (in msec) by the TCP connection to get back to 36 KB congestion window is ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:71.51%\nAvg Time Taken:\n165.7\ni\nSolution\nCorrect Answer: 3000\n\nCongestion window = 38 KB\nThreshold = 19 KB\nRound trip time = 2 \u00d7 propagation time\n\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 = 2 \u00d7 100 = 200 msec\n2 \u2192 4 \u2192 8 \u2192 16 \u2192 19 \u2192 21 \u2192 23 \u2192 25 \u2192 27 \u2192 29 \u2192 31 \u2192 33 \u2192 35 \u2192 37 \u2192 38\nTime taken to reach 38 KB = 15 segments \u00d7 200 msec = 3000 msec.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 7,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 647\ni\nQuestion No. 7\n\nConsider the following scenario:\n\nSuppose a TCP message that contains 900 B of data and 20 B of TCP header is passed to IP code at\u00a0host A for delivery to B. IP header is of 20 B.\u00a0Assume that link A-R1\u00a0has maximum frame size of 1024 B including a 14-B frame header, link R1 \u2013 R2 can support a maximum frame size of 512 B, including an 8 B frame header and link R2 -B can\u00a0support a maximum frame size 512 B including a 12 B frame header.\u00a0The length of the last fragment at each of the three links respectively are:\n\nA.\n\n920; 440; 440\n\nB.\n\n960; 460; 440\n\nMarked Answer\nC.\n\n960; 460; 460\n\nD.\n\n940; 460; 460\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nD (Chosen by 58.33% students)\nAvg Attempt Rate:58.06%\nAvg Time Taken:\n230.81\ni\nSolution\nCorrect Answer: A\n\nFrame header are the headers attached at DLL. Since fragmentation is at network layer. Hence\nMTU for A-R1 \u2192 1010 B\nMTU for R1 \u2013 R2 \u2192 504 B\nMTU for R2 -B \u2192 500 B\nTotal IP packet size \u2192 940 B [920 B + 20 B]\nLink A-R1 :\nLength = 940, DF = 0, MF = 0, Offset = 0 [920 B + 20 B]\nLink R1 \u2013 R2 :\n1. Length = 500, DF = 0, MF = 1, Offset = 0 [480 B + 20 B]\n2. Length = 460, DF = 0, MF = 0, Offset = 60 [440 B + 20 B]\nLink R2 -B:\n1. Length = 500, DF = 0, MF = 1, Offset = 0 [480 B + 20 B]\n2. Length = 460, DF = 0, MF = 0, Offset = 60 [440 B + 20 B]\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip33-1775456728384.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 111\ni\nQuestion No. 8\n\nWhich of the following statements is TRUE about IPv4 protocol?\n\nA.\n\nA best-effort delivery service, best-effort means that IPv4 provides no error control or flow\u00a0protocol.\n\nB.\n\nTTL field is used to optimize throughput.\n\nMarked Answer\nC.\n\nIPv4 supports only unicast and broadcast addressing mode.\n\nD.\n\nARP is used to acquire the IP address of a host whose MAC address is known.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 35.06% students)\nAvg Attempt Rate:82.8%\nAvg Time Taken:\n68.74\ni\nSolution\nCorrect Answer: A\n\n\u2022 TTL field is used to prevent packet looping.\n\u2022 IPv4 supports also multicast addressing mode along with unicast and broadcast addressing\u00a0mode.\n\u2022 ARP is used to acquire the MAC address of a host whose IP address is known.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 53\ni\nQuestion No. 9\n\nA.\n\n(a)\n\nB.\n\n(b)\n\nMarked Answer\nC.\n\n(c)\n\nD.\n\n(d)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 84.83% students)\nAvg Attempt Rate:77.96%\nAvg Time Taken:\n90\ni\nSolution\nCorrect Answer: C\n\n(c)\n\n\u2022 Bind ( ) is used on the server side and associates a socket with socket address structure.\n\u2022 Listen ( ) is also used on the server side and bound TCP socket to enter listening state.\n\u2022 Connect ( ) is used on the client side and assigns a tree local port number to a socket. In case\u00a0of TCP socket, it causes an attempts to establish a new TCP connection.\n\u2022 Poll ( ) is used to check on the state of a socket in a set of sockets. The set can be tested to see\u00a0if any socket can be written to, read from, or if an error occurred.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q09_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip32-1775456469631.png"
+  ]
+ },
+ {
+  "n": 10,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 42\ni\nQuestion No. 10\n\nThe pattern that is followed by the subnets, if the initial subnet is x and subnet mask is\u00a0255.255.255.240\n\nA.\n\nx + 32\n\nB.\n\nx + 16\n\nC.\n\nx + 8\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 68.79% students)\nAvg Attempt Rate:75.81%\nAvg Time Taken:\n89.45\ni\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q10_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip31-1775456441143.png"
+  ]
+ },
+ {
+  "n": 11,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 178\ni\nQuestion No. 11\n\nConsider the following IP addresses and which of the following IP address may represents last\u00a0host of any subnet, given subnet mask is 255.255.255.224?\n(i) 196.24.63.127\n(ii) 196.24.63.94\n(iii) 196.24.63.62\n\nA.\n\n(i) and (ii)\n\nMarked Answer\nB.\n\n(ii) and (iii)\n\nC.\n\n(i) and (iii)\n\nD.\n\nOnly (i)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 75.64% students)\nAvg Attempt Rate:83.87%\nAvg Time Taken:\n188.27\ni\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip30-1775456355497.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 146\ni\nQuestion No. 12\n\nAn organization is granted the block 178.52.0.0/16, the administrator wants to create 510 subnets,\u00a0what is the first and last IP address respectively in the last subnet that can be assign to the host?\n\nA.\n\n178.52.255.120/25, 178.52.254.254/25\n\nB.\n\n178.52.255.129/16, 178.52.255.129/16\n\nC.\n\n178.52.255.128/26, 178.52.255.254/25\n\nMarked Answer\nD.\n\n178.52.255.129/25, 178.52.255.254/25\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 84.93% students)\nAvg Attempt Rate:78.49%\nAvg Time Taken:\n174.51\ni\nSolution\nCorrect Answer: D\n\nBlock size 178.52.0.0/16\nFor 510 subnet 9 bit is needed\nSubnet Id = 178.52.255.128\nFrom the remaining bits in host ID part will be used for addressing.\nFirst address that can be assign = 178.52.255.129/25\nLast address = 178.52.255.254/25\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 13,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 103\ni\nQuestion No. 13\n\nWhich of following IP addresses can be assigned in single network?\n\nA.\n\n192.168.0.2, 192.168.1.4\n\nB.\n\n172.16.0.4, 172.17.0.5\n\nMarked Answer\nC.\n\n172.18.0.5, 172.18.0.6\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 81.63% students)\nAvg Attempt Rate:79.03%\nAvg Time Taken:\n75.47\ni\nSolution\nCorrect Answer: C\n\nTo assign computers in the same network, prefix should be same.\n172.18 is prefix same for both hosts.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 14,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 24\ni\nQuestion No. 14\n\nWhich of following IP address cannot be assigned to the computer?\n\nMarked Answer\nA.\n\n160.14.0.0\n\nB.\n\n160.14.0.2\n\nC.\n\n192.168.1.4\n\nD.\n\n200.10.0.2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 86.71% students)\nAvg Attempt Rate:84.95%\nAvg Time Taken:\n43.02\ni\nSolution\nCorrect Answer: A\n\nNetwork ID\u2019s cannot be assigned to the computer.\u00a0So 160.14 is prefix for class B.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 15,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 44\ni\nQuestion No. 15\n\nPurpose of DHCP protocol is\n\nA.\n\nassign static private IP address only\n\nMarked Answer\nB.\n\nassigns dynamic private IP address only\n\nC.\n\nassigns both static and dynamic IP address\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 47.95% students)\nAvg Attempt Rate:78.49%\nAvg Time Taken:\n37.92\ni\nSolution\nCorrect Answer: C\n\nDHCP is used to assign both static and dynamic IP address. It assigns IP address, mask, default\u00a0gateway address.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 17\ni\nQuestion No. 16\n\nThe number of times data link layer visited from source S to destination D are\n\nA.\n\n1\n\nMarked Answer\nB.\n\n2\n\nC.\n\n3\n\nD.\n\nNone of these\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 90.91% students)\nAvg Attempt Rate:94.62%\nAvg Time Taken:\n25.62\ni\nSolution\nCorrect Answer: B\n\nIn every single network data link header is attached at sender and it is removed at receiver side.\u00a0So 2 times it is visited.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png",
+   "q16_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip28-1775455776249.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip29-1775455824009.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 294\ni\nQuestion No. 17\n\nConsider the following routing table on an IP router:\n\nA.\n\n(a)\n\nB.\n\n(b)\n\nC.\n\n(c)\n\nMarked Answer\nD.\n\n(d)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 66.19% students)\nAvg Attempt Rate:74.73%\nAvg Time Taken:\n285.1\ni\nSolution\nCorrect Answer: D\n\nSince the 4th\u00a0octet, has all 0\u2019s in the net mask, hence any value can be assigned to it.\nComing to the 3rd\u00a0octet:\nInterface-0 \u2192 1 0 0 1 0 0 0 0\nInterface-1 \u2192 1 1 0 0 0 0 0 0\nR2 \u2192 0 1 1 0 0 0 0 0\nR3 \u2192 0 1 1 0 0 0 0 0\nCalculating 3rd\noctet for each option of list-1\nA. 1 1 0 0 0 1 1 1\nB. 0 1 1 0 1 0 0 1\nC. 1 1 1 0 0 1 1 0\nD. 0 1 1 1 0 1 1 1\nComparing A with interface-1, both have common prefix. B matches its prefix with both R2 as\u00a0well as R3, but the maximum matching with R2\n.Option (c) does not matches with any of the address hence belongs to default.\u00a0Option (d) matches with R3\u00a0as both have common prefix.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q17_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip27-1775455588291.png"
+  ]
+ }
+]

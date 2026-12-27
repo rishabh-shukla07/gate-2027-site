@@ -1,0 +1,183 @@
+[
+ {
+  "n": 1,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 38\ni\nQuestion No. 1\n\nConsider the following log file, contains log records of the following form.\n<TranID, variable, initialvalue, finalvalue>\n\nIdentify the correct statement.\n\nA.\n\nTransaction T1, T3 redo and T2 undo after abort.\n\nB.\n\nTransaction T2 , T3 redo and T4 undo after abort.\n\nC.\n\nTransaction T1 store permanently, T3 redo and T2 , T4\nundo.\n\nD.\n\nSystem cannot recover properly as T2 and T3 working on same variable.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 75.93% students)\nAvg Attempt Rate:70.74%\nAvg Time Taken:\n141.06\ni\nSolution\nCorrect Answer: C\n\nT1 commit before check point so store it.\n\u2022 T3 commit before abort so redo it.\n\u2022 T2 , T4 not commit till abort so undo them.\n\nReport Solution\nNext\nBack to Results",
+  "figs": [
+   "q01_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip7-1775298434125.png"
+  ]
+ },
+ {
+  "n": 2,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Skipped\nTime Taken: 54\ni\nQuestion No. 2\n\nConsider the following relation schemas:\nPurchase( Pid , name)\nSupplier( Pid, Sid , Sname)\nWhere the primary keys are shown underlined. The number of tuples in the purchase relation is\u00a0100, and in the Supplier relation is 50, respectively.\nWhat are the maximum and minimum number of tuples that can be present in (Purchase * Supplier)\nwhere \u2018*\u2019 denotes natural full outer join. (Pid in Supplier may/may not foreign key to Pid in\nPurchase).\n\nA.\n\n149, 100\n\nB.\n\n50, 50\n\nC.\n\n150, 100\n\nD.\n\n0, 50\n\nAvg Attempt Rate:79.48%\nAvg Time Taken:\n152.38\ni\nSolution\nCorrect Answer: A, C\n\nWhen Pid in supplier refer to Pid in purchase\nMaximum = 149, Minimum = 100\nWhen Pid in supplier is different from Pid in purchase\nMaximum = 150, Minimum = 100\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 3,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 87\ni\nQuestion No. 3\n\nSuppose, a relation R(A, B), have following schema:\n\nThen result of\nSelect A, avg (B)\nFrom R\nGroup By A\n\nA.\n\n{(0, Null,), (Null, Null)}\n\nB.\n\n{(0, 0), (Null, 0)}\n\nC.\n\n{(Null, 1), (0, 0)}\n\nMarked Answer\nD.\n\n{(0, 0), (Null, 1)}\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 41.76% students)\nAvg Attempt Rate:79.48%\nAvg Time Taken:\n126.95\ni\nSolution\nCorrect Answer: C\n\nResultant table:\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png",
+   "q03_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1775298067306.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip6-1775298130635.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.66\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 160\ni\nQuestion No. 4\n\nConsider the following transactions:\nT1 : R(x); R(x)\nT2 : R(x); R(y); R(x)\nT3 : R(x); W(x); W(x)\nSchedule S is formed by interleaving operation of T1, T2 and T3.\nS : R2 (x); R3 (y); W3 (x); R1 (x); R2 (y); W3 (x); R2 (x); R1 (x)\nThe time stamps of T1, T2 and T3\nare 3, 1, 2 respectively.\nWhich of the following is the correct option under Time stamp Ordering Protocol (TOP)\n\nA.\n\nS is not possible under basic TOP and T3 force T1 to abort/rollback.\n\nB.\n\nS is possible under Thomas Write Rule TOP and S is view serializable.\n\nMarked Answer\nC.\n\nT2 and T3 both rollback to preserve data consistency\n\nD.\n\nOnly T3 rollback, under basic TOP while T2 and T1\ncomplete their operation successfully.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 31.88% students)\nAvg Attempt Rate:60.26%\nAvg Time Taken:\n202.21\ni\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q04_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1775298005352.png"
+  ]
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 267\ni\nQuestion No. 5\n\nA.\n\nNames of students who have takes at least one course offered by their department.\n\nMarked Answer\nB.\n\nNames of students who have not taken any course from their own department, but may have\u00a0taken courses from other department.\n\nC.\n\nNames of students who have not taken any course at all.\n\nD.\n\nNames of students who have taken all courses offered by their own department.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 66.88% students)\nAvg Attempt Rate:67.25%\nAvg Time Taken:\n173.33\ni\nSolution\nCorrect Answer: B\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1775297517469.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 330\ni\nQuestion No. 6\n\nA.\n\nS1 is recoverable but not strict recoverable.\nS2 is recoverable but having cascading rollbacks.\nS3 is recoverable and cascadeless.\n\nB.\n\nS2 is not cascadeless and not recoverable.\nS3 is recoverable but having cascading rollbacks.\nS1 is not recoverable but cascadeless.\n\nC.\n\nS3 is recoverable but not strict recoverable.\nS1 is recoverable, no cascading rollbacks, also strict schedule.\nS2 is neither recoverable nor cascadeless.\n\nMarked Answer\nD.\n\nS1 is recoverable and cascadeless\nS3 is recoverable but not strict recoverable.\nS2 is not recoverable and dirty read exists.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nC (Chosen by 42.14% students)\nAvg Attempt Rate:61.14%\nAvg Time Taken:\n218.99\ni\nSolution\nCorrect Answer: D\n\nS1 : Recoverable, cascadeless, strict recoverable.\nS2 : Dirty read, not recoverable.\nS3\u00a0: Recoverable and cascadeless but not strict recoverable.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1775297267312.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Skipped\nTime Taken: 34\ni\nQuestion No. 7\n\nConsider the following relational schemas:\nSailors( Sid , Sname, Rating, Age)\nReserves( Sid,Bid , Rdate)\nwhere Sailors(Sid) is the candidate key in Sailors relation and Reserves(Sid) is the foreign key\nreferencing Sailors(Sid).\nA composite B+ tree index exist on (Sid, Age) in Sailors relation.\nA B+ tree index exist on (Sid) in Reserves relation.\nSailors is a sorted file in increasing order of Sid.\nReserves is an unsorted file.\n\nQuery: SELECT S.sname\nFROM Sailors S, Reserves R\nWHERE S.sid = R.sid and S.sid > 500\nand S.age > 25 and R.sid < 1000;\nWhich of the following statement is true regarding the evaluation of the above query?\n\nA.\n\nThe composite B+ tree index on (Sid, age) in Sailors can be used to efficiently evaluate S.sid >\u00a0500 but not S.age > 25 together.\n\nB.\n\nThe B+ tree index on Reserves.Sid helps in efficiently selecting only those tuples of R that\u00a0satisfies R.Sid < 1000 before the join.\n\nC.\n\nSince R.sid is used in the selection of tuples, using the B+ tree on R.sid is not helpful as\u00a0multiple tuples may match.\n\nD.\n\nThe index on Sailors helps to reduce the number of sailors tuples participating in the join, by\u00a0scanning S.sid > 500 and S.age > 2.5\n\nAvg Attempt Rate:37.12%\nAvg Time Taken:\n80.02\ni\nSolution\nCorrect Answer: B, D\n\n(a) The index can be used to find tuples where Sid > 500 first and then within these check age > 25.\n(c) Duplicate does not reduce index usefulness.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 8,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 79\ni\nQuestion No. 8\n\nConsider the following schedules:\n\nIdentify the number of recoverable schedules.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:87.77%\nAvg Time Taken:\n90.04\ni\nSolution\nCorrect Answer: 3\n\nS1, S2, S4 are recoverable schedule.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1775296876923.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 163\ni\nQuestion No. 9\n\nLet R(A) be a relation that contain both integer and NULL values in attribute A.\nConsider the following two queries:\nQuery 1: SELECT FROM R WHERE A NOT IN (5, 10, NULL;)\nQuery 2: SELECT FROM R WHERE A <> 5 AND A <> 10 AND A IS NOT NULL;\nWhich of the following statements is/are false?\n\nMarked Answer\nA.\n\nQuery 1 and Query 2 return same tuples.\n\nB.\n\nQuery 1 will not return any tuple for any value of A.\n\nMarked Answer\nC.\n\nQuery 1 returns rows where A is not NULL and is neither 5 nor 10.\n\nMarked Answer\nD.\n\nQuery 2 will return all rows where A is neither 5 nor 10.\n\nAvg Attempt Rate:79.48%\nAvg Time Taken:\n115.31\ni\nSolution\nCorrect Answer: A, C, D\n\n\u2022 Query 1 always gives empty relation.\n\u2022 Query 2 return tuples where A is not NULL, neither 5 nor 10.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Skipped\nTime Taken: 23\ni\nQuestion No. 10\n\nConsider a database with two data items X and Y and two concurrent transactions T1\u00a0 and T2 operating as follows:\nT1\u00a0 : R(X), R(Y), W(X)\nT2\u00a0 : R(X), R(Y), W(X), W(Y)\nAssume the following schedule is executed.\nS : R2 (X), R2 (Y), W2 (X), R1 (X), R1 (Y), W1 (X), W2(Y)\nWhich of the following statements is/are not true?\n\nA.\n\nThe schedule involves a read-write conflict, where T2\nobserves an unrepeatable read on X,\u00a0violating isolation.\n\nB.\n\nTransaction T1\u00a0performs a dirty read on X, violating isolation.\n\nC.\n\nThe schedule contain write-write conflict on X, T1\nmay over-write uncommitted data of T2 which causes lost update problem if T1 abort before T2 commit.\n\nD.\n\nUnder strict-2PL, schedule S would be allowed and prevent dirty read.\n\nAvg Attempt Rate:75.11%\nAvg Time Taken:\n159.57\ni\nSolution\nCorrect Answer: A, C, D\n\nNo unrepeatable read as T1 reads both X and Y before T1 perform any writes.\n\u2022 If T2 abort at any stage, we can abort T1 as well to prevent atomicity and restart schedules.\n\u2022 Strict-2PL, does not allow to run given schedule as their is a dirty read.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 384\ni\nQuestion No. 11\n\nQuery A and C may produce same result but not Query B and D.\n\nMarked Answer\nA.\n\nQuery A, B and D always produce same output.\n\nMarked Answer\nB.\n\nQuery B and D always produce the same output but Query A and C may differ.\n\nC.\n\nAll four queries produce the output for distinct Sname in both relations\n\nD.\n\nQuery A and C may produce same result but not Query B and D.\n\nAvg Attempt Rate:60.26%\nAvg Time Taken:\n141.47\ni\nSolution\nCorrect Answer: A, B, C\n\nQuery A: 4 tuples in o/p\nQuery B: 4 tuples in o/p\nQuery C: 7 tuples in o/p\nQuery D: 4 tuples in o/p\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q11_fig1.png",
+   "q11_fig2.png",
+   "q11_fig3.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1775281304733.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1775281323191.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1775281399053.png"
+  ]
+ },
+ {
+  "n": 12,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 194\ni\nQuestion No. 12\n\nA relation database contains two tables.\nStudent and Marks as shown below:\n\nThe primary key of the Student table is R_no.\nFor the Marks table, the column R_no and Subject together for the composite key and R_no is the\nforeign key referencing to R_no. in Student table.\nSelect Sum(M.marks), S.S_name\nFrom Student S, Marks M\nwhere M.mark > 70\nGroup By S.S_name;\nThe number of rows returned by the above SQL query is ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:72.93%\nAvg Time Taken:\n136.19\ni\nSolution\nCorrect Answer: 5\n\nCondition applied on Mark in Marks table.\nGroup by Sname, in final table so remain with 5 unique S_name tuples.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q12_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1775281050351.png"
+  ]
+ },
+ {
+  "n": 13,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 163\ni\nQuestion No. 13\n\nA bank maintains checking account data in a relational database, while customer (owner)\u00a0information is stored in a separate file system on a different server. An operation in performed\u00a0that adds a new owner to the file system and associates that owner with a newly created account\u00a0in that database.\nAssume there is no distributed transaction management between the database and the file system.\nWhich of the following is true regarding the ACID properties of this operation?\n\nMarked Answer\nA.\n\nAtomicity is not guaranteed, as failure in one system may not roll back change in the other.\n\nB.\n\nIsolation is not always ensured as the operations occurs independently on separate system.\n\nMarked Answer\nC.\n\nDurability is satisfied only if both system independently ensure persistence after commit.\n\nD.\n\nConsistency is always maintained, as each system handles its own constraints.\n\nAvg Attempt Rate:69.87%\nAvg Time Taken:\n86.78\ni\nSolution\nCorrect Answer: A, B, C\n\nDB + File system on another server:\nTwo independent systems:\n\u2022 Relational data base\n\u2022 Separate file system\nNo distributed transaction:\n\u2022 Manager to co-ordinate them.\nRDBMS server\nFile System server\nRequired distributed\nTransaction manager to coordinate system of RDBMS server, FS servers.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 14,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 305\ni\nQuestion No. 14\n\nMarked Answer\nA.\n\nB.\n\nC.\n\nD.\n\nnone of these\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 48.53% students)\nAvg Attempt Rate:29.69%\nAvg Time Taken:\n63.25\ni\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png",
+   "q14_fig2.png",
+   "q14_fig3.png",
+   "q14_fig4.png",
+   "q14_fig5.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip5-1775221102346.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip7-1775221144227.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip8-1775221153838.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip9-1775221161990.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip10-1775221195625.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 188\ni\nQuestion No. 15\n\nConsider the given schedule, for transaction T1 , T2 :\nS : r1 (x); w2 (x); Commit T2\nWhich of the following is a correct statement?\n\nA.\n\nS is non-recoverable since T2 commit before T1\n\nB.\n\nS is allow under strict 2PL but not under rigorous 2PL\n\nC.\n\nS is not strict schedule as T2 write on same data without previous R/W commit.\n\nD.\n\nBoth strict and rigorous 2PL, schedule S efficiently.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 39.76% students)\nAvg Attempt Rate:72.49%\nAvg Time Taken:\n82.73\ni\nSolution\nCorrect Answer: B\n\nSchedule work under strict 2PL.\nRigorous 2PL search for commit of T1 to release lock and trap in CPU cycles.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 16,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 14\ni\nQuestion No. 16\n\nA.\n\nLinear hashed index is most efficient for Q2, but inefficient for Q1\u00a0and Q3\n\nB.\n\nA clustered B+\u00a0tree is optimal for both Q1\u00a0 and Q3 \u00a0but not useful for Q2\u00a0 and Q4\u00a0\n\nC.\n\null scan is optimal for Q4 but not for Q1\n\nD.\n\nHashing is preferable to clustering for Q3 but inefficient for Q1 and Q4.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nB (Chosen by 36.36% students)\nAvg Attempt Rate:24.02%\nAvg Time Taken:\n48.24\ni\nSolution\nCorrect Answer: D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png",
+   "q16_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip3-1775220443675.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip4-1775220842016.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 192\ni\nQuestion No. 17\n\nA.\n\nS is neither conflict, nor view-serializable and never results serializable.\n\nB.\n\nS is serializable away procedure result equal to serial schedule.\n\nC.\n\nS is not serializable, but may results equal to serial if read, write of X, Y in T1\u00a0T2 are commutative.\n\nD.\n\nS is serializable and consistent for all data items X and Y.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 63.58% students)\nAvg Attempt Rate:65.94%\nAvg Time Taken:\n109.56\ni\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q17_fig1.png",
+   "q17_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip1-1775220303376.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip2-1775220353127.png"
+  ]
+ }
+]

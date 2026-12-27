@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made Easy GATE 2026 Topicwise Test-18 · Computer Networks-2 · Solutions</title>
+<style>
+  :root{
+    --ink:#172b40; --muted:#4a6073; --line:#d0dde5; --paper:#fff;
+    --teal:#00695f; --mint:#eaf7f2; --mist:#f4f8fb;
+    --amber:#9a4818; --peach:#fff3e8;
+    --red:#a61b1b; --rose:#fdecec;
+    --blue:#235d85; --sky:#edf5fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e6edf1;color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif}
+  nav{max-width:56rem;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:.82rem}
+  nav strong{margin-right:auto}
+  a{color:var(--teal);text-underline-offset:3px}
+  main{max-width:56rem;margin:0 auto 48px;padding:0 14px}
+
+  .qpage{
+    background:var(--paper);
+    padding:34px 40px 28px;
+    margin:0 0 26px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px #172b400a;
+  }
+  .strap{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+    border-top:5px solid var(--teal);padding-top:11px;margin-bottom:14px;
+    color:var(--muted);font-size:.74em;letter-spacing:.07em;font-weight:700;text-transform:uppercase
+  }
+  .strap span:first-child{color:var(--teal)}
+  .qhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h1{margin:0;color:var(--ink);font:700 2.05rem/1.12 Georgia,serif;letter-spacing:-.025em}
+  h2{margin:0;color:var(--ink);font:700 1.45rem/1.2 Georgia,serif;letter-spacing:-.02em}
+  h3{font-size:1.03em;margin:18px 0 8px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:4px}
+  .deck{margin:.5em 0 0;color:var(--muted);font-size:1.04em}
+  p{margin:8px 0}
+  ul,ol{margin:6px 0;padding-left:1.4em}
+  li{margin:5px 0}
+  code,pre{font-family:Consolas,'Courier New',monospace;font-size:.9em}
+  code{background:var(--mist);padding:1px 5px;border-radius:4px;border:1px solid #dce6ec}
+  pre{background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:11px 14px;overflow-x:auto;margin:8px 0;line-height:1.42}
+
+  .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .badge{font-size:.73em;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .b-wrong{background:var(--rose);color:var(--red);border:1px solid #f5c2c2}
+  .b-skip{background:var(--peach);color:var(--amber);border:1px solid #f3cfb2}
+  .b-meta{background:var(--sky);color:var(--blue);border:1px solid #c5dcf0}
+  .b-bug{background:#fff3cd;color:#7a5200;border:1px solid #f0d78c}
+
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+  .stat{border:1px solid var(--line);border-radius:8px;padding:11px 13px;background:var(--mist)}
+  .stat .k{font-size:.73em;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  .stat .v{font-size:1.25em;font-weight:800;color:var(--ink);margin-top:3px}
+
+  .qbox{
+    border:1px solid #c6d5df;border-radius:9px;padding:14px 16px;
+    background:#fafcfe;margin:10px 0 14px;
+  }
+  .qbox-label{font-size:.72em;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  .qimg{
+    display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:left top;
+    border-radius:6px;background:#fff;
+  }
+  .opts{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0 2px;font-size:.95em}
+  .opts.two-col{grid-template-columns:1fr 1fr}
+  .opt{padding:6px 10px;border-radius:6px;background:#fff;border:1px solid #dce6ec}
+  .opt.key{background:var(--mint);border-color:#9dd6c4;font-weight:600}
+  .opt.user-bad{background:var(--rose);border-color:#f2bcbc}
+
+  .ansbar{
+    display:flex;gap:18px;flex-wrap:wrap;
+    background:var(--mist);border:1px solid var(--line);border-radius:8px;
+    padding:8px 14px;margin:0 0 14px;font-size:.93em
+  }
+  .callout{border-left:4px solid var(--teal);background:var(--mint);padding:10px 14px;margin:14px 0 6px;border-radius:0 7px 7px 0;break-inside:avoid}
+  .callout.warn{border-left-color:var(--amber);background:var(--peach)}
+  .callout.bug{border-left-color:#b8860b;background:#fff8e1}
+  .callout p{margin:3px 0}
+
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.89em;break-inside:avoid}
+  th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--mist);font-weight:700}
+
+  .qfoot{
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);padding-top:9px;margin-top:20px;
+    color:var(--muted);font-size:.74em;letter-spacing:.06em;font-weight:700;text-transform:uppercase
+  }
+
+  @media screen and (max-width:650px){
+    .qpage{padding:20px 16px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.two-col{grid-template-columns:1fr}
+  }
+  @page{size:A4;margin:13mm 15mm 12mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:10.8pt;line-height:1.48}
+    nav{display:none}
+    main{max-width:none;margin:0;padding:0}
+    .qpage{
+      margin:0;padding:0;border:0;box-shadow:none;border-radius:0;
+      break-after:page;
+    }
+    .qpage:last-child{break-after:auto}
+    h1{font-size:22pt}
+    h2{font-size:15pt}
+    .qimg{max-height:300px}
+    .qbox{padding:11px 13px;margin:8px 0 11px}
+    .qfoot{margin-top:14px}
+  }
+
+  svg{display:block;max-width:100%;height:auto;margin:10px 0;background:#fafcfe;border:1px solid #dce6ec;border-radius:8px;break-inside:avoid}
+  img.qimg{border:1px solid #dce6ec;padding:4px}
+  .callout{overflow-wrap:anywhere}
+  @media print{ pre{break-inside:avoid;font-size:8.6pt} h3{break-after:avoid} .qpage{font-size:10pt} table{font-size:8.8pt} }
+  pre{white-space:pre-wrap;word-break:break-word}
+
+  .terms{border:1px solid #c5dcf0;background:var(--sky);border-radius:9px;padding:10px 14px;margin:10px 0 12px}
+  .terms .qbox-label{color:var(--blue)}
+  .terms dl{margin:0;display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,.68fr);gap:3px 12px;font-size:.84em;line-height:1.4}
+  .terms dt{font-weight:700;color:var(--ink)}
+  .terms dd{margin:0;color:#233a50}
+  .terms dd,.terms dt{padding:3px 0;border-top:1px solid #d9e8f4}
+  .terms dt:first-of-type,.terms dt:first-of-type+dd{border-top:0}
+  .gl{break-inside:auto}
+  .gl td:first-child{white-space:nowrap;font-weight:700;width:24%}
+  .gl td:last-child{width:11%;font-size:.9em}
+  @media print{ .terms dl{font-size:8.6pt} .gl{font-size:8.4pt} .gl tr{break-inside:avoid} }
+  @media print{ .qpage.brief{font-size:9pt;line-height:1.38} .brief pre{font-size:7.6pt;padding:7px 10px;margin:5px 0} .brief .terms dl{font-size:7.8pt} .brief .terms,.brief .qbox{padding:8px 11px;margin:6px 0 8px} .brief h3{margin:9px 0 4px} .brief svg{max-height:135px;margin:6px 0} .brief .callout{margin:8px 0 4px} .brief .qimg{max-height:90px} .brief .qfoot{margin-top:8px} .brief p{margin:5px 0} }
+  .b-ok{background:var(--mint);color:var(--teal);border:1px solid #9dd6c4}
+
+  @media print{ .brief svg{max-height:none !important} }
+  .opt.user-bad{background:var(--rose);border-color:#f2bcbc}
+  td .badge{white-space:nowrap}
+  svg text{font-family:Segoe UI,Arial,sans-serif}
+</style>
+<meta name="portal-title" content="Computer Networks-2: Full Solutions">
+<meta name="portal-description" content="Made Easy GATE 2026 Topicwise Test-18: worked solutions with verified Python checks for all 17 questions: the 6 answered wrongly or skipped in full (routing protocol facts, TCP congestion window after a timeout, IP fragmentation along three links, IPv4 facts, subnet patterns, DHCP) and the 11 answered correctly in brief (fragmentation, sockets, subnetting, classful addressing, longest prefix match).">
+<meta name="portal-date" content="2026-12-27">
+</head>
+<body>
+<nav aria-label="Contents"><strong>GATE 2027 · Made Easy Topicwise-18 CN-2</strong><a href="#summary">Summary</a><a href="#q4">Q4</a><a href="#q6">Q6</a><a href="#q7">Q7</a><a href="#q8">Q8</a><a href="#q10">Q10</a><a href="#q15">Q15</a><a href="#sectionB">Section B</a><a href="#q1">Q1</a><a href="#q2">Q2</a><a href="#q3">Q3</a><a href="#q5">Q5</a><a href="#q9">Q9</a><a href="#q11">Q11</a><a href="#q12">Q12</a><a href="#q13">Q13</a><a href="#q14">Q14</a><a href="#q16">Q16</a><a href="#q17">Q17</a><a href="#glossary">Glossary</a></nav>
+<main>
+
+  <article class="qpage" id="summary">
+    <div class="strap"><span>Made Easy · GATE 2026 Topicwise Test-18</span><span>Computer Networks-2 · All 17 questions</span></div>
+    <h1>Computer Networks-2: Full Solutions</h1>
+    <p class="deck" style="margin-bottom:2px">Published 27 December 2026</p>
+    <p class="deck">Every question of the test is solved, in two sections. <strong>Section A</strong> has the <strong>6 questions you answered wrongly or skipped</strong> (Q4, Q6, Q7, Q8, Q10 and Q15), with one full page each: the question as printed, the topic to study, a list of terms you must know, a walkthrough that builds the answer from a concrete example with a Python check where one is possible, an option-by-option review, and a takeaway. <strong>Section B</strong> has the <strong>11 questions you answered correctly</strong> (Q1, Q2, Q3, Q5, Q9, Q11, Q12, Q13, Q14, Q16 and Q17), with shorter pages that confirm the answer and the reasoning. An A&ndash;Z glossary closes the document.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="k">Score</div><div class="v">15.35 / 25</div></div>
+      <div class="stat"><div class="k">Correct</div><div class="v">11</div></div>
+      <div class="stat"><div class="k">Incorrect</div><div class="v">4</div></div>
+      <div class="stat"><div class="k">Unattempted</div><div class="v">2</div></div>
+      <div class="stat"><div class="k">Marks lost to penalties</div><div class="v">1.65</div></div>
+      <div class="stat"><div class="k">Time taken</div><div class="v">42 min 56 s</div></div>
+      <div class="stat"><div class="k">Covered here</div><div class="v">17 of 17</div></div>
+      <div class="stat"><div class="k">Section A / B</div><div class="v">6 / 11</div></div>
+    </div>
+    <p style="font-size:.85em;color:var(--muted)">How the score adds up: the 11 correct answers earned 17 marks (Q1, Q2, Q3, Q5, Q11 and Q17 are 2-mark questions, 12 marks in all, and Q9, Q12, Q13, Q14 and Q16 are 1-mark questions, 5 marks in all). The four wrong answers cost 0.33 (Q6), 0.66 (Q7), 0.33 (Q8) and 0.33 (Q15), which is 1.65 marks, so 17 &minus; 1.65 = 15.35. The skipped questions score zero. The portal does not show the rank or percentile on the review page, so they are not quoted. <strong>Marks of each question:</strong> the portal shows the marks awarded for every question except the two skipped ones, so the marks of Q4 and Q10 are inferred: the 15 other questions total 22 marks, which leaves 3 marks for the two skipped questions, so one of them is worth 1 mark and the other 2 marks. We cannot tell which. <strong>Penalty rule:</strong> a wrong 1-mark multiple choice question costs 0.33 and a wrong 2-mark one costs 0.66. The numerical-answer question Q6 also lost 0.33 on this portal, so for this test a wrong numerical answer is penalised too; the penalty for a wrong answer to the 2-mark numerical question Q1 is therefore inferred (0.66) and was not tested because your Q1 answer was right.</p>
+
+    <h3>Question index, Section A: answered wrongly or skipped (6)</h3>
+    <table>
+      <thead><tr><th>Q</th><th>Sec.</th><th>Status</th><th>Topic</th><th>Worth</th><th>Awarded</th><th>Yours</th><th>Key</th><th>Time</th><th>Cause of the error</th></tr></thead>
+      <tbody><tr><td><a href="#q4">Q4</a></td><td>A</td><td>Skipped (MCQ)</td><td>Routing protocols and ICMP facts</td><td>1 or 2</td><td>0</td><td>Skipped</td><td><strong>A</strong></td><td>91 s</td><td>You left it blank after 91 seconds. The three false options can be removed with standard facts, which leaves A.</td></tr><tr><td><a href="#q6">Q6</a></td><td>A</td><td>Incorrect (NAT)</td><td>TCP congestion window after a timeout</td><td>1</td><td>-0.33</td><td>3100</td><td><strong>3000 (disputed)</strong></td><td>172 s</td><td>The key computes the time to reach 38 KB, but the question asks for 36 KB. Our derivation gives 2800 ms; the page explains the disagreement.</td></tr><tr><td><a href="#q7">Q7</a></td><td>A</td><td>Incorrect (MCQ)</td><td>Fragmentation along a path of three links</td><td>2</td><td>-0.66</td><td>C</td><td><strong>A (disputed; D by the key's own working)</strong></td><td>647 s</td><td>The first length 960 is impossible because the datagram is only 940 bytes. The key and its own working also disagree (A against D).</td></tr><tr><td><a href="#q8">Q8</a></td><td>A</td><td>Incorrect (MCQ)</td><td>IPv4 service model</td><td>1</td><td>-0.33</td><td>C</td><td><strong>A</strong></td><td>111 s</td><td>Multicast exists in IPv4, so the word 'only' makes option C false.</td></tr><tr><td><a href="#q10">Q10</a></td><td>A</td><td>Skipped (MCQ)</td><td>Subnet pattern for mask 255.255.255.240</td><td>1 or 2</td><td>0</td><td>Skipped</td><td><strong>B</strong></td><td>42 s</td><td>Skipped after 42 seconds. The step between subnets is 256 minus 240, which is 16.</td></tr><tr><td><a href="#q15">Q15</a></td><td>A</td><td>Incorrect (MCQ)</td><td>Purpose of DHCP</td><td>1</td><td>-0.33</td><td>B</td><td><strong>C</strong></td><td>44 s</td><td>DHCP can also give fixed (static) assignments and is not limited to private addresses, so 'dynamic only' is false.</td></tr></tbody>
+    </table>
+
+    <h3>Question index, Section B: answered correctly (11), <a href="#sectionB">starts here</a></h3>
+    <table>
+      <thead><tr><th>Q</th><th>Sec.</th><th>Status</th><th>Topic</th><th>Worth</th><th>Awarded</th><th>Yours</th><th>Key</th><th>Time</th><th>Note</th></tr></thead>
+      <tbody><tr><td><a href="#q1">Q1</a></td><td>B</td><td>Correct (NAT)</td><td>IP fragmentation across three networks</td><td>2</td><td>+2</td><td>1440</td><td><strong>1440</strong></td><td>210 s</td><td>210 s against a class average of 215.6 s</td></tr><tr><td><a href="#q2">Q2</a></td><td>B</td><td>Correct (MCQ)</td><td>TCP, ICMP and encryption statements</td><td>2</td><td>+2</td><td>B</td><td><strong>B</strong></td><td>122 s</td><td>122 s against a class average of 101.67 s</td></tr><tr><td><a href="#q3">Q3</a></td><td>B</td><td>Correct (MCQ)</td><td>Socket API: match calls to functions</td><td>2</td><td>+2</td><td>C</td><td><strong>C</strong></td><td>140 s</td><td>140 s against a class average of 109.13 s</td></tr><tr><td><a href="#q5">Q5</a></td><td>B</td><td>Correct (MCQ)</td><td>Variable length subnet allocation</td><td>2</td><td>+2</td><td>C</td><td><strong>C</strong></td><td>182 s</td><td>182 s against a class average of 203.52 s</td></tr><tr><td><a href="#q9">Q9</a></td><td>B</td><td>Correct (MCQ)</td><td>Socket API matching</td><td>1</td><td>+1</td><td>C</td><td><strong>C</strong></td><td>53 s</td><td>53 s against a class average of 90 s</td></tr><tr><td><a href="#q11">Q11</a></td><td>B</td><td>Correct (MCQ)</td><td>Last host address of a subnet</td><td>2</td><td>+2</td><td>B</td><td><strong>B</strong></td><td>178 s</td><td>178 s against a class average of 188.27 s</td></tr><tr><td><a href="#q12">Q12</a></td><td>B</td><td>Correct (MCQ)</td><td>Last of 510 subnets in a /16</td><td>1</td><td>+1</td><td>D</td><td><strong>D</strong></td><td>146 s</td><td>146 s against a class average of 174.51 s</td></tr><tr><td><a href="#q13">Q13</a></td><td>B</td><td>Correct (MCQ)</td><td>Addresses in a single network</td><td>1</td><td>+1</td><td>C</td><td><strong>C</strong></td><td>103 s</td><td>103 s against a class average of 75.47 s</td></tr><tr><td><a href="#q14">Q14</a></td><td>B</td><td>Correct (MCQ)</td><td>Address that cannot be assigned</td><td>1</td><td>+1</td><td>A</td><td><strong>A</strong></td><td>24 s</td><td>24 s against a class average of 43.02 s</td></tr><tr><td><a href="#q16">Q16</a></td><td>B</td><td>Correct (MCQ)</td><td>Data link layer visits</td><td>1</td><td>+1</td><td>B</td><td><strong>B</strong></td><td>17 s</td><td>17 s against a class average of 25.62 s</td></tr><tr><td><a href="#q17">Q17</a></td><td>B</td><td>Correct (MCQ)</td><td>Longest prefix match in a routing table</td><td>2</td><td>+2</td><td>D</td><td><strong>D</strong></td><td>294 s</td><td>294 s against a class average of 285.1 s</td></tr></tbody>
+    </table>
+
+    <div class="callout bug"><p><strong>Answer-key problems found (details on the question pages):</strong> Q6 (the key solves for 38 KB, the question asks for 36 KB), Q7 (the key says A but its own working gives the lengths of option D), Q1 (the working uses 596 byte fragments, which is not a multiple of 8; the final answer is still right), Q5 (a wrong count of 61 usable addresses in the working; the key is right), and Q12 (the number 510 suggests an older rule, but the key follows the modern rule).</p></div>
+    <div class="callout warn">
+      <p><strong>Patterns across Section A:</strong> (1) <strong>Absolute words:</strong> two of the four wrong answers (Q8 and Q15) were options that contain the word 'only' and are made false by it. (2) <strong>Skips with an easy route:</strong> Q4 can be solved by elimination and Q10 by one subtraction (256 minus 240); both were left blank. (3) <strong>One long question:</strong> Q7 took 647 seconds, which is about a quarter of the whole test's working time, and still went wrong; the table of link, frame size, header and MTU on its page replaces that time. (4) <strong>Right-by-luck check for Section B:</strong> none of the correct answers shows a time so short that it looks like a guess. The quickest were Q16 (17 seconds) and Q14 (24 seconds), but both are single-fact questions that 91 and 87 percent of the class also answered correctly, so we do not flag them.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Page 1 · Summary</span></div>
+  </article>
+
+  <article class="qpage" id="q4">
+    <div class="strap"><span>Q4 · Routing protocols and ICMP facts</span><span>A · 1 / 6</span></div>
+    <div class="qhead">
+      <h2>Which statement about ICMP, distance vector, link state and OSPF is true?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 or 2 marks (not shown; -0.33 or -0.66 if wrong)</span><span class="badge b-skip">Skipped (0) · 91s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> A</span><span><strong>Your time:</strong> 91 s; class average 72.56 s; attempted by 82.26 percent; most chosen option A (46.41 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Classification of routing protocols (intradomain and interdomain, distance vector and link state), and when ICMP errors are generated. <em>Notes:</em> <code>Notes/10_computer-networks/14_distance-vector-routing.md</code>, <code>Notes/10_computer-networks/15_link-state-routing.md</code> and <code>Notes/10_computer-networks/12_ip-fragmentation.md</code> (the ICMP rule is not covered in a dedicated chapter).</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Which of the following is true?</p><div class="opts"><div class="opt key">A. ICMP error message generated only for the first fragment. (correct)</div><div class="opt">B. Distance vector is inter domain protocol.</div><div class="opt">C. Link state routing uses Bellman Ford algorithm to compute distance.</div><div class="opt">D. OSPF is inter domain protocol.</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q4)</div><dl><dt>ICMP</dt><dd>Internet Control Message Protocol. Routers and hosts use it to report errors (for example, destination unreachable or time exceeded) and for tools such as ping. Example: a router that drops a packet because its time to live reached zero sends an ICMP time exceeded message.</dd><dt>Fragment, first fragment</dt><dd>When an IP datagram is larger than the maximum transfer unit of a link, it is cut into smaller pieces called fragments. The first fragment has fragment offset 0 and is the only one that holds the beginning of the transport header.</dd><dt>Autonomous system</dt><dd>A group of networks and routers under the control of one organisation, with one routing policy. Example: the network of one internet service provider.</dd><dt>Intradomain (interior) routing</dt><dd>Routing between routers inside one autonomous system. Examples: RIP and OSPF.</dd><dt>Interdomain (exterior) routing</dt><dd>Routing between different autonomous systems. Example: BGP.</dd><dt>Distance vector routing</dt><dd>Each router tells only its neighbours its table of distances; the Bellman-Ford equation updates the table. Example protocol: RIP.</dd><dt>Link state routing</dt><dd>Each router floods the state of its own links to all routers, so everyone holds the same map and runs Dijkstra's algorithm. Example protocol: OSPF.</dd><dt>OSPF</dt><dd>Open Shortest Path First, a link state, intradomain routing protocol.</dd><dt>BGP</dt><dd>Border Gateway Protocol, the path vector, interdomain routing protocol of the Internet.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: an organisation such as a university runs its own network. Everything inside that network is called one <strong>autonomous system</strong>. Inside it, the routers learn routes from each other with an <strong>intradomain</strong> routing protocol (the word means "inside one domain"). The Border Gateway Protocol, BGP, is used where one organisation's network meets another's; it is the <strong>interdomain</strong> routing protocol (the word means "between domains"). With that picture, each statement can be tested on its own.</p>
+    <svg id="q4svg" viewBox="0 0 700 280" width="100%" role="img" aria-label="Two autonomous systems. Inside each, an intradomain protocol such as OSPF or RIP runs between routers. Between the two systems, the border routers speak BGP, the interdomain protocol."><style>#q4svg {}#q4svg text,#q4svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><ellipse cx="170" cy="150" rx="150" ry="85" class="bx"/><ellipse cx="530" cy="150" rx="150" ry="85" class="bl"/>
+    <text x="170" y="24" class="b" text-anchor="middle">Autonomous system 1 (one organisation)</text><text x="530" y="24" class="b" text-anchor="middle">Autonomous system 2 (another organisation)</text>
+    <rect class="bw" x="50" y="115" width="60" height="34" rx="4"/><text x="80.0" y="136.0" text-anchor="middle" class="">R1</text><rect class="bw" x="135" y="165" width="60" height="34" rx="4"/><text x="165.0" y="186.0" text-anchor="middle" class="">R2</text><rect class="bp" x="215" y="115" width="85" height="34" rx="4"/><text x="257.5" y="136.0" text-anchor="middle" class="">R3 (border)</text>
+    <line class="ln" x1="110" y1="132" x2="215" y2="132"/><line class="ln" x1="80" y1="149" x2="155" y2="165"/><line class="ln" x1="195" y1="182" x2="250" y2="149"/>
+    <rect class="bp" x="400" y="115" width="85" height="34" rx="4"/><text x="442.5" y="136.0" text-anchor="middle" class="">R4 (border)</text><rect class="bw" x="500" y="165" width="60" height="34" rx="4"/><text x="530.0" y="186.0" text-anchor="middle" class="">R5</text><rect class="bw" x="590" y="115" width="60" height="34" rx="4"/><text x="620.0" y="136.0" text-anchor="middle" class="">R6</text>
+    <line class="ln" x1="485" y1="132" x2="590" y2="132"/><line class="ln" x1="440" y1="149" x2="520" y2="165"/><line class="ln" x1="560" y1="182" x2="615" y2="149"/>
+    <line x1="300" y1="132" x2="400" y2="132" stroke="#a61b1b" stroke-width="2.4"/>
+    <text x="350" y="123" class="b" text-anchor="middle">BGP</text><text x="350" y="150" class="s" text-anchor="middle">between</text><text x="350" y="162" class="s" text-anchor="middle">domains</text>
+    <text x="170" y="214" class="s" text-anchor="middle">OSPF or RIP runs inside (intradomain)</text><text x="530" y="214" class="s" text-anchor="middle">OSPF or RIP runs inside (intradomain)</text>
+    <text x="350" y="250" class="s" text-anchor="middle">Link state (OSPF) uses Dijkstra's algorithm. Distance vector (RIP) uses the Bellman-Ford equation.</text><text x="350" y="268" class="s" text-anchor="middle">Both are intradomain. BGP is the interdomain protocol.</text></svg>
+    <table>
+      <thead><tr><th>Option</th><th>Statement as printed</th><th>Verdict and reason</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>ICMP error message generated only for the first fragment.</td><td><strong>True.</strong> When a datagram has been split into fragments, only the first fragment (the one whose fragment offset is 0) carries the transport header, and the rule is that an error report is sent about that first fragment only. This prevents a flood of error messages when many fragments of one datagram are lost. (We quote the rule from memory of RFC 792 and RFC 1122; we did not look it up from here.)</td></tr>
+        <tr><td>B</td><td>Distance vector is inter domain protocol.</td><td><strong>False.</strong> Distance vector protocols such as RIP run inside one autonomous system. The interdomain protocol is BGP, which is a path vector protocol.</td></tr>
+        <tr><td>C</td><td>Link state routing uses Bellman Ford algorithm to compute distance.</td><td><strong>False.</strong> Link state routing floods the whole map of the network to every router, and each router then runs Dijkstra's shortest path algorithm on that map. The Bellman-Ford equation belongs to distance vector routing.</td></tr>
+        <tr><td>D</td><td>OSPF is inter domain protocol.</td><td><strong>False.</strong> OSPF (Open Shortest Path First) is a link state protocol used inside one autonomous system, so it is intradomain.</td></tr>
+      </tbody>
+    </table>
+    <h3>How to approach it when you are unsure about A</h3>
+    <p>You skipped this question after 91 seconds, and the class average was 72.56 seconds. Three of the four statements can be rejected with facts that appear again and again in this subject: distance vector is intradomain, link state uses Dijkstra, and OSPF is intradomain. When three options are certainly false, the fourth must be chosen even if you have never met the fact it states. A skip gives zero marks and a guess among one remaining option costs nothing, so the correct move was to answer A. (Because the marks of this question are not shown, the possible penalty is either 0.33 or 0.66; either way, the elimination makes the answer certain, not a gamble.)</p>
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A</strong> is correct for the reason in the table.</li>
+      <li><strong>B</strong> is wrong because distance vector protocols belong inside one domain; mixing up "distance vector" with "path vector" is the usual trap.</li>
+      <li><strong>C</strong> is wrong because link state uses Dijkstra's algorithm, and Bellman-Ford is what distance vector uses.</li>
+      <li><strong>D</strong> is wrong because OSPF is intradomain. The first letter of the name (Open) says nothing about domains, so memorise it as "OSPF is link state and intradomain".</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> OSPF and RIP are intradomain, BGP is interdomain, link state uses Dijkstra, distance vector uses Bellman-Ford, and ICMP errors are reported for the first fragment only. If three options are certainly false, take the fourth.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q4</span></div>
+  </article>
+
+  <article class="qpage" id="q6">
+    <div class="strap"><span>Q6 · TCP congestion control</span><span>A · 2 / 6</span></div>
+    <div class="qhead">
+      <h2>Time for the congestion window to get back to 36 KB after a timeout</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong (shown by the portal for this NAT)</span><span class="badge b-wrong">Incorrect (-0.33) · 172s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 3100</span><span><strong>Correct:</strong> 3000 (disputed, see the answer-key note)</span><span><strong>Your time:</strong> 172 s; class average 165.7 s; attempted by 71.51 percent</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> TCP congestion control after a timeout: the slow start threshold, slow start and congestion avoidance. <em>Notes:</em> <code>Notes/10_computer-networks/19_transport-layer-congestion-control.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Let the size of congestion window of a TCP connection be 38 KB when a timeout occurs. The propagation time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken (in msec) by the TCP connection to get back to 36 KB congestion window is ________.</p><p style="font-size:.9em;color:var(--muted)">(Numerical answer type: you type the number. Your submitted answer was 3100; the printed correct answer is 3000.)</p></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q6)</div><dl><dt>Congestion window (cwnd)</dt><dd>The sender's own limit on how much unacknowledged data it may have in flight. It grows when the network seems free and shrinks when the network seems congested. Example: cwnd 38 KB means up to 38 KB may be unacknowledged.</dd><dt>Maximum segment size (MSS)</dt><dd>The largest amount of data in one TCP segment. Here it is 2 KB, so one segment per round trip is a window of 2 KB.</dd><dt>Timeout</dt><dd>The sender waited longer than its retransmission timer for an acknowledgement. TCP treats this as a sign of heavy congestion.</dd><dt>Slow start</dt><dd>The phase in which the window doubles every round trip (1, 2, 4, 8 segments). It is slow only in the sense that it starts from one segment.</dd><dt>Slow start threshold (ssthresh)</dt><dd>The window size at which slow start stops and congestion avoidance begins. After a timeout it is set to half of the window at the time of the timeout. Example: 38 KB gives 19 KB.</dd><dt>Congestion avoidance (additive increase)</dt><dd>The phase in which the window grows by one segment per round trip. Example: 19 KB, 21 KB, 23 KB with a 2 KB segment.</dd><dt>Round trip time (RTT)</dt><dd>The time from sending a segment until its acknowledgement returns. With only propagation delay it equals twice the one-way propagation time. Example: 2 &times; 100 ms = 200 ms.</dd><dt>Propagation time</dt><dd>The time a signal needs to travel along the link, one way. Here it is 100 ms.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: the connection is sending with a <strong>congestion window</strong> (the amount of data allowed to be in flight, written cwnd) of 38 KB when a timeout occurs. A timeout is the strongest sign of congestion, so TCP does two things at once. It sets the <strong>slow start threshold</strong> (ssthresh) to half of the window it had, which is 38 / 2 = 19 KB. It also restarts the window at one maximum segment size, which is 2 KB. From then on, in each round trip time the window grows like this: below the threshold it doubles (slow start), and from the threshold upward it grows by one segment (2 KB) per round trip (congestion avoidance, also called additive increase).</p>
+    <p>The round trip time is twice the propagation time, so it is 2 &times; 100 = 200 ms. (The question gives no bandwidth, so transmission time is ignored.) The windows sent in successive round trips are therefore 2, 4, 8, 16 KB in slow start. The next doubling would give 32 KB, which is above the threshold, so the window is limited to 19 KB. After that it grows by 2 KB each round: 21, 23, 25, 27, 29, 31, 33, 35, 37, 39 and so on.</p>
+    <svg id="q6svg" viewBox="0 0 760 310" width="100%" role="img" aria-label="Plot of the window size per round trip after a timeout: 2, 4, 8, 16, 19, then up by 2 each round trip to 41. Dashed lines mark the threshold 19, and the targets 36 and 38."><style>#q6svg {}#q6svg text,#q6svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><line class="bw" x1="70" y1="270.0" x2="630" y2="270.0"/><text x="62" y="274.0" class="s" text-anchor="end">0</text><line class="bw" x1="70" y1="217.72727272727272" x2="630" y2="217.72727272727272"/><text x="62" y="221.72727272727272" class="s" text-anchor="end">10</text><line class="bw" x1="70" y1="165.45454545454544" x2="630" y2="165.45454545454544"/><text x="62" y="169.45454545454544" class="s" text-anchor="end">20</text><line class="bw" x1="70" y1="113.18181818181819" x2="630" y2="113.18181818181819"/><text x="62" y="117.18181818181819" class="s" text-anchor="end">30</text><line class="bw" x1="70" y1="60.90909090909091" x2="630" y2="60.90909090909091"/><text x="62" y="64.9090909090909" class="s" text-anchor="end">40</text><text x="70.0" y="286" class="s" text-anchor="middle">0</text><text x="105.0" y="286" class="s" text-anchor="middle">1</text><text x="140.0" y="286" class="s" text-anchor="middle">2</text><text x="175.0" y="286" class="s" text-anchor="middle">3</text><text x="210.0" y="286" class="s" text-anchor="middle">4</text><text x="245.0" y="286" class="s" text-anchor="middle">5</text><text x="280.0" y="286" class="s" text-anchor="middle">6</text><text x="315.0" y="286" class="s" text-anchor="middle">7</text><text x="350.0" y="286" class="s" text-anchor="middle">8</text><text x="385.0" y="286" class="s" text-anchor="middle">9</text><text x="420.0" y="286" class="s" text-anchor="middle">10</text><text x="455.0" y="286" class="s" text-anchor="middle">11</text><text x="490.0" y="286" class="s" text-anchor="middle">12</text><text x="525.0" y="286" class="s" text-anchor="middle">13</text><text x="560.0" y="286" class="s" text-anchor="middle">14</text><text x="595.0" y="286" class="s" text-anchor="middle">15</text><text x="350.0" y="304" class="s" text-anchor="middle">Round trip number after the timeout (each round trip lasts 200 ms)</text><text x="14" y="155.0" class="s" transform="rotate(-90 14 155.0)" text-anchor="middle">Window sent in that round (KB)</text><line class="dash" x1="70" y1="170.6818181818182" x2="630" y2="170.6818181818182"/><text x="634" y="174.6818181818182" class="s" text-anchor="start">ssthresh 19</text><line class="dash" x1="70" y1="81.81818181818181" x2="630" y2="81.81818181818181"/><text x="634" y="85.81818181818181" class="s" text-anchor="start">36 KB</text><line class="dash" x1="70" y1="71.36363636363635" x2="630" y2="71.36363636363635"/><text x="634" y="68.36363636363635" class="s" text-anchor="start">38 KB</text><polyline points="70.0,259.5 105.0,249.1 140.0,228.2 175.0,186.4 210.0,170.7 245.0,160.2 280.0,149.8 315.0,139.3 350.0,128.9 385.0,118.4 420.0,108.0 455.0,97.5 490.0,87.0 525.0,76.6 560.0,66.1 595.0,55.7" class="ln"/><circle cx="70.0" cy="259.5" r="4.2" class="bx"/><circle cx="105.0" cy="249.1" r="4.2" class="bx"/><circle cx="140.0" cy="228.2" r="4.2" class="bx"/><circle cx="175.0" cy="186.4" r="4.2" class="bx"/><circle cx="210.0" cy="170.7" r="4.2" class="bx"/><circle cx="245.0" cy="160.2" r="4.2" class="bx"/><circle cx="280.0" cy="149.8" r="4.2" class="bx"/><circle cx="315.0" cy="139.3" r="4.2" class="bx"/><circle cx="350.0" cy="128.9" r="4.2" class="bx"/><circle cx="385.0" cy="118.4" r="4.2" class="bx"/><circle cx="420.0" cy="108.0" r="4.2" class="bx"/><circle cx="455.0" cy="97.5" r="4.2" class="bx"/><circle cx="490.0" cy="87.0" r="4.2" class="bx"/><circle cx="525.0" cy="76.6" r="4.2" class="br"/><circle cx="560.0" cy="66.1" r="4.2" class="br"/><circle cx="595.0" cy="55.7" r="4.2" class="bx"/><text x="350.0" y="222.95454545454544" class="s" text-anchor="start">Red points: the first windows above 36 KB (37 KB, round 13)</text><text x="350.0" y="236.95454545454544" class="s" text-anchor="start">and above 38 KB (39 KB, round 14).</text><text x="200.0" y="192.6818181818182" class="s" text-anchor="start">slow start ends: 2, 4, 8, 16, then 19</text></svg>
+    <p>The program below builds this list and counts the rounds for each target.</p>
+    <pre>MSS = 2          # KB
+RTT = 200        # ms, twice the 100 ms propagation time (transmission time ignored)
+cwnd_before = 38 # KB when the timeout occurs
+ssthresh = cwnd_before / 2   # 19 KB
+cwnd = MSS                   # after a timeout the window restarts at one segment
+trace = []
+while cwnd &lt;= 41:
+    trace.append(cwnd)
+    cwnd = min(cwnd * 2, ssthresh) if cwnd &lt; ssthresh else cwnd + MSS
+print("ssthresh =", ssthresh, "KB")
+print("window sent in each round trip (KB):", trace)
+print("exactly 36 KB ever used?", 36 in trace, "| exactly 38 KB ever used?", 38 in trace)
+for target in (36, 38):
+    i = next(i for i, c in enumerate(trace) if c &gt;= target)
+    print(f"first window of at least {target} KB: {trace[i]} KB, sent in round {i} (counting from round 0)")
+    print(f"   {i} full round trips pass before it is sent = {i*RTT} ms; counting the round that sends it too = {(i+1)*RTT} ms")
+print("Made Easy lists 15 windows up to 38 KB and multiplies by 200 ms:", 15*200, "ms")
+
+ssthresh = 19.0 KB
+window sent in each round trip (KB): [2, 4, 8, 16, 19.0, 21.0, 23.0, 25.0, 27.0, 29.0, 31.0, 33.0, 35.0, 37.0, 39.0, 41.0]
+exactly 36 KB ever used? False | exactly 38 KB ever used? False
+first window of at least 36 KB: 37.0 KB, sent in round 13 (counting from round 0)
+   13 full round trips pass before it is sent = 2600 ms; counting the round that sends it too = 2800 ms
+first window of at least 38 KB: 39.0 KB, sent in round 14 (counting from round 0)
+   14 full round trips pass before it is sent = 2800 ms; counting the round that sends it too = 3000 ms
+Made Easy lists 15 windows up to 38 KB and multiplies by 200 ms: 3000 ms</pre>
+    <p>Two details matter. First, the window in congestion avoidance takes only the values 19, 21, 23, and so on, which are odd numbers, so <strong>the window is never exactly 36 KB</strong>. The first window that is at least 36 KB is 37 KB. Second, you must decide what "time taken" counts. Counting only the complete round trips that pass before the 37 KB window is sent gives 13 &times; 200 = 2600 ms. Counting the round that sends the 37 KB window as well (Made Easy's convention, explained below) gives 14 &times; 200 = 2800 ms.</p>
+    <div class="callout bug"><p><strong>Answer-key problem:</strong> Made Easy's key is 3000 and its working lists the windows 2, 4, 8, 16, 19, 21, ..., 37, 38 (15 values) and multiplies 15 by 200 ms. That working computes the time to reach <em>38</em> KB, which is the window before the timeout, but the question asks for <em>36</em> KB. Using the same counting convention for 36 KB (count every window listed up to the first one that is at least 36 KB, which is 37 KB) gives 14 windows and 14 &times; 200 = <strong>2800 ms</strong>. The key's own list also has a flaw: after 37 the next value in steady growth is 39, not 38, so 38 KB is never reached exactly either (the program prints that too). The question was probably adapted from a version that asks for 38 KB and the target was changed to 36 without updating the key. We cannot tell which value the portal accepts; the portal marked your 3100 wrong and shows 3000. Our best derivation of the question as printed is 2800 ms (or 2600 ms if you count only completed round trips). This is a judgement about an ambiguous key, so treat it as unverified.</p></div>
+    <h3>Why 3100 is not right</h3>
+    <p>We cannot see your working, so we cannot recover how 3100 arose. One possibility, offered only as a guess, is that you took the 3000 ms figure and added half a round trip (100 ms, the propagation time). Neither the question nor the standard model adds a propagation time to a count of whole round trips, so that addition is not justified. The reliable method is to write the list of windows, one per round trip, and count.</p>
+    <h3>Option by option</h3>
+    <p>This is a numerical-answer question, so there are no options. The natural slips are these.</p>
+    <ul>
+      <li><strong>Starting slow start from the old window instead of 1 segment:</strong> after a timeout the window restarts at 2 KB, not at 19 KB; starting at 19 KB would give a far shorter time.</li>
+      <li><strong>Setting the threshold to 38 KB or 36 KB instead of 19 KB:</strong> the threshold is half of the window at the time of the timeout.</li>
+      <li><strong>Doubling all the way to 32 KB:</strong> doubling stops at the threshold; the step from 16 KB goes to 19 KB, not 32 KB.</li>
+      <li><strong>Using 100 ms instead of 200 ms per round:</strong> one round trip is two propagation times, not one.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> After a timeout the threshold becomes half of the old window and the window restarts at one segment. Write the window of every round trip as a list (doubling up to the threshold, then adding one segment) and count the rounds. Check that the target value really appears in your list.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q6</span></div>
+  </article>
+
+  <article class="qpage" id="q7">
+    <div class="strap"><span>Q7 · IP fragmentation across three links</span><span>A · 3 / 6</span></div>
+    <div class="qhead">
+      <h2>Length of the last fragment on each of three links</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 2 marks, -0.66 if wrong</span><span class="badge b-wrong">Incorrect (-0.66) · 647s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C (960; 460; 460)</span><span><strong>Correct:</strong> A per the key (920; 440; 440); D (940; 460; 460) per the key's own working</span><span><strong>Your time:</strong> 647 s; class average 230.81 s; attempted by 58.06 percent; most chosen option D (58.33 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> IP fragmentation: MTU, header size, offset in units of 8 bytes, and fragmenting along a path. <em>Notes:</em> <code>Notes/10_computer-networks/12_ip-fragmentation.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Consider the following scenario:</p><img class="qimg" style="width:auto;max-width:100%;max-height:70px" src="assets/topicwise18_computer_networks_2/q07_fig1.png" alt="Host A connected to Router R1, then Router R2, then Host B."><p>Suppose a TCP message that contains 900 B of data and 20 B of TCP header is passed to IP code at host A for delivery to B. IP header is of 20 B. Assume that link A-R<sub>1</sub> has maximum frame size of 1024 B including a 14-B frame header, link R<sub>1</sub> &minus; R<sub>2</sub> can support a maximum frame size of 512 B, including an 8 B frame header and link R<sub>2</sub> -B can support a maximum frame size 512 B including a 12 B frame header. The length of the last fragment at each of the three links respectively are:</p><div class="opts two-col"><div class="opt key">A. 920; 440; 440 (correct)</div><div class="opt">B. 960; 460; 440</div><div class="opt user-bad">C. 960; 460; 460 (your pick, wrong)</div><div class="opt">D. 940; 460; 460</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q7)</div><dl><dt>IP datagram</dt><dd>The unit of data at the network layer, made of an IP header and a payload. Example: here 20 bytes of header and 920 bytes of payload give 940 bytes.</dd><dt>MTU (maximum transfer unit)</dt><dd>The largest IP datagram, header included, that a link can carry. It is the maximum frame size minus the frame header. Example: 1024 &minus; 14 = 1010.</dd><dt>Frame header</dt><dd>Bytes added by the data link layer in front of the IP datagram. They use up part of the frame but are not part of the IP datagram, so they do not count against the MTU.</dd><dt>Fragmentation</dt><dd>Cutting a datagram that is larger than the MTU into smaller fragments. Fragments are reassembled only at the destination host, not by routers.</dd><dt>Fragment offset</dt><dd>The position of a fragment's data inside the original datagram's data, counted in units of 8 bytes. Example: 480 bytes of data before it means offset 60.</dd><dt>MF (more fragments) flag</dt><dd>A header flag set to 1 on every fragment except the last. It tells the receiver whether more fragments follow.</dd><dt>DF (do not fragment) flag</dt><dd>A header flag that forbids routers to fragment the datagram. Here it is 0, so fragmentation is allowed.</dd><dt>Total Length field</dt><dd>The IP header field holding the length of the whole datagram or fragment in bytes, header included.</dd><dt>TCP header and IP header</dt><dd>Control information added by TCP (20 bytes here) and by IP (20 bytes here) in front of the data.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: host A hands the transport layer's message to the IP layer. The TCP message has 900 bytes of data and a 20 byte TCP header, so IP receives 900 + 20 = 920 bytes. IP adds its own 20 byte header, giving an <strong>IP datagram of 940 bytes</strong>. Fragmentation is done by the IP layer, so the limit that matters on each link is the <strong>maximum transfer unit (MTU)</strong>: the largest IP datagram the link can carry. The frame header belongs to the data link layer and takes space inside the frame, so it must be subtracted from the maximum frame size to get the MTU.</p>
+    <table>
+      <thead><tr><th>Link</th><th>Maximum frame</th><th>Frame header</th><th>MTU for IP</th><th>What happens to the datagram</th></tr></thead>
+      <tbody>
+        <tr><td>A to R1</td><td>1024 B</td><td>14 B</td><td>1010 B</td><td>940 is at most 1010, so it is sent whole. The only fragment is also the last fragment, with total length 940.</td></tr>
+        <tr><td>R1 to R2</td><td>512 B</td><td>8 B</td><td>504 B</td><td>940 is more than 504. Each fragment can carry at most 504 &minus; 20 = 484 bytes of data, and fragment data must be a multiple of 8 bytes (the offset counts in units of 8), so 480 bytes. Fragment 1 has 480 data bytes and total length 500. Fragment 2 has the remaining 920 &minus; 480 = 440 data bytes and total length 460, with fragment offset 480 / 8 = 60.</td></tr>
+        <tr><td>R2 to B</td><td>512 B</td><td>12 B</td><td>500 B</td><td>Both fragments (500 and 460) are at most 500, so R2 forwards them without splitting them again. The last fragment is still 460 in total length.</td></tr>
+      </tbody>
+    </table>
+    <svg id="q7svg" viewBox="0 0 720 330" width="100%" role="img" aria-label="Host A, router R1, router R2 and host B in a row. On link A to R1 the datagram of 940 bytes travels whole. On link R1 to R2 it travels as fragments of 500 and 460 bytes. On link R2 to B the same two fragments of 500 and 460 bytes travel."><style>#q7svg {}#q7svg text,#q7svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><rect class="bw" x="20" y="50" width="90" height="44" rx="4"/><text x="65.0" y="76.0" text-anchor="middle" class="">Host A</text><rect class="bl" x="210" y="50" width="90" height="44" rx="4"/><text x="255.0" y="76.0" text-anchor="middle" class="">Router R1</text><rect class="bl" x="420" y="50" width="90" height="44" rx="4"/><text x="465.0" y="76.0" text-anchor="middle" class="">Router R2</text><rect class="bw" x="610" y="50" width="90" height="44" rx="4"/><text x="655.0" y="76.0" text-anchor="middle" class="">Host B</text>
+    <line class="ln" x1="110" y1="72" x2="210" y2="72"/><line class="ln" x1="300" y1="72" x2="420" y2="72"/><line class="ln" x1="510" y1="72" x2="610" y2="72"/>
+    <text x="160" y="40" class="b" text-anchor="middle">Link A-R1</text><text x="360" y="40" class="b" text-anchor="middle">Link R1-R2</text><text x="560" y="40" class="b" text-anchor="middle">Link R2-B</text>
+    <text x="160" y="112" class="s" text-anchor="middle">frame 1024 - 14 = MTU 1010</text><text x="360" y="112" class="s" text-anchor="middle">frame 512 - 8 = MTU 504</text><text x="560" y="112" class="s" text-anchor="middle">frame 512 - 12 = MTU 500</text>
+    <text x="20" y="150" class="b" text-anchor="start">What travels on each link (total length in bytes; the 20-byte IP header is included in every number):</text>
+    <text x="20" y="184" class="s" text-anchor="start">Link A-R1</text><rect class="bx" x="110" y="168" width="244" height="30" rx="4"/><text x="232.0" y="187.0" text-anchor="middle" class="">940 (all in one piece)</text>
+    <text x="20" y="234" class="s" text-anchor="start">Link R1-R2</text><rect class="bx" x="110" y="218" width="130" height="30" rx="4"/><text x="175.0" y="237.0" text-anchor="middle" class="">500 (data 480, MF=1)</text><rect class="br" x="244" y="218" width="110" height="30" rx="4"/><text x="299.0" y="237.0" text-anchor="middle" class="">460 (data 440)</text>
+    <text x="20" y="284" class="s" text-anchor="start">Link R2-B</text><rect class="bx" x="110" y="268" width="130" height="30" rx="4"/><text x="175.0" y="287.0" text-anchor="middle" class="">500 (data 480, MF=1)</text><rect class="br" x="244" y="268" width="110" height="30" rx="4"/><text x="299.0" y="287.0" text-anchor="middle" class="">460 (data 440)</text>
+    <text x="380" y="184" class="s" text-anchor="start">Fits in the MTU of 1010: no fragmentation.</text>
+    <text x="380" y="234" class="s" text-anchor="start">940 is larger than 504, so R1 splits it.</text><text x="380" y="248" class="s" text-anchor="start">The last piece is 460.</text>
+    <text x="380" y="284" class="s" text-anchor="start">Both pieces are at most 500, so R2</text><text x="380" y="298" class="s" text-anchor="start">forwards them unchanged.</text>
+    <text x="20" y="318" class="s" text-anchor="start">MF = 1 means more fragments follow. Red boxes: the last fragment on each link.</text></svg>
+    <pre>HDR = 20
+def fragment(pieces, mtu):
+    """pieces: list of (total_length, offset_in_bytes, more_fragments). Returns the list after crossing a link with this MTU."""
+    out = []
+    per = (mtu - HDR) // 8 * 8          # data bytes per fragment, a multiple of 8
+    for total, off, mf in pieces:
+        data = total - HDR
+        if total &lt;= mtu:
+            out.append((total, off, mf)); continue
+        while data &gt; 0:
+            d = min(per, data); data -= d
+            more = 1 if (data &gt; 0 or mf) else 0
+            out.append((d + HDR, off, more)); off += d
+    return out
+ip_total = 900 + 20 + 20
+pieces = [(ip_total, 0, 0)]
+print("IP datagram built at host A:", ip_total, "bytes = 900 data + 20 TCP header + 20 IP header")
+for name, frame, fh in (("A-R1", 1024, 14), ("R1-R2", 512, 8), ("R2-B", 512, 12)):
+    mtu = frame - fh
+    pieces = fragment(pieces, mtu)
+    print(f"link {name}: frame {frame} - frame header {fh} = IP MTU {mtu}")
+    for t, off, mf in pieces:
+        print(f"    total length {t:4d}  (data {t-HDR:3d})  fragment offset {off//8:3d}  MF {mf}")
+    print(f"    last fragment: total length {pieces[-1][0]}, data only {pieces[-1][0]-HDR}")
+
+IP datagram built at host A: 940 bytes = 900 data + 20 TCP header + 20 IP header
+link A-R1: frame 1024 - frame header 14 = IP MTU 1010
+    total length  940  (data 920)  fragment offset   0  MF 0
+    last fragment: total length 940, data only 920
+link R1-R2: frame 512 - frame header 8 = IP MTU 504
+    total length  500  (data 480)  fragment offset   0  MF 1
+    total length  460  (data 440)  fragment offset  60  MF 0
+    last fragment: total length 460, data only 440
+link R2-B: frame 512 - frame header 12 = IP MTU 500
+    total length  500  (data 480)  fragment offset   0  MF 1
+    total length  460  (data 440)  fragment offset  60  MF 0
+    last fragment: total length 460, data only 440</pre>
+    <p>The last fragment on the three links has total length 940, 460 and 460, which means data lengths of 920, 440 and 440 if the 20 byte IP header is not counted.</p>
+    <div class="callout bug"><p><strong>Answer-key problem:</strong> Made Easy's key is A (920; 440; 440), but the working printed under the key says "Length = 940", "Length = 460" and "Length = 460" for the last fragment on the three links, with the data lengths 920, 440 and 440 shown in square brackets. Those total lengths are exactly option D (940; 460; 460), not option A. The two readings of "length of the last fragment" are therefore: the total length field of the IP header (which includes the 20 byte header), giving D, or the number of data bytes only, giving A. The IP header field that carries a fragment's length is called Total Length and includes the header, and the key's working uses that. Our own derivation gives D under the Total Length reading and A under the data-only reading. We believe the question is ambiguous and the key does not follow its own working; the portal accepts only A. Under both readings your option C (960; 460; 460) is wrong, because 960 cannot be the first length: the whole datagram is only 940 bytes.</p></div>
+    <h3>Why your pick, C, is not right</h3>
+    <p>Option C starts with 960. No fragment on the first link can be longer than the datagram, which is 940 bytes, so 960 is impossible. A way to arrive at 960 is to count the 20 byte header an extra time (900 + 20 + 20 + 20 = 960, as if both the TCP header and the IP header were added twice). That is only a guess; we cannot see your working. The question took you 647 seconds, which is over ten minutes, and the class average was about 231 seconds. A fixed table with the columns of the table above (link, maximum frame, frame header, MTU, fragments) would have been much faster than recomputing in your head.</p>
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (920; 440; 440):</strong> correct for the data-only reading and the portal's key. It describes the last fragments in data bytes without the IP header.</li>
+      <li><strong>B (960; 460; 440):</strong> wrong under any reading, because 960 exceeds the datagram size, and it mixes a total length (460) with a data length (440).</li>
+      <li><strong>C (960; 460; 460):</strong> wrong because of the first entry, 960, which is bigger than the whole datagram.</li>
+      <li><strong>D (940; 460; 460):</strong> correct for the Total Length reading, and the numbers match Made Easy's own working. The key does not accept it; see the answer-key problem above.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Subtract the frame header from the frame size to get the MTU. Then fragment data in multiples of 8 bytes, add the 20 byte header to each fragment, and remember that a router never merges fragments again. Check whether the question asks for a length with or without the header.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q7</span></div>
+  </article>
+
+  <article class="qpage" id="q8">
+    <div class="strap"><span>Q8 · IPv4 protocol facts</span><span>A · 4 / 6</span></div>
+    <div class="qhead">
+      <h2>Which statement about IPv4 is true?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-wrong">Incorrect (-0.33) · 111s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C</span><span><strong>Correct:</strong> A</span><span><strong>Your time:</strong> 111 s; class average 68.74 s; attempted by 82.8 percent; most chosen option A (35.06 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> IPv4 service model (best effort), header fields, addressing modes and ARP. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code> and <code>Notes/10_computer-networks/12_ip-fragmentation.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Which of the following statements is TRUE about IPv4 protocol?</p><div class="opts"><div class="opt key">A. A best-effort delivery service, best-effort means that IPv4 provides no error control or flow protocol. (correct)</div><div class="opt">B. TTL field is used to optimize throughput.</div><div class="opt user-bad">C. IPv4 supports only unicast and broadcast addressing mode. (your pick, wrong)</div><div class="opt">D. ARP is used to acquire the IP address of a host whose MAC address is known.</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q8)</div><dl><dt>Best-effort delivery</dt><dd>The network tries to deliver each datagram but gives no guarantee of arrival, order or absence of duplicates. Example: IPv4.</dd><dt>Error control</dt><dd>Detecting and repairing lost or damaged data, usually by acknowledgements and retransmission. IPv4 does not do this for data.</dd><dt>Flow control</dt><dd>Stopping a fast sender from overwhelming a slow receiver, for example with a receive window. IPv4 has none.</dd><dt>TTL (time to live)</dt><dd>An 8 bit header field reduced by one at every router. At zero the datagram is discarded and an ICMP time exceeded message is sent. Example: starting TTL 64 allows 64 hops.</dd><dt>Unicast, broadcast, multicast</dt><dd>Unicast: one sender to one receiver. Broadcast: one sender to all hosts of a network. Multicast: one sender to a chosen group of hosts. Example: a multicast address is 224.0.0.5, used by OSPF routers.</dd><dt>ARP</dt><dd>Address Resolution Protocol. A host broadcasts the question 'who has this IP address?' and the owner replies with its MAC address.</dd><dt>MAC address</dt><dd>The 48 bit hardware address of a network interface, used inside one local network. Example: 00:1A:2B:3C:4D:5E.</dd><dt>Header checksum</dt><dd>A 16 bit check value computed over the IPv4 header only, recalculated at every router because the TTL changes.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: the header of an ordinary IPv4 datagram (drawn below) and what each field does. Each option states something about IPv4, so we test each one against the header and against what IPv4 is allowed to do.</p>
+    <svg id="q8svg" viewBox="0 0 700 285" width="100%" role="img" aria-label="The IPv4 header drawn as rows of 32 bits: version, header length, type of service, total length; identification, flags, fragment offset; time to live, protocol, header checksum; source address; destination address. Time to live is highlighted."><style>#q8svg {}#q8svg text,#q8svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="30" y="18" class="s" text-anchor="start">IPv4 header, 32 bits per row (each small tick is 4 bits)</text>
+    <rect class="bw" x="30" y="28" width="80" height="34" rx="4"/><text x="70.0" y="49.0" text-anchor="middle" class="">Version</text><rect class="bw" x="110" y="28" width="80" height="34" rx="4"/><text x="150.0" y="49.0" text-anchor="middle" class="">Header length</text><rect class="bw" x="190" y="28" width="160" height="34" rx="4"/><text x="270.0" y="49.0" text-anchor="middle" class="">Type of service</text><rect class="bw" x="350" y="28" width="320" height="34" rx="4"/><text x="510.0" y="49.0" text-anchor="middle" class="">Total length</text>
+    <rect class="bw" x="30" y="62" width="320" height="34" rx="4"/><text x="190.0" y="83.0" text-anchor="middle" class="">Identification</text><rect class="bw" x="350" y="62" width="60" height="34" rx="4"/><text x="380.0" y="83.0" text-anchor="middle" class="">Flags</text><rect class="bw" x="410" y="62" width="260" height="34" rx="4"/><text x="540.0" y="83.0" text-anchor="middle" class="">Fragment offset</text>
+    <rect class="bp" x="30" y="96" width="160" height="34" rx="4"/><text x="110.0" y="117.0" text-anchor="middle" class="">Time to live (TTL)</text><rect class="bw" x="190" y="96" width="160" height="34" rx="4"/><text x="270.0" y="117.0" text-anchor="middle" class="">Protocol</text><rect class="bw" x="350" y="96" width="320" height="34" rx="4"/><text x="510.0" y="117.0" text-anchor="middle" class="">Header checksum</text>
+    <rect class="bw" x="30" y="130" width="640" height="34" rx="4"/><text x="350.0" y="151.0" text-anchor="middle" class="">Source IP address (32 bits)</text>
+    <rect class="bw" x="30" y="164" width="640" height="34" rx="4"/><text x="350.0" y="185.0" text-anchor="middle" class="">Destination IP address (32 bits)</text>
+    <rect class="bw" x="30" y="198" width="640" height="34" rx="4"/><text x="350.0" y="219.0" text-anchor="middle" class="">Options (rare) and padding</text>
+    <text x="30" y="240" class="s" text-anchor="start">TTL is decreased by 1 at every router and the datagram is discarded when it reaches 0.</text><text x="30" y="255" class="s" text-anchor="start">Its job is to stop a datagram from looping forever, not to speed anything up.</text>
+    <text x="30" y="272" class="s" text-anchor="start">The checksum covers the header only. There are no sequence numbers or acknowledgements, so there is no flow control.</text></svg>
+    <table>
+      <thead><tr><th>Option</th><th>Verdict and reason</th></tr></thead>
+      <tbody>
+        <tr><td>A. A best-effort delivery service, best-effort means that IPv4 provides no error control or flow protocol.</td><td><strong>True</strong> (this is the textbook statement). IPv4 is connectionless and unreliable: it does not retransmit lost datagrams, does not keep datagrams in order and does not slow a fast sender. Strictly speaking it does have a header checksum, so it detects damage in the header, but it has no error control for the data. The textbook sentence this option is taken from adds the words "except for error detection in the header", which the option leaves out.</td></tr>
+        <tr><td>B. TTL field is used to optimize throughput.</td><td><strong>False.</strong> The time to live field limits the number of routers a datagram may pass through, so that a datagram caught in a routing loop is eventually discarded. It does not speed anything up.</td></tr>
+        <tr><td>C. IPv4 supports only unicast and broadcast addressing mode.</td><td><strong>False.</strong> IPv4 also supports <strong>multicast</strong>, in which one datagram goes to a group of receivers. Class D addresses (224.0.0.0 to 239.255.255.255) are reserved for it. The word "only" makes the statement false.</td></tr>
+        <tr><td>D. ARP is used to acquire the IP address of a host whose MAC address is known.</td><td><strong>False.</strong> The Address Resolution Protocol finds the MAC address of a host whose IP address is known. The opposite direction was handled by the old Reverse ARP protocol.</td></tr>
+      </tbody>
+    </table>
+    <div class="callout bug"><p><strong>Wording note:</strong> option A says IPv4 has "no error control". Because the IPv4 header has a checksum, a strict reader could object. The other three options are definitely false, so A is the only option that can be chosen, and it agrees with Made Easy's key.</p></div>
+    <h3>Why your pick, C, is the trap</h3>
+    <p>Your pick said that IPv4 supports "only unicast and broadcast". Most course material introduces unicast and broadcast first, and multicast is easy to forget. The word "only" in an option should always prompt you to look for a single counterexample, and class D addresses are that counterexample. You answered in 111 seconds against an average of about 69 seconds.</p>
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A</strong> is correct: IPv4 offers best-effort delivery, with no retransmission, no ordering and no flow control.</li>
+      <li><strong>B</strong> is wrong because TTL prevents endless looping.</li>
+      <li><strong>C</strong> is wrong because multicast exists in IPv4.</li>
+      <li><strong>D</strong> is wrong because ARP maps an IP address to a MAC address, not the other way round.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Distrust the word 'only' in an option about IPv4: multicast also exists. TTL stops loops, ARP maps IP to MAC, and best effort means no retransmission, no ordering and no flow control.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q8</span></div>
+  </article>
+
+  <article class="qpage" id="q10">
+    <div class="strap"><span>Q10 · Subnet patterns</span><span>A · 5 / 6</span></div>
+    <div class="qhead">
+      <h2>Pattern of subnet addresses for the mask 255.255.255.240</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 or 2 marks (not shown; -0.33 or -0.66 if wrong)</span><span class="badge b-skip">Skipped (0) · 42s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B</span><span><strong>Your time:</strong> 42 s; class average 89.45 s; attempted by 75.81 percent; most chosen option B (68.79 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Subnetting: the block size of a mask and the subnet addresses it produces. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>The pattern that is followed by the subnets, if the initial subnet is x and subnet mask is 255.255.255.240</p><div class="opts two-col"><div class="opt">A. x + 32</div><div class="opt key">B. x + 16 (correct)</div><div class="opt">C. x + 8</div><div class="opt">D. None of these</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q10)</div><dl><dt>Subnet mask</dt><dd>A 32 bit pattern of 1s followed by 0s. The 1s mark the network and subnet part of an address, the 0s mark the host part. Example: 255.255.255.240 has 28 ones.</dd><dt>Block size</dt><dd>The number of addresses in one subnet, found as 256 minus the last non-255 octet of the mask. Example: 256 &minus; 240 = 16.</dd><dt>Subnet address (initial subnet)</dt><dd>The first address of a subnet, with all host bits 0. Example: 192.168.5.16 for the second subnet.</dd><dt>Prefix length (CIDR notation)</dt><dd>The number of 1 bits in the mask, written after a slash. Example: 255.255.255.240 is /28.</dd><dt>Host bits</dt><dd>The 0 bits of the mask. With h host bits a subnet has 2<sup>h</sup> addresses, of which 2<sup>h</sup> &minus; 2 can be given to hosts.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: take the network 192.168.5.0 with mask 255.255.255.240. The mask in binary ends in 11110000. The 1 bits belong to the network and subnet part, and the four 0 bits are left for hosts. Four host bits give 2<sup>4</sup> = 16 addresses in each subnet. Consecutive subnets therefore begin 16 addresses apart: x, x + 16, x + 32, x + 48. The shortcut is to subtract the last non-255 octet of the mask from 256: 256 &minus; 240 = 16. That number is called the <strong>block size</strong>, and it is the step between subnets.</p>
+    <svg id="q10svg" viewBox="0 0 700 185" width="100%" role="img" aria-label="Four consecutive subnets of 16 addresses: x, x+16, x+32 and x+48, each with the four host bits running from 0000 to 1111."><style>#q10svg {}#q10svg text,#q10svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="20" y="20" class="s" text-anchor="start">Fourth octet of the address (0 to 255); mask 255.255.255.240 has 4 host bits, so every subnet is 16 addresses long</text><rect class="bx" x="40" y="40" width="150" height="52" rx="4"/><text x="115.0" y="64.0" text-anchor="middle" class="b">x</text><text x="115.0" y="79.0" text-anchor="middle" class="s">subnet bits 0000</text><text x="40" y="108" class="s" text-anchor="start">first 0</text><text x="190" y="108" class="s" text-anchor="end">last 15</text><text x="115" y="122" class="s" text-anchor="middle">host bits 0000 to 1111</text><rect class="bl" x="195" y="40" width="150" height="52" rx="4"/><text x="270.0" y="64.0" text-anchor="middle" class="b">x + 16</text><text x="270.0" y="79.0" text-anchor="middle" class="s">subnet bits 0001</text><text x="195" y="108" class="s" text-anchor="start">first 16</text><text x="345" y="108" class="s" text-anchor="end">last 31</text><text x="270" y="122" class="s" text-anchor="middle">host bits 0000 to 1111</text><rect class="bp" x="350" y="40" width="150" height="52" rx="4"/><text x="425.0" y="64.0" text-anchor="middle" class="b">x + 32</text><text x="425.0" y="79.0" text-anchor="middle" class="s">subnet bits 0010</text><text x="350" y="108" class="s" text-anchor="start">first 32</text><text x="500" y="108" class="s" text-anchor="end">last 47</text><text x="425" y="122" class="s" text-anchor="middle">host bits 0000 to 1111</text><rect class="bx" x="505" y="40" width="150" height="52" rx="4"/><text x="580.0" y="64.0" text-anchor="middle" class="b">x + 48</text><text x="580.0" y="79.0" text-anchor="middle" class="s">subnet bits 0011</text><text x="505" y="108" class="s" text-anchor="start">first 48</text><text x="655" y="108" class="s" text-anchor="end">last 63</text><text x="580" y="122" class="s" text-anchor="middle">host bits 0000 to 1111</text><text x="40" y="148" class="s" text-anchor="start">A subnet mask of 240 is 11110000 in the fourth octet: the four 1 bits after the first 24 name the subnet, the four 0 bits are the host part.</text><text x="40" y="166" class="s" text-anchor="start">The subnet number goes up by 1 in the subnet bits, which is 1 &times; 16 = 16 in the address, so the pattern is x, x + 16, x + 32, and so on.</text></svg>
+    <pre>import ipaddress as ip
+net = ip.ip_network("192.168.5.0/24")
+subs = list(net.subnets(new_prefix=28))
+print("mask 255.255.255.240 is /", ip.ip_network("0.0.0.0/255.255.255.240").prefixlen)
+for s in subs[:5]: print(s, "network address", s.network_address, "broadcast", s.broadcast_address)
+print("gap between consecutive subnet addresses:", {int(subs[i+1].network_address)-int(subs[i].network_address) for i in range(len(subs)-1)})
+print("256 - 240 =", 256-240)
+
+mask 255.255.255.240 is / 28
+192.168.5.0/28 network address 192.168.5.0 broadcast 192.168.5.15
+192.168.5.16/28 network address 192.168.5.16 broadcast 192.168.5.31
+192.168.5.32/28 network address 192.168.5.32 broadcast 192.168.5.47
+192.168.5.48/28 network address 192.168.5.48 broadcast 192.168.5.63
+192.168.5.64/28 network address 192.168.5.64 broadcast 192.168.5.79
+gap between consecutive subnet addresses: {16}
+256 - 240 = 16</pre>
+    <p>The program lists the first five subnets of 192.168.5.0/24 cut into /28 pieces (the mask 255.255.255.240 has 28 one bits). The subnet addresses are 0, 16, 32, 48, 64 and the printed set of gaps is {16}, so the pattern is x + 16 and the answer is <strong>B</strong>.</p>
+    <h3>How to approach it (you skipped it after 42 seconds)</h3>
+    <p>Your time of 42 seconds was shorter than the class average of 89 seconds, so the question was not skipped for lack of time. The method has two steps and takes under 30 seconds. First, write the mask's last octet in binary: 240 = 11110000. Second, find the value of the lowest 1 bit, which is 16 here. That value is the step between subnets. The question uses the words "initial subnet is x", which only means the first subnet in the list, so the next subnets are x + 16, x + 32, and so on.</p>
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (x + 32):</strong> this would be the pattern for the mask 255.255.255.224, which has 5 host bits and block size 256 &minus; 224 = 32.</li>
+      <li><strong>B (x + 16):</strong> correct, for the reason above.</li>
+      <li><strong>C (x + 8):</strong> this would be the pattern for the mask 255.255.255.248, with 3 host bits and block size 8.</li>
+      <li><strong>D (None of these):</strong> wrong, because option B is correct.</li>
+    </ul>
+    <div class="callout bug"><p><strong>Note on the wording:</strong> the pattern x + 16 applies to the last octet of the address, assuming the lower three octets do not carry over. When the last octet passes 240, the step carries into the third octet, for example 192.168.5.240 is followed by 192.168.6.0. The question and the key ignore this carry; the key agrees with our check.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> The step between subnets is 256 minus the last non-255 octet of the mask. For 240 that is 16, so the subnets are x, x + 16, x + 32 and so on.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q10</span></div>
+  </article>
+
+  <article class="qpage" id="q15">
+    <div class="strap"><span>Q15 · Application layer, DHCP</span><span>A · 6 / 6</span></div>
+    <div class="qhead">
+      <h2>Purpose of the DHCP protocol</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-wrong">Incorrect (-0.33) · 44s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B</span><span><strong>Correct:</strong> C</span><span><strong>Your time:</strong> 44 s; class average 37.92 s; attempted by 78.49 percent; most chosen option C (47.95 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> DHCP: what it assigns, how the Discover, Offer, Request and Acknowledge exchange works, and the allocation modes. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code> (only touches DHCP briefly; there is no dedicated DHCP chapter).</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Purpose of DHCP protocol is</p><div class="opts"><div class="opt">A. assign static private IP address only</div><div class="opt user-bad">B. assigns dynamic private IP address only (your pick, wrong)</div><div class="opt key">C. assigns both static and dynamic IP address (correct)</div><div class="opt">D. None of these</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q15)</div><dl><dt>DHCP</dt><dd>Dynamic Host Configuration Protocol. A server automatically gives a host its IP address, subnet mask, default gateway and DNS servers, for a limited lease time.</dd><dt>Dynamic allocation</dt><dd>The server gives out any free address from a pool, for a lease that expires. Example: a laptop in a cafe.</dd><dt>Manual (static) allocation</dt><dd>The server always gives one particular host the same address, chosen by the administrator and tied to the host's MAC address. Example: a printer that must keep its address.</dd><dt>Lease time</dt><dd>How long a host may keep the address before it must renew it.</dd><dt>Private IP address</dt><dd>An address from the reserved ranges that is not routed on the public Internet: 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16.</dd><dt>Broadcast</dt><dd>A message sent to every host on the local network. DHCP Discover is a broadcast because the client does not yet know any server address.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: you plug a laptop into a network. It has no IP address yet, so it broadcasts a request to find a <strong>DHCP server</strong> (Dynamic Host Configuration Protocol). The server replies with an address and also with the other settings the laptop needs: the subnet mask, the default gateway, the addresses of the DNS servers and the lease time. The four messages are drawn below.</p>
+    <svg id="q15svg" viewBox="0 0 700 270" width="100%" role="img" aria-label="DHCP exchange between a client and a server: the client broadcasts Discover, the server answers Offer, the client broadcasts Request, the server sends Acknowledge with the address, mask, gateway and lease time."><style>#q15svg {}#q15svg text,#q15svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><rect class="bw" x="60" y="20" width="120" height="36" rx="4"/><text x="120.0" y="42.0" text-anchor="middle" class="">Client (new host)</text><rect class="bl" x="520" y="20" width="120" height="36" rx="4"/><text x="580.0" y="42.0" text-anchor="middle" class="">DHCP server</text>
+    <line class="bw" x1="120" y1="56" x2="120" y2="250"/><line class="bw" x1="580" y1="56" x2="580" y2="250"/>
+    <line class="ar" x1="120" y1="86" x2="578" y2="86"/><line class="ar" x1="578" y1="136" x2="122" y2="136"/><line class="ar" x1="120" y1="186" x2="578" y2="186"/><line class="ar" x1="578" y1="236" x2="122" y2="236"/>
+    <text x="350" y="80" class="" text-anchor="middle">1. DISCOVER (broadcast): is there a DHCP server?</text><text x="350" y="130" class="" text-anchor="middle">2. OFFER: you may have this address</text>
+    <text x="350" y="180" class="" text-anchor="middle">3. REQUEST (broadcast): I accept this offer</text><text x="350" y="230" class="" text-anchor="middle">4. ACKNOWLEDGE: address, mask, gateway, DNS server, lease time</text></svg>
+    <p>A DHCP server can hand out addresses in three ways. <strong>Dynamic allocation</strong> gives an address from a pool for a limited time (a lease). <strong>Manual allocation</strong>, also called a static mapping or reservation, always gives the same address to a given hardware address, and the administrator configures it on the server. <strong>Automatic allocation</strong> gives an address that is kept permanently. (We recall these three mechanisms from RFC 2131 and did not re-read the document.) So DHCP assigns <strong>both</strong> static (fixed) and dynamic addresses, which is option C and agrees with Made Easy's key.</p>
+    <h3>Why the other options fail, and why your pick, B, is the trap</h3>
+    <ul>
+      <li><strong>A (assign static private IP address only):</strong> wrong, because the main use of DHCP is dynamic leasing, and the word "only" excludes that.</li>
+      <li><strong>B (assigns dynamic private IP address only):</strong> wrong for two reasons. DHCP also supports fixed reservations, and the word "private" is not a limit: a DHCP server can equally hand out public addresses (a home router receives a public address from its internet service provider using DHCP). Dynamic leasing is the best known use, so B feels right; the word "only" is what breaks it.</li>
+      <li><strong>C (assigns both static and dynamic IP address):</strong> correct.</li>
+      <li><strong>D (None of these):</strong> wrong, because C is correct.</li>
+    </ul>
+    <div class="callout bug"><p><strong>Wording note:</strong> a student who thinks of "static" as meaning "not configured through DHCP" would reject C. Made Easy's solution only says DHCP assigns "both static and dynamic IP address" and also the mask and default gateway, without explaining the reservation mechanism. We checked the answer against the manual allocation mechanism described above, which supports the key. You answered in 44 seconds; the class average was 38 seconds, so the question is meant to be answered from a single definition.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> DHCP gives a host its address, mask, gateway and DNS server, dynamically or by fixed reservation, and the addresses may be private or public. An option with the word 'only' about DHCP is wrong.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q15</span></div>
+  </article>
+
+  <article class="qpage" id="sectionB">
+    <div class="strap"><span>Section B</span><span>Answered correctly</span></div>
+    <h1>Section B: the 11 questions you answered correctly</h1>
+    <p class="deck">Section A above covered the 6 questions you answered wrongly or skipped. Section B covers Q1, Q2, Q3, Q5, Q9, Q11, Q12, Q13, Q14, Q16 and Q17, in question order. Each page is shorter: the question with your correct pick marked, a short terms box, a verified walkthrough with a Python check where it is cheap, and any shortcut. Every page also shows your time next to the class average, because a very short time on a correct answer can mean a lucky guess.</p>
+    <table>
+      <thead><tr><th>Q</th><th>Topic</th><th>Your answer</th><th>Your time</th><th>Class average time</th><th>Marks</th></tr></thead>
+      <tbody><tr><td><a href="#q1">Q1</a></td><td>IP fragmentation across three networks</td><td>1440</td><td>210 s</td><td>215.6 s</td><td>2</td></tr><tr><td><a href="#q2">Q2</a></td><td>TCP, ICMP and encryption statements</td><td>B</td><td>122 s</td><td>101.67 s</td><td>2</td></tr><tr><td><a href="#q3">Q3</a></td><td>Socket API: match calls to functions</td><td>C</td><td>140 s</td><td>109.13 s</td><td>2</td></tr><tr><td><a href="#q5">Q5</a></td><td>Variable length subnet allocation</td><td>C</td><td>182 s</td><td>203.52 s</td><td>2</td></tr><tr><td><a href="#q9">Q9</a></td><td>Socket API matching</td><td>C</td><td>53 s</td><td>90 s</td><td>1</td></tr><tr><td><a href="#q11">Q11</a></td><td>Last host address of a subnet</td><td>B</td><td>178 s</td><td>188.27 s</td><td>2</td></tr><tr><td><a href="#q12">Q12</a></td><td>Last of 510 subnets in a /16</td><td>D</td><td>146 s</td><td>174.51 s</td><td>1</td></tr><tr><td><a href="#q13">Q13</a></td><td>Addresses in a single network</td><td>C</td><td>103 s</td><td>75.47 s</td><td>1</td></tr><tr><td><a href="#q14">Q14</a></td><td>Address that cannot be assigned</td><td>A</td><td>24 s</td><td>43.02 s</td><td>1</td></tr><tr><td><a href="#q16">Q16</a></td><td>Data link layer visits</td><td>B</td><td>17 s</td><td>25.62 s</td><td>1</td></tr><tr><td><a href="#q17">Q17</a></td><td>Longest prefix match in a routing table</td><td>D</td><td>294 s</td><td>285.1 s</td><td>2</td></tr></tbody>
+    </table>
+    <div class="callout">
+      <p><strong>What the times say:</strong> No correct answer is flagged as right by luck. The two fastest, Q16 (17 seconds) and Q14 (24 seconds), are single-fact questions answered correctly by about 91 and 87 percent of the class. Q17 (294 seconds), Q1 (210 seconds) and Q5 (182 seconds) took the longest and match the class averages, so those are slow questions by nature, not guesses. Q12 and Q13 contain wording that makes the answer depend on a convention (the older subnet rule, and classful addressing); their pages say so.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Section B</span></div>
+  </article>
+
+  <article class="qpage brief" id="q1">
+    <div class="strap"><span>Q1 · IP fragmentation across three networks</span><span>B · 1 / 11</span></div>
+    <div class="qhead">
+      <h2>Total bytes arriving at network C</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-meta">Worth 2 marks (NAT; penalty for a wrong answer not shown, inferred 0.66)</span><span class="badge b-ok">Correct (+2) · 210s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 1440</span><span><strong>Correct:</strong> 1440</span><span><strong>Your time:</strong> 210 s; class average 215.6 s; attempted by 83.87 percent</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> IP fragmentation. <em>Notes:</em> <code>Notes/10_computer-networks/12_ip-fragmentation.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Consider a network system consisting of three networks connected with two routers. NetworkA has MTU of 1500 bytes, Network-B has MTU of 620 bytes, Network-C has MTU of 1500 bytes (MTU includes header size).</p><img class="qimg" style="width:auto;max-width:100%;max-height:100px" src="assets/topicwise18_computer_networks_2/q01_fig1.png" alt="Network A with Station-1, a router, Network B, a router, and Network C with Station-2."><p>Station-1 needs to send a segment of1380 bytes. The Total size of the packets received at NetworkC is _________ bytes if the header size is 20 B.</p><p style="font-size:.9em;color:var(--muted)">(Numerical answer type. Your answer 1440 matches the key.)</p></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q1)</div><dl><dt>MTU</dt><dd>Maximum transfer unit: the largest packet, header included, that a network can carry. Example: 620 bytes for network B.</dd><dt>Fragment data multiple of 8</dt><dd>The fragment offset field counts in units of 8 bytes, so every fragment except the last must carry a multiple of 8 data bytes. Example: 600 is allowed, 596 is not.</dd><dt>Reassembly at the destination</dt><dd>Fragments are put back together only by the destination host. Routers forward fragments as separate packets.</dd><dt>Header size</dt><dd>The IP header, 20 bytes here, copied into every fragment.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Station-1 sends a 1380 byte segment, and the network layer adds a 20 byte header, producing a 1400 byte datagram. It fits network A (MTU 1500), so it is sent whole. Network B has MTU 620, so each fragment can have at most 620 &minus; 20 = 600 bytes of data, and 600 is a multiple of 8, so that is allowed. The data 1380 is cut into 600, 600 and 180 bytes, so there are three fragments of sizes 620, 620 and 200 bytes. They keep their sizes in network C because nobody reassembles them on the way. The total is 620 + 620 + 200 = <strong>1440</strong>. A shortcut: the data (1380) never changes, and each of the three fragments carries one 20 byte header, so the total is 1380 + 3 &times; 20 = 1440.</p>
+    <svg id="q1svg" viewBox="0 0 720 250" width="100%" role="img" aria-label="Station-1 on network A sends one datagram of 1400 bytes. The router in front of network B (MTU 620) splits it into fragments of 620, 620 and 200 bytes. These cross network B and arrive unchanged at network C, 1440 bytes in total."><style>#q1svg {}#q1svg text,#q1svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><rect class="bw" x="10" y="30" width="150" height="52" rx="4"/><text x="85.0" y="54.0" text-anchor="middle" class="b">Network A</text><text x="85.0" y="69.0" text-anchor="middle" class="s">MTU 1500</text><rect class="bw" x="285" y="30" width="150" height="52" rx="4"/><text x="360.0" y="54.0" text-anchor="middle" class="b">Network B</text><text x="360.0" y="69.0" text-anchor="middle" class="s">MTU 620</text><rect class="bw" x="560" y="30" width="150" height="52" rx="4"/><text x="635.0" y="54.0" text-anchor="middle" class="b">Network C</text><text x="635.0" y="69.0" text-anchor="middle" class="s">MTU 1500</text>
+    <rect class="bl" x="172" y="38" width="100" height="36" rx="4"/><text x="222.0" y="60.0" text-anchor="middle" class="">Router 1</text><rect class="bl" x="447" y="38" width="100" height="36" rx="4"/><text x="497.0" y="60.0" text-anchor="middle" class="">Router 2</text>
+    <line class="ln" x1="160" y1="56" x2="172" y2="56"/><line class="ln" x1="272" y1="56" x2="285" y2="56"/><line class="ln" x1="435" y1="56" x2="447" y2="56"/><line class="ln" x1="547" y1="56" x2="560" y2="56"/>
+    <text x="10" y="110" class="s" text-anchor="start">Station-1 sends</text><rect class="bx" x="10" y="118" width="150" height="30" rx="4"/><text x="85.0" y="137.0" text-anchor="middle" class="">1400 = 1380 + 20</text>
+    <text x="285" y="110" class="s" text-anchor="start">After fragmentation at Router 1</text><rect class="bp" x="285" y="118" width="50" height="30" rx="4"/><text x="310.0" y="137.0" text-anchor="middle" class="">620</text><rect class="bp" x="339" y="118" width="50" height="30" rx="4"/><text x="364.0" y="137.0" text-anchor="middle" class="">620</text><rect class="bp" x="393" y="118" width="30" height="30" rx="4"/><text x="408.0" y="137.0" text-anchor="middle" class="">200</text>
+    <text x="560" y="110" class="s" text-anchor="start">Arrives at C (not merged)</text><rect class="bp" x="560" y="118" width="50" height="30" rx="4"/><text x="585.0" y="137.0" text-anchor="middle" class="">620</text><rect class="bp" x="614" y="118" width="50" height="30" rx="4"/><text x="639.0" y="137.0" text-anchor="middle" class="">620</text><rect class="bp" x="668" y="118" width="30" height="30" rx="4"/><text x="683.0" y="137.0" text-anchor="middle" class="">200</text>
+    <text x="10" y="185" class="s" text-anchor="start">Data per fragment on network B: at most 620 &minus; 20 = 600, and 600 is a multiple of 8, so the data sizes are 600, 600 and 180.</text>
+    <text x="10" y="205" class="s" text-anchor="start">Total bytes at network C: 620 + 620 + 200 = 1440 = 1380 data bytes + 3 headers of 20 bytes.</text>
+    <text x="10" y="225" class="s" text-anchor="start">Routers do not reassemble fragments: only the destination does, so network C carries three packets.</text></svg>
+    <pre>data = 1380
+header = 20
+mtu_b = 620
+payload = data
+max_data = (mtu_b - header) // 8 * 8      # multiple of 8 bytes
+frags = []
+while payload &gt; 0:
+    d = min(max_data, payload)
+    frags.append(d)
+    payload -= d
+print("largest data per fragment on network B (multiple of 8):", max_data)
+print("fragment data sizes:", frags)
+print("fragment packet sizes:", [d + header for d in frags])
+print("total bytes arriving at network C:", sum(d + header for d in frags))
+print("Made Easy's split 596, 596, 188 gives:", 596+20+596+20+188+20, "(596 is not a multiple of 8:", 596 % 8, "left over)")
+
+largest data per fragment on network B (multiple of 8): 600
+fragment data sizes: [600, 600, 180]
+fragment packet sizes: [620, 620, 200]
+total bytes arriving at network C: 1440
+Made Easy's split 596, 596, 188 gives: 1440 (596 is not a multiple of 8: 4 left over)</pre>
+    <div class="callout bug"><p><strong>Minor error in Made Easy's working:</strong> the working uses fragments of 596, 596 and 188 data bytes. The value 596 is not a multiple of 8, so it is not a legal fragment size (the program shows a remainder of 4), and 600 was available. The total 1440 is the same either way, because the total depends only on how many fragments there are, so your answer 1440 is right.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Total bytes on the far side equal the data plus one header per fragment. Each fragment's data must be a multiple of 8 bytes, except the last.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q1</span></div>
+  </article>
+
+  <article class="qpage brief" id="q2">
+    <div class="strap"><span>Q2 · TCP, ICMP and encryption statements</span><span>B · 2 / 11</span></div>
+    <div class="qhead">
+      <h2>Which of these statements is true?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 2 marks, -0.66 if wrong</span><span class="badge b-ok">Correct (+2) · 122s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B</span><span><strong>Correct:</strong> B</span><span><strong>Your time:</strong> 122 s; class average 101.67 s; attempted by 76.34 percent; most chosen option B (81.69 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> TCP flow control with the receiver window, plus ICMP and cryptography basics. <em>Notes:</em> <code>Notes/10_computer-networks/18_tcp-flow-control-sliding-window.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Which of the following statements is true?</p><div class="opts"><div class="opt">A. The size of TCP receiver window never change throughout the duration of connection.</div><div class="opt key">B. Suppose host A is sending a large file to host B over a TCP connection. The number of unacknowledged bytes that host A send cannot exceeds the size of advertised receiver buffer. (your pick, correct)</div><div class="opt">C. When a strict routing has been specified by the source but can&rsquo;t be followed by the intermediate routers, such events will not be reported by ICMP.</div><div class="opt">D. Symmetric encryption algorithm is same as public key encryption algorithm.</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q2)</div><dl><dt>Receiver window (rwnd)</dt><dd>The amount of free buffer space the receiver advertises in the window field of its acknowledgements. Example: rwnd 8 KB means the sender may have at most 8 KB unacknowledged.</dd><dt>Unacknowledged bytes (bytes in flight)</dt><dd>Data the sender has sent but not yet had acknowledged: the last byte sent minus the last byte acknowledged.</dd><dt>Strict source routing</dt><dd>An IP option in which the sender lists the exact routers the datagram must pass through, in order. If a router cannot follow the list, the datagram is dropped and ICMP reports it.</dd><dt>Symmetric encryption</dt><dd>Encryption where sender and receiver share one secret key. Example: AES.</dd><dt>Public key encryption</dt><dd>Encryption with a key pair: a public key anyone may use to encrypt and a private key that only the receiver holds. Example: RSA.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Each statement can be checked against what TCP does. A TCP receiver tells the sender how much free buffer space it has by putting the number in the window field of every acknowledgement; this value is the <strong>receiver window (rwnd)</strong>. As the application reads data out of the buffer the free space changes, so the receiver window changes during the connection, which makes statement A false. The sender must keep the amount of unacknowledged data (the last byte sent minus the last byte acknowledged) at most as large as the receiver window, so that the receiver's buffer cannot overflow. Statement B says that the unacknowledged bytes cannot exceed the advertised receiver buffer, which is this rule, so B is true. (Strictly, the limit is the advertised free space at that moment, which never exceeds the buffer size, so the statement as printed holds.)</p>
+    <ul>
+      <li><strong>A is false</strong> because the receiver window is advertised afresh in every segment and varies as the buffer fills and empties.</li>
+      <li><strong>C is false.</strong> If a strict source route (the sender fixes the exact list of routers) cannot be followed, the router reports the problem with an ICMP destination unreachable message with the code 'source route failed'. We recall this code from the ICMP specification and did not look it up here. Made Easy's working agrees that the event is reported by ICMP.</li>
+      <li><strong>D is false</strong> because symmetric encryption uses one shared secret key, whereas public key encryption uses a pair of different keys, one public and one private.</li>
+    </ul>
+    <p>You answered in 122 seconds, and the class average was 102 seconds. 81.69 percent of the class chose B, so this was a well known fact and the pick was not a guess.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> The receiver window changes with the free buffer space, and the sender never has more unacknowledged data than that window.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q2</span></div>
+  </article>
+
+  <article class="qpage brief" id="q3">
+    <div class="strap"><span>Q3 · Socket API</span><span>B · 3 / 11</span></div>
+    <div class="qhead">
+      <h2>Matching socket calls to their functions</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 2 marks, -0.66 if wrong</span><span class="badge b-ok">Correct (+2) · 140s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C</span><span><strong>Correct:</strong> C</span><span><strong>Your time:</strong> 140 s; class average 109.13 s; attempted by 67.74 percent; most chosen option C (70.63 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The socket API for TCP. <em>Notes:</em> <code>Notes/10_computer-networks/20_transport-layer-socket-api.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Consider the following socket API functionalities:<br>S<sub>1</sub> : It is used on the server side and causes a bound TCP socket to enter listening state.<br>S<sub>2</sub>: It is used on the server side, and associates a socket with a socket address structure.<br>S<sub>3</sub>: It is used on the client side, and assigns a free local port number to the socket.<br>S<sub>4</sub> : It causes the system to release resources allocated to a socket.<br>Which of the following is correct?</p><img class="qimg" style="width:auto;max-width:100%;max-height:150px" src="assets/topicwise18_computer_networks_2/q03_fig1.png" alt="Table with columns S1, S2, S3, S4 and rows (a) Accept, Bind, Socket, Poll; (b) Listen, Socket, Connect, Close; (c) Listen, Bind, Connect, Close; (d) Accept, Socket, Bind, Poll."><div class="opts two-col"><div class="opt">A. (a)</div><div class="opt">B. (b)</div><div class="opt key">C. (c) (your pick, correct)</div><div class="opt">D. (d)</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q3)</div><dl><dt>Socket</dt><dd>An endpoint of communication, identified by an IP address and a port number. A program creates one with <code>socket()</code>.</dd><dt>bind()</dt><dd>Associates a socket with a local address structure (IP address and port). Usually called on the server.</dd><dt>listen()</dt><dd>Marks a bound TCP socket as passive, so it waits for incoming connection requests.</dd><dt>accept()</dt><dd>Takes the next completed incoming connection from a listening socket and returns a new socket for it.</dd><dt>connect()</dt><dd>Used by a client. Picks a free local port if none is bound, and for TCP starts the three-way handshake with the server.</dd><dt>close()</dt><dd>Releases the socket and its resources; for TCP it also ends the connection.</dd><dt>poll()</dt><dd>Checks the state of one or more sockets, for example whether data can be read.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: a web server and a browser. The server first creates a socket with <code>socket()</code>, then calls <code>bind()</code> to attach the socket to a local address (an IP address and a port such as 80). The call <code>listen()</code> turns the bound socket into a listening socket, and <code>accept()</code> takes an arriving connection from the queue. The client creates a socket and calls <code>connect()</code>; if the client did not bind earlier, the system picks a free local port for it at that moment, and for TCP it starts the three-way handshake. Both sides call <code>close()</code> at the end, which releases the resources of the socket.</p>
+    <svg id="q3svg" viewBox="0 0 700 340" width="100%" role="img" aria-label="Socket calls. The server calls socket, bind, listen and accept. The client calls socket and connect. Connect starts the three-way handshake that accept completes. Both sides finally call close."><style>#q3svg {}#q3svg text,#q3svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="160" y="18" class="b" text-anchor="middle">Server</text><text x="540" y="18" class="b" text-anchor="middle">Client</text>
+    <rect class="bx" x="80" y="28" width="160" height="36" rx="4"/><text x="160.0" y="50.0" text-anchor="middle" class="">socket()</text><rect class="bx" x="80" y="86" width="160" height="44" rx="4"/><text x="160.0" y="106.0" text-anchor="middle" class="">bind()</text><text x="160.0" y="121.0" text-anchor="middle" class="s">attach address and port</text><rect class="bx" x="80" y="152" width="160" height="44" rx="4"/><text x="160.0" y="172.0" text-anchor="middle" class="">listen()</text><text x="160.0" y="187.0" text-anchor="middle" class="s">enter listening state</text><rect class="bx" x="80" y="218" width="160" height="44" rx="4"/><text x="160.0" y="238.0" text-anchor="middle" class="">accept()</text><text x="160.0" y="253.0" text-anchor="middle" class="s">wait for a connection</text><rect class="bx" x="80" y="290" width="160" height="36" rx="4"/><text x="160.0" y="312.0" text-anchor="middle" class="">close()</text>
+    <rect class="bl" x="460" y="28" width="160" height="36" rx="4"/><text x="540.0" y="50.0" text-anchor="middle" class="">socket()</text><rect class="bl" x="460" y="218" width="160" height="44" rx="4"/><text x="540.0" y="238.0" text-anchor="middle" class="">connect()</text><text x="540.0" y="253.0" text-anchor="middle" class="s">free local port, handshake</text><rect class="bl" x="460" y="290" width="160" height="36" rx="4"/><text x="540.0" y="312.0" text-anchor="middle" class="">close()</text>
+    <line class="ar" x1="160" y1="64" x2="160" y2="86"/><line class="ar" x1="160" y1="130" x2="160" y2="152"/><line class="ar" x1="160" y1="196" x2="160" y2="218"/><line class="ar" x1="160" y1="262" x2="160" y2="290"/>
+    <line class="ar" x1="540" y1="64" x2="540" y2="218"/><line class="ar" x1="540" y1="262" x2="540" y2="290"/>
+    <line class="dash" x1="240" y1="240" x2="460" y2="240"/><text x="350" y="232" class="s" text-anchor="middle">TCP three-way handshake</text></svg>
+    <table>
+      <thead><tr><th>Statement</th><th>Call</th></tr></thead>
+      <tbody>
+        <tr><td>S1: server side, causes a bound TCP socket to enter listening state</td><td><code>listen()</code></td></tr>
+        <tr><td>S2: server side, associates a socket with a socket address structure</td><td><code>bind()</code></td></tr>
+        <tr><td>S3: client side, assigns a free local port number to the socket</td><td><code>connect()</code></td></tr>
+        <tr><td>S4: causes the system to release resources allocated to a socket</td><td><code>close()</code></td></tr>
+      </tbody>
+    </table>
+    <p>The sequence Listen, Bind, Connect, Close is option (c). Option (a) uses accept for S1, which receives connections but does not create the listening state. Option (b) uses socket for S2, which only creates the socket, and option (d) uses accept for S1 and bind for S3, and poll for S4, which only checks the state of sockets. You took 140 seconds, close to the class average of 109 seconds.</p>
+    <div class="callout"><p><strong>Question text as printed in the figure:</strong> (a) Accept, Bind, Socket, Poll; (b) Listen, Socket, Connect, Close; (c) Listen, Bind, Connect, Close; (d) Accept, Socket, Bind, Poll, for S1, S2, S3 and S4 in that order.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Server: socket, bind, listen, accept. Client: socket, connect. Both: close.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q3</span></div>
+  </article>
+
+  <article class="qpage brief" id="q5">
+    <div class="strap"><span>Q5 · Subnet allocation (variable length)</span><span>B · 4 / 11</span></div>
+    <div class="qhead">
+      <h2>Feasible subnet addresses for 125, 60 and 60 interfaces</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 2 marks, -0.66 if wrong</span><span class="badge b-ok">Correct (+2) · 182s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C</span><span><strong>Correct:</strong> C</span><span><strong>Your time:</strong> 182 s; class average 203.52 s; attempted by 73.66 percent; most chosen option C (76.64 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Variable length subnet masks and subnet allocation. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Consider a router that interconnects three subnets: Subnet 1, Subnet 2 and Subnet 3. Suppose all of the interfaces in each of these three subnets are required to have the prefix 223.1.17/24.<br>[Also suppose that subnet-1 is required to support upto 125 interfaces and subnet-2 and 3 are each required to support upto 60 interfaces].<br>Which one of the following options represents a feasible set of subnet address / subnet mask pairs?</p><div class="opts"><div class="opt">A. 223.1.17.0 / 25 and 223.1.17.128 / 26 and 223.1.17.64 / 26</div><div class="opt">B. 223.1.17.128 / 25 and 223.1.17.192 / 26 and 223.1.17. 0 / 26</div><div class="opt key">C. 223.1.17.128 / 25 and 223.1.17.0 / 26 and 223.1.17.64 / 26 (your pick, correct)</div><div class="opt">D. 223.1.17.192 / 26 and 223.1.17.0 / 25 and 223.1.17.128 / 25</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q5)</div><dl><dt>Prefix 223.1.17/24</dt><dd>The first 24 bits (223.1.17) are fixed, leaving the last octet for subnetting.</dd><dt>Usable addresses of a subnet</dt><dd>2<sup>h</sup> &minus; 2 for h host bits, because the all-zeros address names the subnet and the all-ones address is the broadcast. Example: /25 gives 126, /26 gives 62.</dd><dt>Overlapping subnets</dt><dd>Two subnets that share an address. Not allowed, because the address would belong to two networks.</dd><dt>Block alignment</dt><dd>A block of size 2<sup>h</sup> must start at a multiple of its size. Example: a /25 starts at 0 or 128.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>All three subnets must lie inside 223.1.17.0/24, which has 256 addresses (fourth octet 0 to 255). Subnet 1 needs 125 interfaces, so it needs at least 127 addresses once the network address and the broadcast address are counted, which means a block of 128 (a /25, with 7 host bits and 126 usable addresses). Subnets 2 and 3 need 60 interfaces each, so each needs a block of 64 (a /26, with 62 usable addresses). A block of size 128 must begin at 0 or 128, and a block of size 64 at 0, 64, 128 or 192. The three blocks must not overlap. Taking the options in the order Subnet 1, Subnet 2, Subnet 3, only option C works. The program checks every option.</p>
+    <svg id="q5svg" viewBox="0 0 700 240" width="100%" role="img" aria-label="Bars showing the 256 addresses of the fourth octet. Option C divides them into 0 to 63, 64 to 127 and 128 to 255 with no overlap. Option A lists 0/25 and 64/26 which overlap."><style>#q5svg {}#q5svg text,#q5svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="20" y="20" class="b" text-anchor="start">Option C: valid, no overlap (fourth octet 0 to 255)</text><rect class="bx" x="20" y="28" width="160.0" height="42" rx="4"/><text x="100.0" y="47.0" text-anchor="middle" class="">Subnet 2</text><text x="100.0" y="62.0" text-anchor="middle" class="s">0/26: 0 to 63</text><rect class="bx" x="180.0" y="28" width="160.0" height="42" rx="4"/><text x="260.0" y="47.0" text-anchor="middle" class="">Subnet 3</text><text x="260.0" y="62.0" text-anchor="middle" class="s">64/26: 64 to 127</text><rect class="bl" x="340.0" y="28" width="320.0" height="42" rx="4"/><text x="500.0" y="47.0" text-anchor="middle" class="">Subnet 1</text><text x="500.0" y="62.0" text-anchor="middle" class="s">128/25: 128 to 255</text><text x="20" y="100" class="b" text-anchor="start">Option A: invalid, the subnets overlap</text><rect class="bl" x="20" y="108" width="320.0" height="42" rx="4"/><text x="180.0" y="127.0" text-anchor="middle" class="">Subnet 1 as listed: 0/25</text><text x="180.0" y="142.0" text-anchor="middle" class="s">0 to 127</text><rect class="bx" x="340.0" y="108" width="160.0" height="42" rx="4"/><text x="420.0" y="127.0" text-anchor="middle" class="">128/26</text><text x="420.0" y="142.0" text-anchor="middle" class="s">128 to 191</text><rect class="br" x="180.0" y="154" width="160.0" height="30" rx="4"/><text x="260.0" y="173.0" text-anchor="middle" class="">64/26: 64 to 127</text><text x="20" y="205" class="s" text-anchor="start">The listed 64/26 (red) lies inside the listed 0/25, so some addresses would belong to two subnets.</text><text x="20" y="225" class="s" text-anchor="start">Options B and D fail in the same way (128/25 contains 192/26), and D also gives subnet 1 only a /26.</text></svg>
+    <pre>import ipaddress as ip
+need = [125, 60, 60]          # interfaces needed by subnet 1, subnet 2, subnet 3
+opts = {
+ "A": ["223.1.17.0/25",   "223.1.17.128/26", "223.1.17.64/26"],
+ "B": ["223.1.17.128/25", "223.1.17.192/26", "223.1.17.0/26"],
+ "C": ["223.1.17.128/25", "223.1.17.0/26",   "223.1.17.64/26"],
+ "D": ["223.1.17.192/26", "223.1.17.0/25",   "223.1.17.128/25"],
+}
+for k, v in opts.items():
+    nets = [ip.ip_network(x) for x in v]
+    overlap = [f"{a} and {b}" for i, a in enumerate(nets) for b in nets[i+1:] if a.overlaps(b)]
+    short = [f"subnet {i+1} ({n}) has {n.num_addresses-2} usable addresses but needs {need[i]}"
+             for i, n in enumerate(nets) if n.num_addresses - 2 &lt; need[i]]
+    verdict = "feasible" if not overlap and not short else "NOT feasible"
+    print(k, verdict, "| overlaps:", overlap or "none", "| too small:", short or "none")
+
+A NOT feasible | overlaps: ['223.1.17.0/25 and 223.1.17.64/26'] | too small: none
+B NOT feasible | overlaps: ['223.1.17.128/25 and 223.1.17.192/26'] | too small: none
+C feasible | overlaps: none | too small: none
+D NOT feasible | overlaps: ['223.1.17.192/26 and 223.1.17.128/25'] | too small: ['subnet 1 (223.1.17.192/26) has 62 usable addresses but needs 125']</pre>
+    <div class="callout bug"><p><strong>Minor error in Made Easy's working:</strong> for option D the working says 'in first octet, there are just 6 bits for host, which can give maximum 61 addresses'. It means the first subnet (not the first octet), and the number of usable addresses with 6 host bits is 62, not 61. The conclusion is right: subnet 1 cannot hold 125 interfaces in a /26. Option D also fails because 192/26 lies inside 128/25. The key C is correct.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Size each subnet to the next power of two above its need plus 2, align each block to a multiple of its size, and make sure no two blocks overlap.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q5</span></div>
+  </article>
+
+  <article class="qpage brief" id="q9">
+    <div class="strap"><span>Q9 · Socket API, matching</span><span>B · 5 / 11</span></div>
+    <div class="qhead">
+      <h2>Match the socket functions of Group-A with Group-B</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-ok">Correct (+1) · 53s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C</span><span><strong>Correct:</strong> C</span><span><strong>Your time:</strong> 53 s; class average 90 s; attempted by 77.96 percent; most chosen option C (84.83 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> The socket API for TCP (see Q3). <em>Notes:</em> <code>Notes/10_computer-networks/20_transport-layer-socket-api.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><img class="qimg" style="width:auto;max-width:100%;max-height:240px" src="assets/topicwise18_computer_networks_2/q09_fig1.png" alt="Match the following functions: Group-A: A Bind, B Listen, C Connect, D Poll. Group-B: 1 Used at client side to assign a tree local port number to a socket. 2 Causes bound TCP socket to enter listening state. 3 Associates a socket with socket address structure. 4 Check the state of a socket in set of sockets. Codes: (a) 4 2 1 3, (b) 3 2 4 1, (c) 3 2 1 4, (d) 4 1 2 3."><div class="opts two-col"><div class="opt">A. (a)</div><div class="opt">B. (b)</div><div class="opt key">C. (c) (your pick, correct)</div><div class="opt">D. (d)</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q9)</div><dl><dt>Bind, Listen, Connect, Poll</dt><dd>See the terms of Q3: bind attaches an address, listen starts waiting, connect starts a client connection, poll checks socket states.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>This is the same set of socket calls as Q3, presented as a matching question. The function of each call is as follows (see the diagram on the Q3 page): <code>bind()</code> associates a socket with a socket address, which is item 3; <code>listen()</code> puts a bound TCP socket into the listening state, which is item 2; <code>connect()</code> is used on the client side and assigns a free local port, which is item 1; <code>poll()</code> checks the state of sockets, which is item 4. So A matches 3, B matches 2, C matches 1 and D matches 4, which is the code (c). You answered in 53 seconds, faster than the class average of 90 seconds, and the option was chosen by 84.83 percent of the class, so it is a well known fact and not a guess.</p>
+    <table>
+      <thead><tr><th>Code</th><th>A, B, C, D</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td>(a)</td><td>4, 2, 1, 3</td><td>Wrong, because Bind is item 3, not item 4, and Poll is item 4, not item 3.</td></tr>
+        <tr><td>(b)</td><td>3, 2, 4, 1</td><td>Wrong, because Connect is item 1, not item 4, and Poll is item 4, not item 1.</td></tr>
+        <tr><td>(c)</td><td>3, 2, 1, 4</td><td><strong>Correct.</strong></td></tr>
+        <tr><td>(d)</td><td>4, 1, 2, 3</td><td>Wrong in all four positions.</td></tr>
+      </tbody>
+    </table>
+    <div class="callout bug"><p><strong>Wording note:</strong> item 1 in the printed question reads 'assign a tree local port number'; the word 'tree' is a typing error for 'free'. Made Easy's working repeats it.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Bind attaches an address, listen waits for clients, connect starts a client connection, and poll only inspects socket states.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q9</span></div>
+  </article>
+
+  <article class="qpage brief" id="q11">
+    <div class="strap"><span>Q11 · Subnetting, last host address</span><span>B · 6 / 11</span></div>
+    <div class="qhead">
+      <h2>Which addresses can be the last host of a subnet</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 2 marks, -0.66 if wrong</span><span class="badge b-ok">Correct (+2) · 178s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B (ii) and (iii)</span><span><strong>Correct:</strong> B (ii) and (iii)</span><span><strong>Your time:</strong> 178 s; class average 188.27 s; attempted by 83.87 percent; most chosen option B (75.64 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Subnet addresses: network, host range and broadcast. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Consider the following IP addresses and which of the following IP address may represents last host of any subnet, given subnet mask is 255.255.255.224?<br>(i) 196.24.63.127<br>(ii) 196.24.63.94<br>(iii) 196.24.63.62</p><div class="opts two-col"><div class="opt">A. (i) and (ii)</div><div class="opt key">B. (ii) and (iii) (your pick, correct)</div><div class="opt">C. (i) and (iii)</div><div class="opt">D. Only (i)</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q11)</div><dl><dt>Last host of a subnet</dt><dd>The highest address that can be given to a machine: the broadcast address minus one. Example: broadcast 95 gives last host 94.</dd><dt>Broadcast address of a subnet</dt><dd>The address with all host bits set to 1. It reaches every host of the subnet and cannot be assigned to one machine.</dd><dt>Subnet mask 255.255.255.224</dt><dd>Three subnet bits in the fourth octet, blocks of 32 addresses, 30 usable hosts per subnet.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>The mask 255.255.255.224 ends in 11100000, so subnets are blocks of 256 &minus; 224 = 32 addresses in the fourth octet. The last usable host of a block is the address just below the broadcast address, which is the address just below the start of the next block. For 196.24.63.x the blocks are 0 to 31, 32 to 63, 64 to 95, 96 to 127, and so on. Address (i), 127, is the last address of the block 96 to 127, so it is the broadcast address and cannot be a host. Address (ii), 94, is one below 95, the broadcast address of the block 64 to 95, so it is the last host. Address (iii), 62, is one below 63, the broadcast address of 32 to 63, so it is also the last host. The answer is (ii) and (iii), option B.</p>
+    <svg id="q11svg" viewBox="0 0 700 220" width="100%" role="img" aria-label="Three subnets of 32 addresses: 32 to 63, 64 to 95 and 96 to 127. 62 and 94 are the last host addresses of their subnets, and 127 is the broadcast address of the third subnet."><style>#q11svg {}#q11svg text,#q11svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="20" y="20" class="s" text-anchor="start">Fourth octet with mask 255.255.255.224 (blocks of 32). Each block: network address, hosts, broadcast.</text><rect class="bw" x="20" y="34" width="90" height="40" rx="4"/><text x="65.0" y="52.0" text-anchor="middle" class="">32/27</text><text x="65.0" y="67.0" text-anchor="middle" class="s">network address</text><rect class="bx" x="110" y="34" width="440" height="40" rx="4"/><text x="330.0" y="58.0" text-anchor="middle" class="">hosts 33 to 62</text><rect class="bp" x="550" y="34" width="90" height="40" rx="4"/><text x="595.0" y="52.0" text-anchor="middle" class="">63</text><text x="595.0" y="67.0" text-anchor="middle" class="s">broadcast</text><text x="540" y="58" class="b" style="fill:#a61b1b" text-anchor="end">62 is the last host</text><rect class="bw" x="20" y="88" width="90" height="40" rx="4"/><text x="65.0" y="106.0" text-anchor="middle" class="">64/27</text><text x="65.0" y="121.0" text-anchor="middle" class="s">network address</text><rect class="bx" x="110" y="88" width="440" height="40" rx="4"/><text x="330.0" y="112.0" text-anchor="middle" class="">hosts 65 to 94</text><rect class="bp" x="550" y="88" width="90" height="40" rx="4"/><text x="595.0" y="106.0" text-anchor="middle" class="">95</text><text x="595.0" y="121.0" text-anchor="middle" class="s">broadcast</text><text x="540" y="112" class="b" style="fill:#a61b1b" text-anchor="end">94 is the last host</text><rect class="bw" x="20" y="142" width="90" height="40" rx="4"/><text x="65.0" y="160.0" text-anchor="middle" class="">96/27</text><text x="65.0" y="175.0" text-anchor="middle" class="s">network address</text><rect class="bx" x="110" y="142" width="440" height="40" rx="4"/><text x="330.0" y="166.0" text-anchor="middle" class="">hosts 97 to 126</text><rect class="bp" x="550" y="142" width="90" height="40" rx="4"/><text x="595.0" y="160.0" text-anchor="middle" class="">127</text><text x="595.0" y="175.0" text-anchor="middle" class="s">broadcast</text><text x="540" y="166" class="b" style="fill:#a61b1b" text-anchor="end">127 is not a host</text><text x="20" y="204" class="s" text-anchor="start">Red text marks the three addresses of the question: 62 and 94 can be hosts, 127 cannot.</text></svg>
+    <pre>import ipaddress as ip
+for a in ("196.24.63.127","196.24.63.94","196.24.63.62"):
+    iface = ip.ip_interface(a + "/255.255.255.224")
+    n = iface.network
+    hosts = list(n.hosts())
+    role = "network address" if iface.ip==n.network_address else "broadcast address" if iface.ip==n.broadcast_address else "last usable host" if iface.ip==hosts[-1] else "ordinary host"
+    print(a, "lies in", n, "-&gt; hosts", hosts[0], "to", hosts[-1], "-&gt;", role)
+
+196.24.63.127 lies in 196.24.63.96/27 -&gt; hosts 196.24.63.97 to 196.24.63.126 -&gt; broadcast address
+196.24.63.94 lies in 196.24.63.64/27 -&gt; hosts 196.24.63.65 to 196.24.63.94 -&gt; last usable host
+196.24.63.62 lies in 196.24.63.32/27 -&gt; hosts 196.24.63.33 to 196.24.63.62 -&gt; last usable host</pre>
+    <p>The options: A includes (i), which is a broadcast address, so it fails. C also includes (i). D is only (i), the broadcast address, so it is wrong. Your time of 178 seconds was slightly below the class average of 188 seconds.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> The last host is the broadcast address minus one. With blocks of 32, the broadcast addresses are 31, 63, 95, 127 and so on, so the last hosts are 30, 62, 94, 126.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q11</span></div>
+  </article>
+
+  <article class="qpage brief" id="q12">
+    <div class="strap"><span>Q12 · Subnetting a /16 block</span><span>B · 7 / 11</span></div>
+    <div class="qhead">
+      <h2>First and last host of the last of 510 subnets</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-ok">Correct (+1) · 146s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> D</span><span><strong>Correct:</strong> D</span><span><strong>Your time:</strong> 146 s; class average 174.51 s; attempted by 78.49 percent; most chosen option D (84.93 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Subnetting a block with a given number of subnets. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>An organization is granted the block 178.52.0.0/16, the administrator wants to create 510 subnets, what is the first and last IP address respectively in the last subnet that can be assign to the host?</p><div class="opts"><div class="opt">A. 178.52.255.120/25, 178.52.254.254/25</div><div class="opt">B. 178.52.255.129/16, 178.52.255.129/16</div><div class="opt">C. 178.52.255.128/26, 178.52.255.254/25</div><div class="opt key">D. 178.52.255.129/25, 178.52.255.254/25 (your pick, correct)</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q12)</div><dl><dt>Subnet bits</dt><dd>Bits taken from the host part to number subnets. With 9 bits there are 2<sup>9</sup> = 512 subnets.</dd><dt>Last subnet</dt><dd>The subnet whose subnet bits are all ones. Here its network address is 178.52.255.128.</dd><dt>First and last host</dt><dd>The first host is the network address plus one, and the last host is the broadcast address minus one.</dd><dt>All-zeros and all-ones subnets</dt><dd>In the original classful rules they were not allowed. Modern classless networks allow them.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>The block 178.52.0.0/16 has 16 fixed bits. To get at least 510 subnets we need 9 subnet bits, because 2<sup>8</sup> = 256 is too few and 2<sup>9</sup> = 512 is enough. The new prefix is 16 + 9 = /25, leaving 7 host bits, which is 126 usable addresses per subnet. The last subnet has all 9 subnet bits equal to 1, which gives 178.52.255.128/25 (the third octet is all ones, 255, and the first bit of the fourth octet is 1, giving 128). Its first usable host is 178.52.255.129 and its last is 178.52.255.254; 178.52.255.255 is the broadcast address. This is option D.</p>
+    <svg id="q12svg" viewBox="0 0 700 155" width="100%" role="img" aria-label="Bit layout of the last /25 subnet of 178.52.0.0/16: 16 network bits, 9 subnet bits all ones, 7 host bits."><style>#q12svg {}#q12svg text,#q12svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="20" y="20" class="s" text-anchor="start">The 32 bits of 178.52.255.128/25 (each box is one group of bits, drawn to scale: 16 + 9 + 7 = 32)</text><rect class="bl" x="20" y="30" width="320" height="44" rx="4"/><text x="180.0" y="50.0" text-anchor="middle" class="b">Network 178.52</text><text x="180.0" y="65.0" text-anchor="middle" class="s">16 bits, fixed by the block</text><rect class="bp" x="340" y="30" width="180" height="44" rx="4"/><text x="430.0" y="50.0" text-anchor="middle" class="b">Subnet bits</text><text x="430.0" y="65.0" text-anchor="middle" class="s">9 bits, all 1 = last subnet</text><rect class="bx" x="520" y="30" width="140" height="44" rx="4"/><text x="590.0" y="50.0" text-anchor="middle" class="b">Host bits</text><text x="590.0" y="65.0" text-anchor="middle" class="s">7 bits</text><text x="20" y="100" class="s" text-anchor="start">Fourth octet 128 = 10000000: its first bit belongs to the subnet, the other 7 bits are host bits.</text><text x="20" y="120" class="s" text-anchor="start">First host: host bits 0000001 give 178.52.255.129. Last host: host bits 1111110 give 178.52.255.254.</text><text x="20" y="138" class="s" text-anchor="start">Broadcast: host bits 1111111 give 178.52.255.255 (not a host).</text></svg>
+    <pre>import ipaddress as ip
+blk = ip.ip_network("178.52.0.0/16")
+need = 510
+bits = (need-1).bit_length()
+print("subnet bits for", need, "subnets:", bits, "(2^bits =", 2**bits, ") -&gt; new prefix /", 16+bits)
+subs = list(blk.subnets(prefixlen_diff=bits))
+print("number of subnets:", len(subs))
+for label, s in (("last", subs[-1]), ("second last", subs[-2]), ("first", subs[0])):
+    h = list(s.hosts())
+    print(f"{label} subnet {s}: first host {h[0]}, last host {h[-1]}, broadcast {s.broadcast_address}")
+print("hosts per subnet:", subs[0].num_addresses-2)
+print("Older rule that drops the all-zeros and all-ones subnets: usable =", 2**bits-2, "; last usable subnet:", subs[-2])
+h = list(subs[-2].hosts()); print("   its hosts:", h[0], "to", h[-1])
+
+subnet bits for 510 subnets: 9 (2^bits = 512 ) -&gt; new prefix / 25
+number of subnets: 512
+last subnet 178.52.255.128/25: first host 178.52.255.129, last host 178.52.255.254, broadcast 178.52.255.255
+second last subnet 178.52.255.0/25: first host 178.52.255.1, last host 178.52.255.126, broadcast 178.52.255.127
+first subnet 178.52.0.0/25: first host 178.52.0.1, last host 178.52.0.126, broadcast 178.52.0.127
+hosts per subnet: 126
+Older rule that drops the all-zeros and all-ones subnets: usable = 510 ; last usable subnet: 178.52.255.0/25
+   its hosts: 178.52.255.1 to 178.52.255.126</pre>
+    <div class="callout bug"><p><strong>The number 510 hints at an older rule:</strong> 510 is 2<sup>9</sup> &minus; 2, the number of subnets left when the all-zeros and all-ones subnets are thrown away, as classful subnetting did originally. Under that older rule the usable subnets would be 178.52.0.128 to 178.52.255.0 and the last usable subnet would be 178.52.255.0/25 with hosts 178.52.255.1 to 178.52.255.126 (the program prints it). None of the options gives that, so the question intends the modern rule in which every subnet is usable, with 512 subnets of which the last is 178.52.255.128/25. Made Easy's key D is consistent with that reading and we agree with it, but the wording 510 is misleading. (The statement that the older rule existed is recalled from memory.)</p></div>
+    <p>The other options fail: A starts at .120, which is not even in the last subnet and ends at 254 in the wrong third octet; B repeats one address as both first and last and uses /16; C starts at .128, the subnet address, which cannot be a host, and uses a /26. You took 146 seconds, below the class average of 175 seconds.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> The number of subnet bits is the smallest k for which 2 to the power k is at least the number of subnets. The last subnet has all subnet bits equal to 1.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q12</span></div>
+  </article>
+
+  <article class="qpage brief" id="q13">
+    <div class="strap"><span>Q13 · Addresses in one network</span><span>B · 8 / 11</span></div>
+    <div class="qhead">
+      <h2>Which addresses can be assigned in a single network</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-ok">Correct (+1) · 103s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C</span><span><strong>Correct:</strong> C</span><span><strong>Your time:</strong> 103 s; class average 75.47 s; attempted by 79.03 percent; most chosen option C (81.63 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Classful addressing and network prefixes. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Which of following IP addresses can be assigned in single network?</p><div class="opts"><div class="opt">A. 192.168.0.2, 192.168.1.4</div><div class="opt">B. 172.16.0.4, 172.17.0.5</div><div class="opt key">C. 172.18.0.5, 172.18.0.6 (your pick, correct)</div><div class="opt">D. None of these</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q13)</div><dl><dt>Network part (prefix)</dt><dd>The leading bits that identify the network. Hosts of one network share it.</dd><dt>Classful addressing</dt><dd>The original scheme with fixed masks: class A /8, class B /16, class C /24.</dd><dt>Private address ranges</dt><dd>192.168.0.0 to 192.168.255.255 (class C blocks), 172.16.0.0 to 172.31.255.255 and 10.0.0.0 to 10.255.255.255. Addresses from them are valid host addresses inside a private network.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>With classful addressing, the network part of an address is fixed by its first octet: class A (1 to 126) uses the first octet, class B (128 to 191) uses the first two octets, and class C (192 to 223) uses the first three. Two addresses can be in one network only if their network parts are equal. Option A is class C: 192.168.0 and 192.168.1 differ in the third octet, so they are in different networks. Option B is class B: 172.16 and 172.17 differ in the second octet, so they are in different networks. Option C is class B: both addresses start with 172.18, so they are in the same network. Option C is correct.</p>
+    <pre>import ipaddress as ip
+def classful(a):
+    first=int(a.split('.')[0])
+    p = 8 if first&lt;128 else 16 if first&lt;192 else 24
+    return ip.ip_network(a+f"/{p}", strict=False)
+for pair in (("192.168.0.2","192.168.1.4"),("172.16.0.4","172.17.0.5"),("172.18.0.5","172.18.0.6")):
+    n=[classful(x) for x in pair]
+    print(pair, "classful networks:", [str(x) for x in n], "same network:", n[0]==n[1])
+for pair in (("192.168.0.2","192.168.1.4"),("172.16.0.4","172.17.0.5")):
+    for p in (24,23,16,15):
+        n=[ip.ip_network(f"{x}/{p}", strict=False) for x in pair]
+        print("  classless /%d:"%p, pair, "same network:", n[0]==n[1])
+
+('192.168.0.2', '192.168.1.4') classful networks: ['192.168.0.0/24', '192.168.1.0/24'] same network: False
+('172.16.0.4', '172.17.0.5') classful networks: ['172.16.0.0/16', '172.17.0.0/16'] same network: False
+('172.18.0.5', '172.18.0.6') classful networks: ['172.18.0.0/16', '172.18.0.0/16'] same network: True
+  classless /24: ('192.168.0.2', '192.168.1.4') same network: False
+  classless /23: ('192.168.0.2', '192.168.1.4') same network: True
+  classless /16: ('192.168.0.2', '192.168.1.4') same network: True
+  classless /15: ('192.168.0.2', '192.168.1.4') same network: True
+  classless /24: ('172.16.0.4', '172.17.0.5') same network: False
+  classless /23: ('172.16.0.4', '172.17.0.5') same network: False
+  classless /16: ('172.16.0.4', '172.17.0.5') same network: False
+  classless /15: ('172.16.0.4', '172.17.0.5') same network: True</pre>
+    <div class="callout bug"><p><strong>Question depends on classful addressing:</strong> the last lines of the output show that with a classless mask, A fits one network when the mask is /23 or shorter, and B fits one network with a /15 mask. So under classless addressing the question has several valid options and 'none of these' would not be unreasonable. Made Easy intends the default classful masks, and with them only C is right. Your answer agrees with the key. Time taken 103 seconds, class average 75 seconds.</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Under classful rules, compare the network parts given by the class: one octet for A, two for B, three for C.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q13</span></div>
+  </article>
+
+  <article class="qpage brief" id="q14">
+    <div class="strap"><span>Q14 · Assignable IP addresses</span><span>B · 9 / 11</span></div>
+    <div class="qhead">
+      <h2>Which IP address cannot be assigned to a computer</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-ok">Correct (+1) · 24s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A</span><span><strong>Correct:</strong> A</span><span><strong>Your time:</strong> 24 s; class average 43.02 s; attempted by 84.95 percent; most chosen option A (86.71 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Special addresses: network address and broadcast address. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Which of following IP address cannot be assigned to the computer?</p><div class="opts two-col"><div class="opt key">A. 160.14.0.0 (your pick, correct)</div><div class="opt">B. 160.14.0.2</div><div class="opt">C. 192.168.1.4</div><div class="opt">D. 200.10.0.2</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q14)</div><dl><dt>Network address</dt><dd>The address whose host bits are all 0. It identifies the network and cannot be given to a host.</dd><dt>Broadcast address</dt><dd>The address whose host bits are all 1. It cannot be given to a host.</dd><dt>Class B</dt><dd>Addresses with first octet 128 to 191, default mask 255.255.0.0.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>An address that has all host bits equal to 0 names the network itself, and an address with all host bits equal to 1 is the broadcast address of the network. Neither can be given to a computer. The first octet 160 is in the range 128 to 191, so it is class B, and the default mask is /16: the network part is 160.14 and the host part is the last two octets. The address 160.14.0.0 has an all-zero host part, so it is the network address, option A. The other three addresses (160.14.0.2, 192.168.1.4 and 200.10.0.2) all have a host part that is neither all zeros nor all ones, so they can be assigned.</p>
+    <pre>import ipaddress as ip
+for a in ("160.14.0.0","160.14.0.2","192.168.1.4","200.10.0.2"):
+    first=int(a.split('.')[0]); p = 8 if first&lt;128 else 16 if first&lt;192 else 24
+    n=ip.ip_network(f"{a}/{p}", strict=False)
+    print(a, "class", "A" if p==8 else "B" if p==16 else "C", "network", n, "-&gt;",
+          "network address, cannot be assigned" if ip.ip_address(a)==n.network_address else
+          "broadcast address, cannot be assigned" if ip.ip_address(a)==n.broadcast_address else "usable host")
+
+160.14.0.0 class B network 160.14.0.0/16 -&gt; network address, cannot be assigned
+160.14.0.2 class B network 160.14.0.0/16 -&gt; usable host
+192.168.1.4 class C network 192.168.1.0/24 -&gt; usable host
+200.10.0.2 class C network 200.10.0.0/24 -&gt; usable host</pre>
+    <p>You answered in 24 seconds (class average 43 seconds). The speed is plausible for a one-fact question, and since 86.71 percent of the class chose A it is not a sign of a lucky guess.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Check the host part: all zeros is the network address and all ones is the broadcast address, and neither can be a host.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q14</span></div>
+  </article>
+
+  <article class="qpage brief" id="q16">
+    <div class="strap"><span>Q16 · Layers visited along a path</span><span>B · 10 / 11</span></div>
+    <div class="qhead">
+      <h2>Number of visits to the data link layer from S to D</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 1 mark, -0.33 if wrong</span><span class="badge b-ok">Correct (+1) · 17s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B (2)</span><span><strong>Correct:</strong> B (2)</span><span><strong>Your time:</strong> 17 s; class average 25.62 s; attempted by 94.62 percent; most chosen option B (90.91 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Layering and encapsulation. <em>Notes:</em> <code>Notes/10_computer-networks/02_layering-osi-tcpip.md</code>.</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>The number of times data link layer visited from source S to destination D are</p><img class="qimg" style="width:auto;max-width:100%;max-height:60px" src="assets/topicwise18_computer_networks_2/q16_fig1.png" alt="Source S connected directly to destination D by one link."><div class="opts two-col"><div class="opt">A. 1</div><div class="opt key">B. 2 (your pick, correct)</div><div class="opt">C. 3</div><div class="opt">D. None of these</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q16)</div><dl><dt>Data link layer</dt><dd>The layer that moves frames across one link. It adds a header (and trailer) at the sender and removes them at the receiver.</dd><dt>Frame</dt><dd>The data link layer's packet: a header, the data from the network layer, and a trailer.</dd><dt>Hop</dt><dd>One link between two adjacent devices. Each hop has its own frame.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>The figure shows S directly joined to D by one link, with no router between them. The sending computer builds a frame at its data link layer by adding the data link header (and trailer). The receiving computer removes that header at its own data link layer. That is one visit at the source and one visit at the destination, 2 in total, option B. If there had been routers in between, each router would visit the data link layer twice more (once to receive the frame and once to build a new one for the next link). With one link there is only one frame, built once and taken apart once.</p>
+    <svg id="q16svg" viewBox="0 0 700 226" width="100%" role="img" aria-label="Two protocol stacks, one at S and one at D, joined by a single link. The data link layer is highlighted at each: once to add the frame header and once to remove it."><style>#q16svg {}#q16svg text,#q16svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="160" y="18" class="b" text-anchor="middle">Source S</text><text x="540" y="18" class="b" text-anchor="middle">Destination D</text><rect class="bw" x="100" y="28" width="120" height="26" rx="4"/><text x="160.0" y="45.0" text-anchor="middle" class="">Application</text><rect class="bw" x="100" y="58" width="120" height="26" rx="4"/><text x="160.0" y="75.0" text-anchor="middle" class="">Transport</text><rect class="bw" x="100" y="88" width="120" height="26" rx="4"/><text x="160.0" y="105.0" text-anchor="middle" class="">Network</text><rect class="bp" x="100" y="118" width="120" height="26" rx="4"/><text x="160.0" y="135.0" text-anchor="middle" class="">Data link</text><rect class="bw" x="100" y="148" width="120" height="26" rx="4"/><text x="160.0" y="165.0" text-anchor="middle" class="">Physical</text><rect class="bw" x="480" y="28" width="120" height="26" rx="4"/><text x="540.0" y="45.0" text-anchor="middle" class="">Application</text><rect class="bw" x="480" y="58" width="120" height="26" rx="4"/><text x="540.0" y="75.0" text-anchor="middle" class="">Transport</text><rect class="bw" x="480" y="88" width="120" height="26" rx="4"/><text x="540.0" y="105.0" text-anchor="middle" class="">Network</text><rect class="bp" x="480" y="118" width="120" height="26" rx="4"/><text x="540.0" y="135.0" text-anchor="middle" class="">Data link</text><rect class="bw" x="480" y="148" width="120" height="26" rx="4"/><text x="540.0" y="165.0" text-anchor="middle" class="">Physical</text><line class="ln" x1="220" y1="161" x2="480" y2="161"/><text x="350" y="153" class="s" text-anchor="middle">link (cable or radio)</text><text x="160" y="192" class="s" text-anchor="middle">Data link layer used once, to add the frame header</text><text x="540" y="192" class="s" text-anchor="middle">Data link layer used once, to remove it</text><text x="350" y="214" class="b" text-anchor="middle">Total: 2 visits (one at S, one at D). There is no router in between.</text></svg>
+    <p>You answered in 17 seconds, a little less than the class average of 26 seconds; 90.91 percent of the class chose B and the answer can be read directly from the picture, so it is not a sign of luck.</p>
+    <div class="callout warn"><p><strong>Takeaway:</strong> On every link, the data link layer is used once at the sender and once at the receiver of that link.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q16</span></div>
+  </article>
+
+  <article class="qpage brief" id="q17">
+    <div class="strap"><span>Q17 · Routing table lookup</span><span>B · 11 / 11</span></div>
+    <div class="qhead">
+      <h2>Match destination addresses to next hops with longest prefix match</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-meta">Worth 2 marks, -0.66 if wrong</span><span class="badge b-ok">Correct (+2) · 294s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> D (2, 3, 5, 4)</span><span><strong>Correct:</strong> D (2, 3, 5, 4)</span><span><strong>Your time:</strong> 294 s; class average 285.1 s; attempted by 74.73 percent; most chosen option D (66.19 percent of students)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Forwarding with longest prefix match. <em>Notes:</em> <code>Notes/10_computer-networks/11_ipv4-addressing-classful-classless-cidr.md</code> (the longest prefix rule).</p></div>
+    <div class="qbox"><div class="qbox-label">Original Question</div><p>Consider the following routing table on an IP router:</p><img class="qimg" style="width:auto;max-width:100%;max-height:340px" src="assets/topicwise18_computer_networks_2/q17_fig1.png" alt="Routing table rows: 198.96.144.0 mask 255.255.240.0 next hop Interface-0; 198.96.192.0 mask 255.255.240.0 Interface-1; 198.96.96.0 mask 255.255.240.0 R2; 198.96.96.0 mask 255.255.224.0 R3; 0.0.0.0 Default R4. List-I: A 198.96.199.92, B 198.96.105.151, C 198.96.230.121, D 198.96.119.121. List-II: 1 Interface 0, 2 Interface 1, 3 R2, 4 R3, 5 R4. Codes (a) 1 3 5 4, (b) 1 4 2 5, (c) 2 3 4 5, (d) 2 3 5 4."><div class="opts two-col"><div class="opt">A. (a)  1, 3, 5, 4</div><div class="opt">B. (b)  1, 4, 2, 5</div><div class="opt">C. (c)  2, 3, 4, 5</div><div class="opt key">D. (d)  2, 3, 5, 4 (your pick, correct)</div></div></div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q17)</div><dl><dt>Routing table</dt><dd>A list of destination networks with a mask and a next hop. The router uses it to forward each packet.</dd><dt>Longest prefix match</dt><dd>When several rows match the destination, the row with the longest mask wins. Example: a /20 row beats a /19 row.</dd><dt>Default route (0.0.0.0 with mask 0.0.0.0)</dt><dd>A row matching every address; used only when nothing more specific matches.</dd><dt>Next hop</dt><dd>The router (or interface) to which the packet is sent next.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>For each destination address the router compares it with every row of the table using that row's mask. Rows that match are candidates, and the router picks the candidate with the <strong>longest prefix</strong> (the mask with the most 1 bits). The mask 255.255.240.0 has 20 one bits, and 255.255.224.0 has 19. Only the third octet matters, because the first two octets are 198.96 in every row and address, and the last octet is covered by zeros in the mask. The program does every comparison and the picture shows the third octet on a scale.</p>
+    <svg id="q17svg" viewBox="0 0 700 248" width="100%" role="img" aria-label="Scale drawing of the third octet. Ranges: 144 to 159 interface 0, 192 to 207 interface 1, 96 to 111 R2, 96 to 127 R3, default elsewhere. Marked values A 199, B 105, C 230 and D 119."><style>#q17svg {}#q17svg text,#q17svg .x{}text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}.s{fill:#4a6073;font-size:11px}.b{font-weight:700}.bx{fill:#eaf7f2;stroke:#00695f;stroke-width:1.4}.bl{fill:#edf5fb;stroke:#235d85;stroke-width:1.4}.bp{fill:#fff3e8;stroke:#9a4818;stroke-width:1.4}.br{fill:#fdecec;stroke:#a61b1b;stroke-width:1.4}.bw{fill:#fff;stroke:#8aa2b3;stroke-width:1.2}.ln{stroke:#235d85;stroke-width:1.6;fill:none}.ar{stroke:#172b40;stroke-width:1.4;fill:none;marker-end:url(#ah)}.dash{stroke:#a61b1b;stroke-width:1.2;stroke-dasharray:5 3;fill:none}</style><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#172b40"/></marker></defs><text x="20" y="18" class="s" text-anchor="start">Third octet of 198.96.x.y (0 to 255), drawn to scale. Mask /20 covers 16 values; mask /19 covers 32 values.</text><text x="207" y="48" class="" text-anchor="end">Interface 0 (144 to 159)</text><rect class="bw" x="215" y="30" width="440" height="26" rx="3"/><rect class="bx" x="462.5" y="30" width="27.5" height="26" rx="4"/><text x="207" y="78" class="" text-anchor="end">Interface 1 (192 to 207)</text><rect class="bw" x="215" y="60" width="440" height="26" rx="3"/><rect class="bx" x="545.0" y="60" width="27.5" height="26" rx="4"/><text x="207" y="108" class="" text-anchor="end">R2, mask /20 (96 to 111)</text><rect class="bw" x="215" y="90" width="440" height="26" rx="3"/><rect class="bl" x="380.0" y="90" width="27.5" height="26" rx="4"/><text x="207" y="138" class="" text-anchor="end">R3, mask /19 (96 to 127)</text><rect class="bw" x="215" y="120" width="440" height="26" rx="3"/><rect class="bp" x="380.0" y="120" width="55.0" height="26" rx="4"/><rect class="bx" x="215" y="150" width="440" height="26" rx="3" style="fill:#f4f8fb"/><text x="207" y="168" class="" text-anchor="end">Default route to R4 (everything)</text><line x1="557.03125" y1="26" x2="557.03125" y2="182" stroke="#a61b1b" stroke-width="1.6" stroke-dasharray="4 3"/><text x="557.03125" y="198" class="b" text-anchor="middle">A 199</text><line x1="395.46875" y1="26" x2="395.46875" y2="182" stroke="#a61b1b" stroke-width="1.6" stroke-dasharray="4 3"/><text x="391.46875" y="198" class="b" text-anchor="end">B 105</text><line x1="610.3125" y1="26" x2="610.3125" y2="182" stroke="#a61b1b" stroke-width="1.6" stroke-dasharray="4 3"/><text x="610.3125" y="198" class="b" text-anchor="middle">C 230</text><line x1="419.53125" y1="26" x2="419.53125" y2="182" stroke="#a61b1b" stroke-width="1.6" stroke-dasharray="4 3"/><text x="423.53125" y="198" class="b" text-anchor="start">D 119</text><text x="20" y="220" class="s" text-anchor="start">A 199 lies in the Interface 1 range. B 105 lies in the R2 and R3 ranges, and the longer /20 prefix wins: R2.</text><text x="20" y="236" class="s" text-anchor="start">D 119 lies only in the R3 range. C 230 matches no specific row and takes the default route.</text></svg>
+    <pre>import ipaddress as ip
+table = [("198.96.144.0","255.255.240.0","Interface 0"),
+         ("198.96.192.0","255.255.240.0","Interface 1"),
+         ("198.96.96.0","255.255.240.0","R2"),
+         ("198.96.96.0","255.255.224.0","R3"),
+         ("0.0.0.0","0.0.0.0","R4 (default)")]
+rows=[(ip.ip_network(f"{n}/{m}"),h) for n,m,h in table]
+for label,a in (("A","198.96.199.92"),("B","198.96.105.151"),("C","198.96.230.121"),("D","198.96.119.121")):
+    m=[(n,h) for n,h in rows if ip.ip_address(a) in n]
+    best=max(m,key=lambda x:x[0].prefixlen)
+    print(label,a,"matches",[f"{n} -&gt; {h}" for n,h in m],"| longest prefix:",best[0],"-&gt;",best[1])
+
+A 198.96.199.92 matches ['198.96.192.0/20 -&gt; Interface 1', '0.0.0.0/0 -&gt; R4 (default)'] | longest prefix: 198.96.192.0/20 -&gt; Interface 1
+B 198.96.105.151 matches ['198.96.96.0/20 -&gt; R2', '198.96.96.0/19 -&gt; R3', '0.0.0.0/0 -&gt; R4 (default)'] | longest prefix: 198.96.96.0/20 -&gt; R2
+C 198.96.230.121 matches ['0.0.0.0/0 -&gt; R4 (default)'] | longest prefix: 0.0.0.0/0 -&gt; R4 (default)
+D 198.96.119.121 matches ['198.96.96.0/19 -&gt; R3', '0.0.0.0/0 -&gt; R4 (default)'] | longest prefix: 198.96.96.0/19 -&gt; R3</pre>
+    <p>So A goes to Interface 1 (item 2), B to R2 (item 3), C to R4 (item 5) and D to R3 (item 4). The code is 2, 3, 5, 4, which is option (d). This agrees with the key. You took 294 seconds, about the class average of 285 seconds, which is reasonable for four lookups; the binary working of the third octet is the slow part, and the program's matching with address ranges is the quick check.</p>
+    <div class="callout bug"><p><strong>Minor errors in Made Easy's explanation:</strong> the written solution is correct in outcome but its prose refers to options (c) and (d) loosely: it says 'Option (c) does not matches with any of the address' when it is the address C of List-I, and 'Option (d) matches with R3' when it is the address D. These are addresses A to D of List-I, not answer options (a) to (d).</p></div>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Apply each mask to the destination, collect every matching row, and take the row with the longest mask. If nothing matches, use the default route.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-18 CN-2</span><span>Q17</span></div>
+  </article>
+
+  <article class="qpage" id="glossary">
+    <div class="strap"><span>CN-2 glossary, A&ndash;Z</span><span>Revision sheet</span></div>
+    <h2>CN-2 glossary, A&ndash;Z</h2>
+    <p class="deck" style="font-size:.92em">Every term defined in the terms boxes of the individual questions, in alphabetical order, with the questions in which it appears.</p>
+    <table class="gl"><thead><tr><th>Term</th><th>Definition and example</th><th>Used in</th></tr></thead><tbody><tr><th colspan="3" style="background:#eaf7f2">A</th></tr><tr><td>accept()</td><td>Takes the next completed incoming connection from a listening socket and returns a new socket for it.</td><td><a href="#q3">Q3</a></td></tr><tr><td>All-zeros and all-ones subnets</td><td>In the original classful rules they were not allowed. Modern classless networks allow them.</td><td><a href="#q12">Q12</a></td></tr><tr><td>ARP</td><td>Address Resolution Protocol. A host broadcasts the question 'who has this IP address?' and the owner replies with its MAC address.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Autonomous system</td><td>A group of networks and routers under the control of one organisation, with one routing policy. Example: the network of one internet service provider.</td><td><a href="#q4">Q4</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">B</th></tr><tr><td>Best-effort delivery</td><td>The network tries to deliver each datagram but gives no guarantee of arrival, order or absence of duplicates. Example: IPv4.</td><td><a href="#q8">Q8</a></td></tr><tr><td>BGP</td><td>Border Gateway Protocol, the path vector, interdomain routing protocol of the Internet.</td><td><a href="#q4">Q4</a></td></tr><tr><td>bind()</td><td>Associates a socket with a local address structure (IP address and port). Usually called on the server.</td><td><a href="#q3">Q3</a></td></tr><tr><td>Bind, Listen, Connect, Poll</td><td>See the terms of Q3: bind attaches an address, listen starts waiting, connect starts a client connection, poll checks socket states.</td><td><a href="#q9">Q9</a></td></tr><tr><td>Block alignment</td><td>A block of size 2<sup>h</sup> must start at a multiple of its size. Example: a /25 starts at 0 or 128.</td><td><a href="#q5">Q5</a></td></tr><tr><td>Block size</td><td>The number of addresses in one subnet, found as 256 minus the last non-255 octet of the mask. Example: 256 &minus; 240 = 16.</td><td><a href="#q10">Q10</a></td></tr><tr><td>Broadcast</td><td>A message sent to every host on the local network. DHCP Discover is a broadcast because the client does not yet know any server address.</td><td><a href="#q15">Q15</a></td></tr><tr><td>Broadcast address</td><td>The address whose host bits are all 1. It cannot be given to a host.</td><td><a href="#q14">Q14</a></td></tr><tr><td>Broadcast address of a subnet</td><td>The address with all host bits set to 1. It reaches every host of the subnet and cannot be assigned to one machine.</td><td><a href="#q11">Q11</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">C</th></tr><tr><td>Class B</td><td>Addresses with first octet 128 to 191, default mask 255.255.0.0.</td><td><a href="#q14">Q14</a></td></tr><tr><td>Classful addressing</td><td>The original scheme with fixed masks: class A /8, class B /16, class C /24.</td><td><a href="#q13">Q13</a></td></tr><tr><td>close()</td><td>Releases the socket and its resources; for TCP it also ends the connection.</td><td><a href="#q3">Q3</a></td></tr><tr><td>Congestion avoidance (additive increase)</td><td>The phase in which the window grows by one segment per round trip. Example: 19 KB, 21 KB, 23 KB with a 2 KB segment.</td><td><a href="#q6">Q6</a></td></tr><tr><td>Congestion window (cwnd)</td><td>The sender's own limit on how much unacknowledged data it may have in flight. It grows when the network seems free and shrinks when the network seems congested. Example: cwnd 38 KB means up to 38 KB may be unacknowledged.</td><td><a href="#q6">Q6</a></td></tr><tr><td>connect()</td><td>Used by a client. Picks a free local port if none is bound, and for TCP starts the three-way handshake with the server.</td><td><a href="#q3">Q3</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">D</th></tr><tr><td>Data link layer</td><td>The layer that moves frames across one link. It adds a header (and trailer) at the sender and removes them at the receiver.</td><td><a href="#q16">Q16</a></td></tr><tr><td>Default route (0.0.0.0 with mask 0.0.0.0)</td><td>A row matching every address; used only when nothing more specific matches.</td><td><a href="#q17">Q17</a></td></tr><tr><td>DF (do not fragment) flag</td><td>A header flag that forbids routers to fragment the datagram. Here it is 0, so fragmentation is allowed.</td><td><a href="#q7">Q7</a></td></tr><tr><td>DHCP</td><td>Dynamic Host Configuration Protocol. A server automatically gives a host its IP address, subnet mask, default gateway and DNS servers, for a limited lease time.</td><td><a href="#q15">Q15</a></td></tr><tr><td>Distance vector routing</td><td>Each router tells only its neighbours its table of distances; the Bellman-Ford equation updates the table. Example protocol: RIP.</td><td><a href="#q4">Q4</a></td></tr><tr><td>Dynamic allocation</td><td>The server gives out any free address from a pool, for a lease that expires. Example: a laptop in a cafe.</td><td><a href="#q15">Q15</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">E</th></tr><tr><td>Error control</td><td>Detecting and repairing lost or damaged data, usually by acknowledgements and retransmission. IPv4 does not do this for data.</td><td><a href="#q8">Q8</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">F</th></tr><tr><td>First and last host</td><td>The first host is the network address plus one, and the last host is the broadcast address minus one.</td><td><a href="#q12">Q12</a></td></tr><tr><td>Flow control</td><td>Stopping a fast sender from overwhelming a slow receiver, for example with a receive window. IPv4 has none.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Fragment data multiple of 8</td><td>The fragment offset field counts in units of 8 bytes, so every fragment except the last must carry a multiple of 8 data bytes. Example: 600 is allowed, 596 is not.</td><td><a href="#q1">Q1</a></td></tr><tr><td>Fragment offset</td><td>The position of a fragment's data inside the original datagram's data, counted in units of 8 bytes. Example: 480 bytes of data before it means offset 60.</td><td><a href="#q7">Q7</a></td></tr><tr><td>Fragment, first fragment</td><td>When an IP datagram is larger than the maximum transfer unit of a link, it is cut into smaller pieces called fragments. The first fragment has fragment offset 0 and is the only one that holds the beginning of the transport header.</td><td><a href="#q4">Q4</a></td></tr><tr><td>Fragmentation</td><td>Cutting a datagram that is larger than the MTU into smaller fragments. Fragments are reassembled only at the destination host, not by routers.</td><td><a href="#q7">Q7</a></td></tr><tr><td>Frame</td><td>The data link layer's packet: a header, the data from the network layer, and a trailer.</td><td><a href="#q16">Q16</a></td></tr><tr><td>Frame header</td><td>Bytes added by the data link layer in front of the IP datagram. They use up part of the frame but are not part of the IP datagram, so they do not count against the MTU.</td><td><a href="#q7">Q7</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">H</th></tr><tr><td>Header checksum</td><td>A 16 bit check value computed over the IPv4 header only, recalculated at every router because the TTL changes.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Header size</td><td>The IP header, 20 bytes here, copied into every fragment.</td><td><a href="#q1">Q1</a></td></tr><tr><td>Hop</td><td>One link between two adjacent devices. Each hop has its own frame.</td><td><a href="#q16">Q16</a></td></tr><tr><td>Host bits</td><td>The 0 bits of the mask. With h host bits a subnet has 2<sup>h</sup> addresses, of which 2<sup>h</sup> &minus; 2 can be given to hosts.</td><td><a href="#q10">Q10</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">I</th></tr><tr><td>ICMP</td><td>Internet Control Message Protocol. Routers and hosts use it to report errors (for example, destination unreachable or time exceeded) and for tools such as ping. Example: a router that drops a packet because its time to live reached zero sends an ICMP time exceeded message.</td><td><a href="#q4">Q4</a></td></tr><tr><td>Interdomain (exterior) routing</td><td>Routing between different autonomous systems. Example: BGP.</td><td><a href="#q4">Q4</a></td></tr><tr><td>Intradomain (interior) routing</td><td>Routing between routers inside one autonomous system. Examples: RIP and OSPF.</td><td><a href="#q4">Q4</a></td></tr><tr><td>IP datagram</td><td>The unit of data at the network layer, made of an IP header and a payload. Example: here 20 bytes of header and 920 bytes of payload give 940 bytes.</td><td><a href="#q7">Q7</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">L</th></tr><tr><td>Last host of a subnet</td><td>The highest address that can be given to a machine: the broadcast address minus one. Example: broadcast 95 gives last host 94.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Last subnet</td><td>The subnet whose subnet bits are all ones. Here its network address is 178.52.255.128.</td><td><a href="#q12">Q12</a></td></tr><tr><td>Lease time</td><td>How long a host may keep the address before it must renew it.</td><td><a href="#q15">Q15</a></td></tr><tr><td>Link state routing</td><td>Each router floods the state of its own links to all routers, so everyone holds the same map and runs Dijkstra's algorithm. Example protocol: OSPF.</td><td><a href="#q4">Q4</a></td></tr><tr><td>listen()</td><td>Marks a bound TCP socket as passive, so it waits for incoming connection requests.</td><td><a href="#q3">Q3</a></td></tr><tr><td>Longest prefix match</td><td>When several rows match the destination, the row with the longest mask wins. Example: a /20 row beats a /19 row.</td><td><a href="#q17">Q17</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">M</th></tr><tr><td>MAC address</td><td>The 48 bit hardware address of a network interface, used inside one local network. Example: 00:1A:2B:3C:4D:5E.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Manual (static) allocation</td><td>The server always gives one particular host the same address, chosen by the administrator and tied to the host's MAC address. Example: a printer that must keep its address.</td><td><a href="#q15">Q15</a></td></tr><tr><td>Maximum segment size (MSS)</td><td>The largest amount of data in one TCP segment. Here it is 2 KB, so one segment per round trip is a window of 2 KB.</td><td><a href="#q6">Q6</a></td></tr><tr><td>MF (more fragments) flag</td><td>A header flag set to 1 on every fragment except the last. It tells the receiver whether more fragments follow.</td><td><a href="#q7">Q7</a></td></tr><tr><td>MTU</td><td>Maximum transfer unit: the largest packet, header included, that a network can carry. Example: 620 bytes for network B.</td><td><a href="#q1">Q1</a></td></tr><tr><td>MTU (maximum transfer unit)</td><td>The largest IP datagram, header included, that a link can carry. It is the maximum frame size minus the frame header. Example: 1024 &minus; 14 = 1010.</td><td><a href="#q7">Q7</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">N</th></tr><tr><td>Network address</td><td>The address whose host bits are all 0. It identifies the network and cannot be given to a host.</td><td><a href="#q14">Q14</a></td></tr><tr><td>Network part (prefix)</td><td>The leading bits that identify the network. Hosts of one network share it.</td><td><a href="#q13">Q13</a></td></tr><tr><td>Next hop</td><td>The router (or interface) to which the packet is sent next.</td><td><a href="#q17">Q17</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">O</th></tr><tr><td>OSPF</td><td>Open Shortest Path First, a link state, intradomain routing protocol.</td><td><a href="#q4">Q4</a></td></tr><tr><td>Overlapping subnets</td><td>Two subnets that share an address. Not allowed, because the address would belong to two networks.</td><td><a href="#q5">Q5</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">P</th></tr><tr><td>poll()</td><td>Checks the state of one or more sockets, for example whether data can be read.</td><td><a href="#q3">Q3</a></td></tr><tr><td>Prefix 223.1.17/24</td><td>The first 24 bits (223.1.17) are fixed, leaving the last octet for subnetting.</td><td><a href="#q5">Q5</a></td></tr><tr><td>Prefix length (CIDR notation)</td><td>The number of 1 bits in the mask, written after a slash. Example: 255.255.255.240 is /28.</td><td><a href="#q10">Q10</a></td></tr><tr><td>Private address ranges</td><td>192.168.0.0 to 192.168.255.255 (class C blocks), 172.16.0.0 to 172.31.255.255 and 10.0.0.0 to 10.255.255.255. Addresses from them are valid host addresses inside a private network.</td><td><a href="#q13">Q13</a></td></tr><tr><td>Private IP address</td><td>An address from the reserved ranges that is not routed on the public Internet: 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16.</td><td><a href="#q15">Q15</a></td></tr><tr><td>Propagation time</td><td>The time a signal needs to travel along the link, one way. Here it is 100 ms.</td><td><a href="#q6">Q6</a></td></tr><tr><td>Public key encryption</td><td>Encryption with a key pair: a public key anyone may use to encrypt and a private key that only the receiver holds. Example: RSA.</td><td><a href="#q2">Q2</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">R</th></tr><tr><td>Reassembly at the destination</td><td>Fragments are put back together only by the destination host. Routers forward fragments as separate packets.</td><td><a href="#q1">Q1</a></td></tr><tr><td>Receiver window (rwnd)</td><td>The amount of free buffer space the receiver advertises in the window field of its acknowledgements. Example: rwnd 8 KB means the sender may have at most 8 KB unacknowledged.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Round trip time (RTT)</td><td>The time from sending a segment until its acknowledgement returns. With only propagation delay it equals twice the one-way propagation time. Example: 2 &times; 100 ms = 200 ms.</td><td><a href="#q6">Q6</a></td></tr><tr><td>Routing table</td><td>A list of destination networks with a mask and a next hop. The router uses it to forward each packet.</td><td><a href="#q17">Q17</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">S</th></tr><tr><td>Slow start</td><td>The phase in which the window doubles every round trip (1, 2, 4, 8 segments). It is slow only in the sense that it starts from one segment.</td><td><a href="#q6">Q6</a></td></tr><tr><td>Slow start threshold (ssthresh)</td><td>The window size at which slow start stops and congestion avoidance begins. After a timeout it is set to half of the window at the time of the timeout. Example: 38 KB gives 19 KB.</td><td><a href="#q6">Q6</a></td></tr><tr><td>Socket</td><td>An endpoint of communication, identified by an IP address and a port number. A program creates one with <code>socket()</code>.</td><td><a href="#q3">Q3</a></td></tr><tr><td>Strict source routing</td><td>An IP option in which the sender lists the exact routers the datagram must pass through, in order. If a router cannot follow the list, the datagram is dropped and ICMP reports it.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Subnet address (initial subnet)</td><td>The first address of a subnet, with all host bits 0. Example: 192.168.5.16 for the second subnet.</td><td><a href="#q10">Q10</a></td></tr><tr><td>Subnet bits</td><td>Bits taken from the host part to number subnets. With 9 bits there are 2<sup>9</sup> = 512 subnets.</td><td><a href="#q12">Q12</a></td></tr><tr><td>Subnet mask</td><td>A 32 bit pattern of 1s followed by 0s. The 1s mark the network and subnet part of an address, the 0s mark the host part. Example: 255.255.255.240 has 28 ones.</td><td><a href="#q10">Q10</a></td></tr><tr><td>Subnet mask 255.255.255.224</td><td>Three subnet bits in the fourth octet, blocks of 32 addresses, 30 usable hosts per subnet.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Symmetric encryption</td><td>Encryption where sender and receiver share one secret key. Example: AES.</td><td><a href="#q2">Q2</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">T</th></tr><tr><td>TCP header and IP header</td><td>Control information added by TCP (20 bytes here) and by IP (20 bytes here) in front of the data.</td><td><a href="#q7">Q7</a></td></tr><tr><td>Timeout</td><td>The sender waited longer than its retransmission timer for an acknowledgement. TCP treats this as a sign of heavy congestion.</td><td><a href="#q6">Q6</a></td></tr><tr><td>Total Length field</td><td>The IP header field holding the length of the whole datagram or fragment in bytes, header included.</td><td><a href="#q7">Q7</a></td></tr><tr><td>TTL (time to live)</td><td>An 8 bit header field reduced by one at every router. At zero the datagram is discarded and an ICMP time exceeded message is sent. Example: starting TTL 64 allows 64 hops.</td><td><a href="#q8">Q8</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">U</th></tr><tr><td>Unacknowledged bytes (bytes in flight)</td><td>Data the sender has sent but not yet had acknowledged: the last byte sent minus the last byte acknowledged.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Unicast, broadcast, multicast</td><td>Unicast: one sender to one receiver. Broadcast: one sender to all hosts of a network. Multicast: one sender to a chosen group of hosts. Example: a multicast address is 224.0.0.5, used by OSPF routers.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Usable addresses of a subnet</td><td>2<sup>h</sup> &minus; 2 for h host bits, because the all-zeros address names the subnet and the all-ones address is the broadcast. Example: /25 gives 126, /26 gives 62.</td><td><a href="#q5">Q5</a></td></tr></tbody></table>
+  </article>
+</main>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>

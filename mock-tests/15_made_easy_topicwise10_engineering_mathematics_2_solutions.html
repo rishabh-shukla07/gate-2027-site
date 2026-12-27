@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made Easy GATE 2026 Topicwise Test-10 · Engineering Mathematics-2 · Solutions</title>
+<style>
+  :root{
+    --ink:#172b40; --muted:#4a6073; --line:#d0dde5; --paper:#fff;
+    --teal:#00695f; --mint:#eaf7f2; --mist:#f4f8fb;
+    --amber:#9a4818; --peach:#fff3e8;
+    --red:#a61b1b; --rose:#fdecec;
+    --blue:#235d85; --sky:#edf5fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e6edf1;color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif}
+  nav{max-width:56rem;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:.82rem}
+  nav strong{margin-right:auto}
+  a{color:var(--teal);text-underline-offset:3px}
+  main{max-width:56rem;margin:0 auto 48px;padding:0 14px}
+
+  .qpage{
+    background:var(--paper);
+    padding:34px 40px 28px;
+    margin:0 0 26px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px #172b400a;
+  }
+  .strap{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+    border-top:5px solid var(--teal);padding-top:11px;margin-bottom:14px;
+    color:var(--muted);font-size:.74em;letter-spacing:.07em;font-weight:700;text-transform:uppercase
+  }
+  .strap span:first-child{color:var(--teal)}
+  .qhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h1{margin:0;color:var(--ink);font:700 2.05rem/1.12 Georgia,serif;letter-spacing:-.025em}
+  h2{margin:0;color:var(--ink);font:700 1.45rem/1.2 Georgia,serif;letter-spacing:-.02em}
+  h3{font-size:1.03em;margin:18px 0 8px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:4px}
+  .deck{margin:.5em 0 0;color:var(--muted);font-size:1.04em}
+  p{margin:8px 0}
+  ul,ol{margin:6px 0;padding-left:1.4em}
+  li{margin:5px 0}
+  code,pre{font-family:Consolas,'Courier New',monospace;font-size:.9em}
+  code{background:var(--mist);padding:1px 5px;border-radius:4px;border:1px solid #dce6ec}
+  pre{background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:11px 14px;overflow-x:auto;margin:8px 0;line-height:1.42}
+
+  .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .badge{font-size:.73em;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .b-wrong{background:var(--rose);color:var(--red);border:1px solid #f5c2c2}
+  .b-skip{background:var(--peach);color:var(--amber);border:1px solid #f3cfb2}
+  .b-meta{background:var(--sky);color:var(--blue);border:1px solid #c5dcf0}
+  .b-bug{background:#fff3cd;color:#7a5200;border:1px solid #f0d78c}
+
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+  .stat{border:1px solid var(--line);border-radius:8px;padding:11px 13px;background:var(--mist)}
+  .stat .k{font-size:.73em;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  .stat .v{font-size:1.25em;font-weight:800;color:var(--ink);margin-top:3px}
+
+  .qbox{
+    border:1px solid #c6d5df;border-radius:9px;padding:14px 16px;
+    background:#fafcfe;margin:10px 0 14px;
+  }
+  .qbox-label{font-size:.72em;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  .qimg{
+    display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:left top;
+    border-radius:6px;background:#fff;
+  }
+  .opts{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0 2px;font-size:.95em}
+  .opts.two-col{grid-template-columns:1fr 1fr}
+  .opt{padding:6px 10px;border-radius:6px;background:#fff;border:1px solid #dce6ec}
+  .opt.key{background:var(--mint);border-color:#9dd6c4;font-weight:600}
+  .opt.user-bad{background:var(--rose);border-color:#f2bcbc}
+
+  .ansbar{
+    display:flex;gap:18px;flex-wrap:wrap;
+    background:var(--mist);border:1px solid var(--line);border-radius:8px;
+    padding:8px 14px;margin:0 0 14px;font-size:.93em
+  }
+  .callout{border-left:4px solid var(--teal);background:var(--mint);padding:10px 14px;margin:14px 0 6px;border-radius:0 7px 7px 0;break-inside:avoid}
+  .callout.warn{border-left-color:var(--amber);background:var(--peach)}
+  .callout.bug{border-left-color:#b8860b;background:#fff8e1}
+  .callout p{margin:3px 0}
+
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.89em;break-inside:avoid}
+  th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--mist);font-weight:700}
+
+  .qfoot{
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);padding-top:9px;margin-top:20px;
+    color:var(--muted);font-size:.74em;letter-spacing:.06em;font-weight:700;text-transform:uppercase
+  }
+
+  @media screen and (max-width:650px){
+    .qpage{padding:20px 16px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.two-col{grid-template-columns:1fr}
+  }
+  @page{size:A4;margin:13mm 15mm 12mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:10.8pt;line-height:1.48}
+    nav{display:none}
+    main{max-width:none;margin:0;padding:0}
+    .qpage{
+      margin:0;padding:0;border:0;box-shadow:none;border-radius:0;
+      break-after:page;
+    }
+    .qpage:last-child{break-after:auto}
+    h1{font-size:22pt}
+    h2{font-size:15pt}
+    .qimg{max-height:300px}
+    .qbox{padding:11px 13px;margin:8px 0 11px}
+    .qfoot{margin-top:14px}
+  }
+
+  svg{display:block;max-width:100%;height:auto;margin:10px 0;background:#fafcfe;border:1px solid #dce6ec;border-radius:8px;break-inside:avoid}
+  img.qimg{border:1px solid #dce6ec;padding:4px}
+  .callout{overflow-wrap:anywhere}
+  @media print{ pre{break-inside:avoid;font-size:8.6pt} h3{break-after:avoid} .qpage{font-size:10pt} table{font-size:8.8pt} }
+  pre{white-space:pre-wrap;word-break:break-word}
+
+  .terms{border:1px solid #c5dcf0;background:var(--sky);border-radius:9px;padding:10px 14px;margin:10px 0 12px}
+  .terms .qbox-label{color:var(--blue)}
+  .terms dl{margin:0;display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,.68fr);gap:3px 12px;font-size:.84em;line-height:1.4}
+  .terms dt{font-weight:700;color:var(--ink)}
+  .terms dd{margin:0;color:#233a50}
+  .terms dd,.terms dt{padding:3px 0;border-top:1px solid #d9e8f4}
+  .terms dt:first-of-type,.terms dt:first-of-type+dd{border-top:0}
+  .gl{break-inside:auto}
+  .gl td:first-child{white-space:nowrap;font-weight:700;width:24%}
+  .gl td:last-child{width:11%;font-size:.9em}
+  @media print{ .terms dl{font-size:8.6pt} .gl{font-size:8.4pt} .gl tr{break-inside:avoid} }
+  @media print{ .qpage.brief{font-size:9pt;line-height:1.38} .brief pre{font-size:7.6pt;padding:7px 10px;margin:5px 0} .brief .terms dl{font-size:7.8pt} .brief .terms,.brief .qbox{padding:8px 11px;margin:6px 0 8px} .brief h3{margin:9px 0 4px} .brief svg{max-height:135px;margin:6px 0} .brief .callout{margin:8px 0 4px} .brief .qimg{max-height:90px} .brief .qfoot{margin-top:8px} .brief p{margin:5px 0} }
+  .b-ok{background:var(--mint);color:var(--teal);border:1px solid #9dd6c4}
+  svg text{font-family:'Segoe UI',Arial,sans-serif;font-size:12px;fill:#172b40}
+  svg text.s{font-size:11px;fill:#4a6073}
+  svg text.b{font-weight:700}
+  svg text.r{fill:#a61b1b}
+  svg text.t{fill:#00695f}
+  @media print{ .qfoot{margin-top:6px} .qpage>.callout:last-of-type{margin-bottom:2px} }
+  .mono{font-family:Consolas,'Courier New',monospace}
+</style>
+<meta name="portal-title" content="Engineering Mathematics-2: Full Solutions">
+<meta name="portal-description" content="Made Easy GATE 2026 Topicwise Test-10: worked solutions with verified Python demos for all 17 questions, the 8 answered wrongly or skipped in full and the 9 answered correctly briefly (determinants, maxima and minima, probability games, Bayes' theorem, inclusion-exclusion, integration, continuity, eigenvalues).">
+</head>
+<body>
+<nav aria-label="Contents"><strong>GATE 2027 · Made Easy Topicwise-10 EM-2</strong><a href="#summary">Summary</a><a href="#q2">Q2</a><a href="#q9">Q9</a><a href="#q11">Q11</a><a href="#q12">Q12</a><a href="#q13">Q13</a><a href="#q14">Q14</a><a href="#q16">Q16</a><a href="#q17">Q17</a><a href="#sectionB">Section B:</a><a href="#q1">Q1</a><a href="#q3">Q3</a><a href="#q4">Q4</a><a href="#q5">Q5</a><a href="#q6">Q6</a><a href="#q7">Q7</a><a href="#q8">Q8</a><a href="#q10">Q10</a><a href="#q15">Q15</a><a href="#glossary">Glossary</a></nav>
+<main>
+
+  <article class="qpage" id="summary">
+    <div class="strap"><span>Made Easy · GATE 2026 Topicwise Test-10</span><span>Engineering Mathematics-2 · All 17 questions</span></div>
+    <h1>Engineering Mathematics-2: Full Solutions</h1>
+    <p class="deck">One question per page for <strong>all 17 questions</strong>. <strong>Section A</strong> covers the 8 questions you answered wrongly or skipped, in full: the question as printed, a short list of terms you must know, a walkthrough that builds the answer from a concrete example with a runnable Python check, an option-by-option review, and a takeaway. <strong>Section B</strong> covers the 9 questions you answered correctly in the same structure but briefly, ending with a shortcut. An A&ndash;Z glossary closes the document.</p>
+    <div class="stats">
+      <div class="stat"><div class="k">Score</div><div class="v">13 / 25</div></div>
+      <div class="stat"><div class="k">Rank</div><div class="v">15 / 109</div></div>
+      <div class="stat"><div class="k">Percentile</div><div class="v">86.24%</div></div>
+      <div class="stat"><div class="k">Time taken</div><div class="v">44 min</div></div>
+      <div class="stat"><div class="k">Correct</div><div class="v">9</div></div>
+      <div class="stat"><div class="k">Incorrect</div><div class="v">3</div></div>
+      <div class="stat"><div class="k">Unattempted</div><div class="v">5</div></div>
+      <div class="stat"><div class="k">Sections</div><div class="v">A: 8 · B: 9</div></div>
+    </div>
+    <p style="font-size:.85em;color:var(--muted)">How the score adds up: the portal shows the marks awarded for each correct answer, namely 2 for Q1, 2 for Q3, 1 for Q4, 2 for Q5, 1 for Q6, 1 for Q7, 1 for Q8, 1 for Q10 and 2 for Q15, which total 13. The three incorrect answers (Q2, Q9 and Q17) are numerical or multiple-select questions and carry no negative marks, and skipped questions score zero, so nothing was deducted. The portal does not show the full marks of the questions you did not get right, so they are not quoted below.</p>
+
+    <h3>Question Index</h3>
+    <table>
+      <thead><tr><th>Q</th><th>Section</th><th>Status</th><th>Topic</th><th>Yours</th><th>Key</th><th>Cause of the error</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#q2">Q2</a></td><td>A</td><td>Incorrect (NAT)</td><td>Determinant of a 5 by 5 matrix</td><td>&minus;24</td><td><strong>12</strong></td><td>Your answer is exactly &minus;2 times the correct value. We cannot see your working; a likely cause is that the entry &minus;2 was multiplied in once too often (our guess). Time used: 261 seconds.</td></tr>
+        <tr><td><a href="#q9">Q9</a></td><td>A</td><td>Incorrect (MSQ)</td><td>Local maximum and minimum of a quartic</td><td>A, B</td><td><strong>A, C (disputed)</strong></td><td>Our own working gives A and B, which is what you chose. The key's option C (maximum 3.43) matches no calculation. See the answer-key note on the page.</td></tr>
+        <tr><td><a href="#q11">Q11</a></td><td>A</td><td>Skipped</td><td>Alternating game with two dice</td><td>Skipped</td><td><strong>B (31/61)</strong></td><td>Skipped after 31 seconds. A geometric series with first term 186/1296 and ratio 930/1296 gives 31/61.</td></tr>
+        <tr><td><a href="#q12">Q12</a></td><td>A</td><td>Skipped</td><td>Bayes' theorem: the student who guesses</td><td>Skipped</td><td><strong>C (5/7)</strong></td><td>Skipped after 2 seconds. It reduces to the single equation (1 &minus; p)/(1 + p) = 1/6.</td></tr>
+        <tr><td><a href="#q13">Q13</a></td><td>A</td><td>Skipped (NAT)</td><td>Three-set inclusion&ndash;exclusion: at most one symptom</td><td>Skipped</td><td><strong>0.78 to 0.82 (0.80)</strong></td><td>Skipped after 1 second. Find the overlaps and the 480 persons with no symptom, then 480 + 240 = 720 out of 900.</td></tr>
+        <tr><td><a href="#q14">Q14</a></td><td>A</td><td>Skipped</td><td>Points in four independent matches</td><td>Skipped</td><td><strong>B (0.0875)</strong></td><td>Skipped after 6 seconds. Only the totals 7 and 8 qualify: 0.025 + 0.0625.</td></tr>
+        <tr><td><a href="#q16">Q16</a></td><td>A</td><td>Skipped</td><td>Integral of 1/(1 + cos x)</td><td>Skipped</td><td><strong>A (2)</strong></td><td>You spent 106 seconds without answering. The half-angle identity gives tan(x/2), and a quick size check leaves only option A.</td></tr>
+        <tr><td><a href="#q17">Q17</a></td><td>A</td><td>Incorrect (MSQ)</td><td>Continuity of piecewise and integral functions</td><td>B, D</td><td><strong>B, C</strong></td><td>Option D has a jump at &pi;/2 (the limits are &pi;/2 and &minus;&pi;/2), and option C joins smoothly at 3&pi;/4. You picked D and left out C.</td></tr>
+        <tr><td><a href="#q1">Q1</a></td><td>B</td><td>Correct (NAT)</td><td>Mean value theorem</td><td>0.24</td><td><strong>0.22 to 0.24</strong></td><td>Correct. Solve 12c&sup2; &minus; 24c + 5 = 0 and keep the root inside (0, 1/2). Time used: 340 seconds.</td></tr>
+        <tr><td><a href="#q3">Q3</a></td><td>B</td><td>Correct</td><td>Increasing, decreasing, maxima and minima of a cubic</td><td>D</td><td><strong>D</strong></td><td>Correct. Factorise the derivative as 6(x + 1)(x &minus; 2). Time used: 164 seconds.</td></tr>
+        <tr><td><a href="#q4">Q4</a></td><td>B</td><td>Correct</td><td>Local maximum of a cubic</td><td>A</td><td><strong>A (&minus;2)</strong></td><td>Correct. The second derivative is &minus;30 at x = &minus;2. Time used: 101 seconds.</td></tr>
+        <tr><td><a href="#q5">Q5</a></td><td>B</td><td>Correct</td><td>Continuity of a piecewise function</td><td>A</td><td><strong>A</strong></td><td>Correct. The joining equations give a = &minus;1 and b = 1. Time used: 298 seconds.</td></tr>
+        <tr><td><a href="#q6">Q6</a></td><td>B</td><td>Correct</td><td>Bayes' theorem with two bags</td><td>C</td><td><strong>C (9/16)</strong></td><td>Correct. (3/14) divided by (8/21). Time used: 197 seconds.</td></tr>
+        <tr><td><a href="#q7">Q7</a></td><td>B</td><td>Correct</td><td>Third tail on the eighth toss</td><td>B</td><td><strong>B (0.082)</strong></td><td>Correct. 21 divided by 256. Time used: 148 seconds.</td></tr>
+        <tr><td><a href="#q8">Q8</a></td><td>B</td><td>Correct (NAT)</td><td>Bayes' theorem: colour blindness</td><td>0.95</td><td><strong>0.92 to 0.96</strong></td><td>Correct. 0.05 divided by 0.0525. Time used: 195 seconds.</td></tr>
+        <tr><td><a href="#q10">Q10</a></td><td>B</td><td>Correct (NAT)</td><td>Determinant from the characteristic equation</td><td>&minus;2</td><td><strong>&minus;2</strong></td><td>Correct. The product of the eigenvalues 1, 2 and &minus;1. Time used: 51 seconds.</td></tr>
+        <tr><td><a href="#q15">Q15</a></td><td>B</td><td>Correct (NAT)</td><td>Extreme points and constants</td><td>&minus;3</td><td><strong>&minus;3</strong></td><td>Correct. &alpha; = 2 and &beta; = &minus;1/2; the key has a label typo (f&prime;(&minus;2) for f&prime;(2)). Time used: 216 seconds.</td></tr>
+        </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>Patterns across these questions:</strong> (1) <strong>Q11, Q12, Q13 and Q14 are four probability and counting questions in a row that were skipped in 40 seconds in total</strong> (31, 2, 1 and 6 seconds). Each of them takes one to two minutes once started, and together they were the main loss of marks. (2) <strong>The three wrong answers cost you a lot of time</strong>: 261 seconds for Q2, 418 seconds for Q9 (the longest of the whole test) and 136 seconds for Q17. In Q9 your choice agrees with our working, so the time was not wasted by the method but by the answer key. (3) <strong>Checking a result a second way</strong> (a different row for the determinant in Q2, a size estimate in Q16, the complement in Q13) would have caught or confirmed each answer in under a minute. (4) <strong>Q9 has an answer-key problem</strong>, explained on its page.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Page 1 · Summary</span></div>
+  </article>
+
+
+  <article class="qpage" id="q2">
+    <div class="strap"><span>Q2 · Determinants, cofactor expansion</span><span>Section A · 1 / 8</span></div>
+    <div class="qhead">
+      <h2>Determinant of a 5 by 5 matrix</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-wrong">Wrong (0) · 261s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> &minus;24</span><span><strong>Correct:</strong> 12</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Determinants by cofactor expansion along a row or column with many zeros. <em>Notes:</em> <code>Notes/01_engineering-mathematics/19_determinants.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/02_determinants-and-inverses.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>The determinant of the given matrix is ____________.</p><img class="qimg" src="assets/topicwise10_engineering_mathematics_2/q02_fig1.png" alt="The 5 by 5 matrix M" style="max-height:190px"><p style="font-size:.9em;color:var(--muted)">The matrix as printed (rows from top to bottom): [0, 0, 0, 3, 0], [&minus;2, 0, 0, 2, 0], [8, &minus;1, 0, &minus;7, 2], [&minus;1, 2, 2, 3, 2], [2, 2, 3, 6, 4]. This is a numerical answer type (NAT) question: you type a number.</p>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q2)</div><dl><dt>Determinant</dt><dd>A single number computed from a square matrix. It is zero exactly when the rows of the matrix are linearly dependent. For the 2 by 2 matrix with rows [a, b] and [c, d] it is ad &minus; bc.</dd><dt>Minor M<sub>ij</sub></dt><dd>The determinant of the smaller matrix left after deleting row i and column j. Example: deleting row 1 and column 4 of the matrix here leaves a 4 by 4 matrix.</dd><dt>Cofactor sign (&minus;1)<sup>i+j</sup></dt><dd>The sign attached to the entry in row i and column j. It is plus when i + j is even and minus when i + j is odd, so the signs form a checkerboard that starts with plus in the top-left corner. The entry 3 sits in row 1, column 4, so its sign is (&minus;1)<sup>5</sup> = &minus;1.</dd><dt>Cofactor (Laplace) expansion</dt><dd>The rule det A = the sum, along any one chosen row, of (entry) &times; (cofactor sign) &times; (minor). Choosing a row with many zeros removes most terms.</dd><dt>NAT</dt><dd>Numerical answer type: the answer is typed as a number, and there is no negative marking for a wrong one.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: the 5 by 5 matrix M above. A 5 by 5 determinant has 120 terms if it is written out in full, so the plan is to use the cofactor expansion (defined in the box above) along a row that has as many zeros as possible. Row 1 is [0, 0, 0, 3, 0] and has a single non-zero entry, 3, so the expansion has only one term.</p>
+    <p><strong>Step 1.</strong> The entry 3 is in row 1, column 4, so its cofactor sign is (&minus;1)<sup>1+4</sup> = &minus;1. Deleting row 1 and column 4 leaves a 4 by 4 matrix. Therefore det M = (&minus;1) &times; 3 &times; (the determinant of that 4 by 4 matrix).</p>
+    <p><strong>Step 2.</strong> The first row of the 4 by 4 matrix is [&minus;2, 0, 0, 0], which again has a single non-zero entry. It is in row 1, column 1, so its sign is (&minus;1)<sup>2</sup> = +1. The 4 by 4 determinant is therefore (+1) &times; (&minus;2) &times; (the 3 by 3 determinant that is left).</p>
+    <p><strong>Step 3.</strong> The 3 by 3 matrix has rows [&minus;1, 0, 2], [2, 2, 2] and [2, 3, 4]. Expanding along its first row gives (&minus;1)(2&middot;4 &minus; 2&middot;3) &minus; 0 + 2(2&middot;3 &minus; 2&middot;2) = (&minus;1)(2) + 2(2) = 2.</p>
+    <p>Putting the steps together: the 4 by 4 determinant is (&minus;2) &times; 2 = &minus;4, and det M = (&minus;1) &times; 3 &times; (&minus;4) = <strong>12</strong>.</p>
+    <svg viewBox="0 0 700 190" width="100%" role="img" aria-label="Three matrices showing the expansion along row 1: the 5 by 5 matrix with row 1 and column 4 shaded, then the 4 by 4 matrix with row 1 and column 1 shaded, then the remaining 3 by 3 matrix"><rect x="20" y="20" width="180" height="26" fill="#fff3e8"/><rect x="128" y="20" width="36" height="130" fill="#fff3e8"/><rect x="128" y="20" width="36" height="26" fill="#eaf7f2" stroke="#00695f" stroke-width="2"/><path d="M25,18 H17 V152 H25" fill="none" stroke="#172b40" stroke-width="1.6"/><path d="M195,18 H203 V152 H195" fill="none" stroke="#172b40" stroke-width="1.6"/><text x="38.0" y="37.0" text-anchor="middle">0</text><text x="74.0" y="37.0" text-anchor="middle">0</text><text x="110.0" y="37.0" text-anchor="middle">0</text><text x="146.0" y="37.0" text-anchor="middle">3</text><text x="182.0" y="37.0" text-anchor="middle">0</text><text x="38.0" y="63.0" text-anchor="middle">−2</text><text x="74.0" y="63.0" text-anchor="middle">0</text><text x="110.0" y="63.0" text-anchor="middle">0</text><text x="146.0" y="63.0" text-anchor="middle">2</text><text x="182.0" y="63.0" text-anchor="middle">0</text><text x="38.0" y="89.0" text-anchor="middle">8</text><text x="74.0" y="89.0" text-anchor="middle">−1</text><text x="110.0" y="89.0" text-anchor="middle">0</text><text x="146.0" y="89.0" text-anchor="middle">−7</text><text x="182.0" y="89.0" text-anchor="middle">2</text><text x="38.0" y="115.0" text-anchor="middle">−1</text><text x="74.0" y="115.0" text-anchor="middle">2</text><text x="110.0" y="115.0" text-anchor="middle">2</text><text x="146.0" y="115.0" text-anchor="middle">3</text><text x="182.0" y="115.0" text-anchor="middle">2</text><text x="38.0" y="141.0" text-anchor="middle">2</text><text x="74.0" y="141.0" text-anchor="middle">2</text><text x="110.0" y="141.0" text-anchor="middle">3</text><text x="146.0" y="141.0" text-anchor="middle">6</text><text x="182.0" y="141.0" text-anchor="middle">4</text><text x="20" y="172" class="s">Step 1: the only non-zero entry in row 1 is 3</text><rect x="262" y="28" width="144" height="26" fill="#fff3e8"/><rect x="262" y="28" width="36" height="104" fill="#fff3e8"/><rect x="262" y="28" width="36" height="26" fill="#eaf7f2" stroke="#00695f" stroke-width="2"/><path d="M267,26 H259 V134 H267" fill="none" stroke="#172b40" stroke-width="1.6"/><path d="M401,26 H409 V134 H401" fill="none" stroke="#172b40" stroke-width="1.6"/><text x="280.0" y="45.0" text-anchor="middle">−2</text><text x="316.0" y="45.0" text-anchor="middle">0</text><text x="352.0" y="45.0" text-anchor="middle">0</text><text x="388.0" y="45.0" text-anchor="middle">0</text><text x="280.0" y="71.0" text-anchor="middle">8</text><text x="316.0" y="71.0" text-anchor="middle">−1</text><text x="352.0" y="71.0" text-anchor="middle">0</text><text x="388.0" y="71.0" text-anchor="middle">2</text><text x="280.0" y="97.0" text-anchor="middle">−1</text><text x="316.0" y="97.0" text-anchor="middle">2</text><text x="352.0" y="97.0" text-anchor="middle">2</text><text x="388.0" y="97.0" text-anchor="middle">2</text><text x="280.0" y="123.0" text-anchor="middle">2</text><text x="316.0" y="123.0" text-anchor="middle">2</text><text x="352.0" y="123.0" text-anchor="middle">3</text><text x="388.0" y="123.0" text-anchor="middle">4</text><text x="262" y="154" class="s">Step 2: row 1 has only the entry −2</text><path d="M505,34 H497 V116 H505" fill="none" stroke="#172b40" stroke-width="1.6"/><path d="M603,34 H611 V116 H603" fill="none" stroke="#172b40" stroke-width="1.6"/><text x="518.0" y="53.0" text-anchor="middle">−1</text><text x="554.0" y="53.0" text-anchor="middle">0</text><text x="590.0" y="53.0" text-anchor="middle">2</text><text x="518.0" y="79.0" text-anchor="middle">2</text><text x="554.0" y="79.0" text-anchor="middle">2</text><text x="590.0" y="79.0" text-anchor="middle">2</text><text x="518.0" y="105.0" text-anchor="middle">2</text><text x="554.0" y="105.0" text-anchor="middle">3</text><text x="590.0" y="105.0" text-anchor="middle">4</text><text x="500" y="136" class="s">Step 3: a 3 by 3 determinant</text><text x="215" y="82" class="b">→</text><text x="452" y="82" class="b">→</text><text x="20" y="178" class="s">Shaded cross: the row and column that are deleted. Green box: the entry that is multiplied by its cofactor sign.</text></svg>
+    <pre>def det(M):
+    if len(M) == 1: return M[0][0]
+    return sum((-1)**j * M[0][j] * det([r[:j] + r[j+1:] for r in M[1:]]) for j in range(len(M)))
+from fractions import Fraction
+M = [[0,0,0,3,0],[-2,0,0,2,0],[8,-1,0,-7,2],[-1,2,2,3,2],[2,2,3,6,4]]
+print(&quot;det(M) by cofactor expansion along row 1 (recursive):&quot;, det(M))
+print(&quot;3x3 minor that remains at the end:&quot;, det([[-1,0,2],[2,2,2],[2,3,4]]))
+print(&quot;4x4 minor after removing row 1 and column 4:&quot;, det([[-2,0,0,0],[8,-1,0,2],[-1,2,2,2],[2,2,3,4]]))
+print(&quot;overall: (-1)^(1+4) * 3 * (-4) =&quot;, (-1)**5 * 3 * (-4))
+# independent check: Gaussian elimination with exact fractions
+A = [[Fraction(v) for v in r] for r in M]; n = 5; d = Fraction(1)
+for c in range(n):
+    p = next((r for r in range(c, n) if A[r][c] != 0), None)
+    if p is None: d = Fraction(0); break
+    if p != c: A[c], A[p] = A[p], A[c]; d = -d
+    d *= A[c][c]
+    for r in range(c+1, n):
+        f = A[r][c] / A[c][c]
+        A[r] = [a - f*b for a, b in zip(A[r], A[c])]
+print(&quot;det(M) by row elimination (exact fractions):&quot;, d)
+print(&quot;your answer -24 divided by the correct value 12 =&quot;, Fraction(-24, 12))
+
+det(M) by cofactor expansion along row 1 (recursive): 12
+3x3 minor that remains at the end: 2
+4x4 minor after removing row 1 and column 4: -4
+overall: (-1)^(1+4) * 3 * (-4) = 12
+det(M) by row elimination (exact fractions): 12
+your answer -24 divided by the correct value 12 = -2</pre>
+    <p>Both the cofactor expansion and an independent row-elimination calculation give 12, which is the key's answer.</p>
+
+    <h3>Your answer: &minus;24</h3>
+    <p>The portal marked &minus;24 as incorrect, and because we cannot see your working, we cannot say which step went wrong. The size of the slip is worth noticing: &minus;24 is exactly the correct value 12 multiplied by &minus;2, and &minus;2 is the entry that was expanded in Step 2. This suggests the entry &minus;2 may have been multiplied in one time too many, but that is our guess, not something the data shows.</p>
+    <p>Two habits would have caught it. First, write the cofactor sign and the entry as separate factors at each step, as above, so that no factor appears twice. Second, a 5 by 5 determinant with a mostly zero row can be checked in under a minute by expanding along a different row or column (for example, column 5 has the non-zero entries 2, 2 and 4) and comparing the two results.</p>
+    <div class="callout warn"><p><strong>Time note:</strong> this question took 261 seconds, against an average of about 159 seconds for all students. The method above needs three small expansions and no arithmetic larger than 8 and 6, so the time went into the setup, not into any hard step.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> For a matrix with many zeros, expand along the row or column with the fewest non-zero entries. Write the cofactor sign (&minus;1)<sup>i+j</sup>, the entry and the smaller determinant as three separate factors at every step, then check the result by expanding along a different line.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q2</span></div>
+  </article>
+
+  <article class="qpage" id="q9">
+    <div class="strap"><span>Q9 · Maxima and minima</span><span>Section A · 2 / 8</span></div>
+    <div class="qhead">
+      <h2>Local maximum and minimum of a quartic on (0, 2)</h2>
+      <div class="badges"><span class="badge b-meta">MSQ</span><span class="badge b-wrong">Wrong (0) · 418s</span><span class="badge b-bug">Key disputed</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A, B</span><span><strong>Key:</strong> A, C</span><span><strong>Our working:</strong> A, B</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Local maxima and minima using the first and second derivatives. <em>Notes:</em> <code>Notes/01_engineering-mathematics/27_maxima-and-minima.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/11_calculus-for-gate.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Find the maximum and minimum values of 3x<sup>4</sup> &minus; 2x<sup>3</sup> &minus; 6x<sup>2</sup> + 6x + 1 in the interval (0, 2).</p><div class="opts"><div class="opt key">A. Maximum value is 2.43 <em>(key: correct; you chose it)</em></div><div class="opt user-bad">B. Minimum value is 2 <em>(you chose it; the key does not include it, but our working shows it is true)</em></div><div class="opt key">C. Maximum value is 3.43 <em>(key: correct; you did not choose it)</em></div><div class="opt">D. Minimum value is 6</div></div><p style="font-size:.9em;color:var(--muted)">This is a multiple select question (MSQ): more than one option can be correct. The key lists A and C. Our own working supports A and B (see the box below).</p>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q9)</div><dl><dt>Interval (0, 2)</dt><dd>The open interval: all real numbers strictly between 0 and 2. The end points 0 and 2 are not included, so a value reached only at an end point does not count.</dd><dt>Critical point</dt><dd>A point where the derivative f&prime;(x) is zero. A maximum or a minimum inside an interval can only occur at a critical point (or at an end point that belongs to the interval).</dd><dt>Local maximum / local minimum</dt><dd>A point where the function is higher (or lower) than at every nearby point. A local value is not necessarily the largest or smallest value on the whole interval. Example: x<sup>2</sup> has a local minimum of 0 at x = 0.</dd><dt>Second derivative test</dt><dd>At a critical point c, if f&Prime;(c) is negative then c is a local maximum, and if f&Prime;(c) is positive then c is a local minimum. If it is zero the test does not decide.</dd><dt>MSQ</dt><dd>Multiple select question: one or more options are correct, and full marks need exactly the correct set. There is no negative marking.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: f(x) = 3x<sup>4</sup> &minus; 2x<sup>3</sup> &minus; 6x<sup>2</sup> + 6x + 1 on the open interval (0, 2). The method is to find where the slope is zero and classify each such point.</p>
+    <p><strong>Step 1, the slope.</strong> f&prime;(x) = 12x<sup>3</sup> &minus; 6x<sup>2</sup> &minus; 12x + 6. Trying x = 1 gives 12 &minus; 6 &minus; 12 + 6 = 0, so (x &minus; 1) is a factor. Dividing it out gives f&prime;(x) = 6(x &minus; 1)(x + 1)(2x &minus; 1). The slope is zero at x = &minus;1, x = 1/2 and x = 1. The point x = &minus;1 lies outside (0, 2), so only x = 1/2 and x = 1 are candidates.</p>
+    <p><strong>Step 2, classify.</strong> The second derivative is f&Prime;(x) = 36x<sup>2</sup> &minus; 12x &minus; 12. At x = 1/2 it equals 9 &minus; 6 &minus; 12 = &minus;9, which is negative, so x = 1/2 is a local maximum. At x = 1 it equals 36 &minus; 12 &minus; 12 = 12, which is positive, so x = 1 is a local minimum.</p>
+    <p><strong>Step 3, the values.</strong> f(1/2) = 3/16 &minus; 2/8 &minus; 6/4 + 3 + 1 = 39/16 = 2.4375 and f(1) = 3 &minus; 2 &minus; 6 + 6 + 1 = 2.</p>
+    <svg viewBox="0 0 700 270" width="100%" role="img" aria-label="Two graphs of the function. The left graph shows x from 0 to 2 and rises steeply to 21 at x equal to 2. The right graph zooms in on x from 0.2 to 1.4 and shows a local maximum 2.4375 at x equal to one half and a local minimum 2 at x equal to 1.">
+      <line x1="40" y1="230" x2="320" y2="230" stroke="#4a6073"/><line x1="40" y1="20" x2="40" y2="230" stroke="#4a6073"/>
+      <text x="40" y="248" class="s">0</text><text x="106" y="248" class="s">0.5</text><text x="176" y="248" class="s">1</text><text x="246" y="248" class="s">1.5</text><text x="312" y="248" class="s">2</text>
+      <text x="8" y="233" class="s">0</text><text x="4" y="40" class="s">21</text>
+      <path d="M40.0,220.5 L41.4,219.9 L42.8,219.4 L44.2,218.8 L45.6,218.3 L47.0,217.8 L48.4,217.3 L49.8,216.8 L51.2,216.3 L52.6,215.8 L54.0,215.4 L55.4,214.9 L56.8,214.5 L58.2,214.1 L59.6,213.7 L61.0,213.3 L62.4,212.9 L63.8,212.5 L65.2,212.2 L66.6,211.8 L68.0,211.5 L69.4,211.2 L70.8,210.9 L72.2,210.6 L73.6,210.3 L75.0,210.0 L76.4,209.7 L77.8,209.5 L79.2,209.3 L80.6,209.0 L82.0,208.8 L83.4,208.6 L84.8,208.4 L86.2,208.2 L87.6,208.1 L89.0,207.9 L90.4,207.8 L91.8,207.6 L93.2,207.5 L94.6,207.4 L96.0,207.3 L97.4,207.2 L98.8,207.1 L100.2,207.1 L101.6,207.0 L103.0,207.0 L104.4,206.9 L105.8,206.9 L107.2,206.9 L108.6,206.8 L110.0,206.8 L111.4,206.8 L112.8,206.9 L114.2,206.9 L115.6,206.9 L117.0,206.9 L118.4,207.0 L119.8,207.0 L121.2,207.1 L122.6,207.2 L124.0,207.2 L125.4,207.3 L126.8,207.4 L128.2,207.5 L129.6,207.6 L131.0,207.7 L132.4,207.8 L133.8,207.9 L135.2,208.0 L136.6,208.1 L138.0,208.2 L139.4,208.3 L140.8,208.4 L142.2,208.6 L143.6,208.7 L145.0,208.8 L146.4,208.9 L147.8,209.1 L149.2,209.2 L150.6,209.3 L152.0,209.4 L153.4,209.6 L154.8,209.7 L156.2,209.8 L157.6,209.9 L159.0,210.0 L160.4,210.1 L161.8,210.2 L163.2,210.3 L164.6,210.4 L166.0,210.5 L167.4,210.6 L168.8,210.7 L170.2,210.8 L171.6,210.8 L173.0,210.9 L174.4,210.9 L175.8,211.0 L177.2,211.0 L178.6,211.0 L180.0,211.0 L181.4,211.0 L182.8,211.0 L184.2,210.9 L185.6,210.9 L187.0,210.8 L188.4,210.8 L189.8,210.7 L191.2,210.6 L192.6,210.5 L194.0,210.3 L195.4,210.2 L196.8,210.0 L198.2,209.8 L199.6,209.6 L201.0,209.4 L202.4,209.1 L203.8,208.9 L205.2,208.6 L206.6,208.3 L208.0,207.9 L209.4,207.6 L210.8,207.2 L212.2,206.7 L213.6,206.3 L215.0,205.8 L216.4,205.3 L217.8,204.8 L219.2,204.3 L220.6,203.7 L222.0,203.1 L223.4,202.4 L224.8,201.8 L226.2,201.0 L227.6,200.3 L229.0,199.5 L230.4,198.7 L231.8,197.9 L233.2,197.0 L234.6,196.0 L236.0,195.1 L237.4,194.1 L238.8,193.0 L240.2,191.9 L241.6,190.8 L243.0,189.6 L244.4,188.4 L245.8,187.2 L247.2,185.8 L248.6,184.5 L250.0,183.1 L251.4,181.6 L252.8,180.1 L254.2,178.6 L255.6,177.0 L257.0,175.3 L258.4,173.6 L259.8,171.9 L261.2,170.1 L262.6,168.2 L264.0,166.3 L265.4,164.3 L266.8,162.2 L268.2,160.1 L269.6,158.0 L271.0,155.7 L272.4,153.5 L273.8,151.1 L275.2,148.7 L276.6,146.2 L278.0,143.6 L279.4,141.0 L280.8,138.3 L282.2,135.6 L283.6,132.7 L285.0,129.8 L286.4,126.9 L287.8,123.8 L289.2,120.7 L290.6,117.5 L292.0,114.2 L293.4,110.8 L294.8,107.4 L296.2,103.9 L297.6,100.3 L299.0,96.6 L300.4,92.8 L301.8,89.0 L303.2,85.0 L304.6,81.0 L306.0,76.9 L307.4,72.7 L308.8,68.4 L310.2,64.0 L311.6,59.5 L313.0,54.9 L314.4,50.2 L315.8,45.4 L317.2,40.6 L318.6,35.6 L320.0,30.5" fill="none" stroke="#235d85" stroke-width="2.2"/>
+      <circle cx="40" cy="220.5" r="4" fill="#fff" stroke="#235d85" stroke-width="1.6"/><circle cx="320" cy="30.5" r="4" fill="#fff" stroke="#235d85" stroke-width="1.6"/>
+      <text x="50" y="248" class="s" style="display:none">.</text>
+      <text x="60" y="30" class="b">The whole interval (0, 2)</text>
+      <text x="48" y="205" class="s">open end, f = 1</text><text x="186" y="52" class="s">open end, f = 21</text>
+      <rect x="375" y="30" width="305" height="205" fill="none" stroke="#d0dde5" stroke-dasharray="4 3"/>
+      <path d="M390.0,194.7 L391.2,190.6 L392.3,186.6 L393.5,182.7 L394.7,178.9 L395.8,175.1 L397.0,171.4 L398.2,167.8 L399.3,164.3 L400.5,160.8 L401.7,157.5 L402.8,154.1 L404.0,150.9 L405.2,147.8 L406.3,144.7 L407.5,141.7 L408.7,138.8 L409.8,135.9 L411.0,133.1 L412.2,130.4 L413.3,127.8 L414.5,125.2 L415.7,122.8 L416.8,120.4 L418.0,118.0 L419.2,115.7 L420.3,113.6 L421.5,111.4 L422.7,109.4 L423.8,107.4 L425.0,105.5 L426.2,103.6 L427.3,101.9 L428.5,100.2 L429.7,98.5 L430.8,97.0 L432.0,95.5 L433.2,94.0 L434.3,92.7 L435.5,91.4 L436.7,90.2 L437.8,89.0 L439.0,87.9 L440.2,86.9 L441.3,85.9 L442.5,85.0 L443.7,84.1 L444.8,83.4 L446.0,82.6 L447.2,82.0 L448.3,81.4 L449.5,80.8 L450.7,80.4 L451.8,79.9 L453.0,79.6 L454.2,79.3 L455.3,79.0 L456.5,78.8 L457.7,78.7 L458.8,78.6 L460.0,78.6 L461.2,78.6 L462.3,78.7 L463.5,78.8 L464.7,79.0 L465.8,79.2 L467.0,79.5 L468.2,79.9 L469.3,80.2 L470.5,80.7 L471.7,81.1 L472.8,81.7 L474.0,82.2 L475.2,82.8 L476.3,83.5 L477.5,84.2 L478.7,84.9 L479.8,85.7 L481.0,86.5 L482.2,87.4 L483.3,88.3 L484.5,89.2 L485.7,90.2 L486.8,91.2 L488.0,92.2 L489.2,93.3 L490.3,94.4 L491.5,95.5 L492.7,96.7 L493.8,97.9 L495.0,99.1 L496.2,100.3 L497.3,101.6 L498.5,102.9 L499.7,104.2 L500.8,105.6 L502.0,106.9 L503.2,108.3 L504.3,109.7 L505.5,111.2 L506.7,112.6 L507.8,114.1 L509.0,115.5 L510.2,117.0 L511.3,118.5 L512.5,120.1 L513.7,121.6 L514.8,123.1 L516.0,124.7 L517.2,126.2 L518.3,127.8 L519.5,129.3 L520.7,130.9 L521.8,132.5 L523.0,134.0 L524.2,135.6 L525.3,137.1 L526.5,138.7 L527.7,140.3 L528.8,141.8 L530.0,143.4 L531.2,144.9 L532.3,146.4 L533.5,147.9 L534.7,149.4 L535.8,150.9 L537.0,152.4 L538.2,153.8 L539.3,155.3 L540.5,156.7 L541.7,158.1 L542.8,159.5 L544.0,160.8 L545.2,162.1 L546.3,163.4 L547.5,164.7 L548.7,165.9 L549.8,167.1 L551.0,168.3 L552.2,169.5 L553.3,170.6 L554.5,171.6 L555.7,172.6 L556.8,173.6 L558.0,174.6 L559.2,175.5 L560.3,176.3 L561.5,177.1 L562.7,177.9 L563.8,178.6 L565.0,179.2 L566.2,179.8 L567.3,180.4 L568.5,180.9 L569.7,181.3 L570.8,181.6 L572.0,181.9 L573.2,182.2 L574.3,182.4 L575.5,182.5 L576.7,182.5 L577.8,182.5 L579.0,182.4 L580.2,182.2 L581.3,181.9 L582.5,181.6 L583.7,181.2 L584.8,180.7 L586.0,180.1 L587.2,179.4 L588.3,178.6 L589.5,177.8 L590.7,176.8 L591.8,175.8 L593.0,174.7 L594.2,173.5 L595.3,172.1 L596.5,170.7 L597.7,169.2 L598.8,167.5 L600.0,165.8 L601.2,164.0 L602.3,162.0 L603.5,159.9 L604.7,157.7 L605.8,155.4 L607.0,153.0 L608.2,150.4 L609.3,147.8 L610.5,145.0 L611.7,142.1 L612.8,139.0 L614.0,135.8 L615.2,132.5 L616.3,129.1 L617.5,125.5 L618.7,121.7 L619.8,117.9 L621.0,113.8 L622.2,109.7 L623.3,105.4 L624.5,100.9 L625.7,96.3 L626.8,91.5 L628.0,86.6 L629.2,81.5 L630.3,76.2 L631.5,70.8 L632.7,65.2 L633.8,59.5 L635.0,53.5 L636.2,47.4 L637.3,41.2 L638.5,34.7 L639.7,28.1 L640.8,21.3 L642.0,14.3 L643.2,7.1 L644.3,-0.3 L645.5,-7.9 L646.7,-15.6 L647.8,-23.6 L649.0,-31.8 L650.2,-40.1 L651.3,-48.7 L652.5,-57.5 L653.7,-66.5 L654.8,-75.7 L656.0,-85.1 L657.2,-94.7 L658.3,-104.6 L659.5,-114.7 L660.7,-125.0 L661.8,-135.5 L663.0,-146.2 L664.2,-157.2 L665.3,-168.4 L666.5,-179.9 L667.7,-191.6 L668.8,-203.6 L670.0,-215.7" fill="none" stroke="#235d85" stroke-width="2.2"/>
+      <line x1="460.0" y1="78.6" x2="460.0" y2="230" stroke="#a61b1b" stroke-dasharray="3 3"/>
+      <line x1="576.7" y1="182.5" x2="576.7" y2="230" stroke="#00695f" stroke-dasharray="3 3"/>
+      <circle cx="460.0" cy="78.6" r="5" fill="#a61b1b"/><circle cx="576.7" cy="182.5" r="5" fill="#00695f"/>
+      <text x="390.0" y="68.6" class="b r">local maximum 2.4375</text>
+      <text x="564.7" y="206.5" class="b t">local minimum 2</text>
+      <text x="450.0" y="248" class="s">x = 0.5</text><text x="568.7" y="248" class="s">x = 1</text>
+      <text x="385" y="262" class="s">Zoomed view: x from 0.2 to 1.4, vertical axis from 1.8 to 2.6</text>
+    </svg>
+    <pre>from fractions import Fraction as F
+f   = lambda x: 3*x**4 - 2*x**3 - 6*x**2 + 6*x + 1
+fp  = lambda x: 12*x**3 - 6*x**2 - 12*x + 6
+fpp = lambda x: 36*x**2 - 12*x - 12
+print(&quot;critical points are the roots of f&#x27;(x) = 6(x-1)(x+1)(2x-1):&quot;)
+for c in (F(-1), F(1, 2), F(1)):
+    kind = &quot;maximum&quot; if fpp(c) &lt; 0 else &quot;minimum&quot;
+    print(f&quot;  x = {str(c):&gt;4}  f&#x27; = {fp(c)}  f&#x27;&#x27; = {fpp(c):&gt;3}  f = {str(f(c)):&gt;5} = {float(f(c)):.4f}  local {kind}&quot;
+          + (&quot;&quot; if 0 &lt; c &lt; 2 else &quot;  (outside the interval (0, 2))&quot;))
+xs = [i / 10000 for i in range(1, 20000)]
+print(&quot;largest value on a fine grid inside (0, 2):&quot;, round(max(f(x) for x in xs), 3), &quot;(near x = 2, never reached)&quot;)
+print(&quot;smallest value on a fine grid inside (0, 2):&quot;, round(min(f(x) for x in xs), 3), &quot;(near x = 0, never reached)&quot;)
+turn = [x for a, x, b in zip(xs, xs[1:], xs[2:]) if (f(x) - f(a)) * (f(b) - f(x)) &lt; 0]
+print(&quot;points where the grid values switch from rising to falling or back:&quot;, [round(x, 3) for x in turn])
+print(&quot;2.4375 to two decimals: rounded&quot;, round(2.4375, 2), &quot;| truncated&quot;, int(2.4375 * 100) / 100)
+
+critical points are the roots of f&#x27;(x) = 6(x-1)(x+1)(2x-1):
+  x =   -1  f&#x27; = 0  f&#x27;&#x27; =  36  f =    -6 = -6.0000  local minimum  (outside the interval (0, 2))
+  x =  1/2  f&#x27; = 0  f&#x27;&#x27; =  -9  f = 39/16 = 2.4375  local maximum
+  x =    1  f&#x27; = 0  f&#x27;&#x27; =  12  f =     2 = 2.0000  local minimum
+largest value on a fine grid inside (0, 2): 20.995 (near x = 2, never reached)
+smallest value on a fine grid inside (0, 2): 1.001 (near x = 0, never reached)
+points where the grid values switch from rising to falling or back: [0.5, 1.0]
+2.4375 to two decimals: rounded 2.44 | truncated 2.43</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A. Maximum value is 2.43</strong> is accepted. The local maximum is 2.4375, which is 2.43 when the digits after the second decimal place are cut off and 2.44 when the value is rounded. The key evidently cuts the digits off.</li>
+      <li><strong>B. Minimum value is 2</strong> is true: the local minimum is exactly f(1) = 2. You chose it, and our working agrees with you.</li>
+      <li><strong>C. Maximum value is 3.43</strong> is false. The only local maximum inside (0, 2) is 2.4375, and no point of the curve in the zoomed picture reaches 3.43. Options A and C also cannot both be true, because they give two different values for the same maximum.</li>
+      <li><strong>D. Minimum value is 6</strong> is false: the function never takes the value 6 at a local minimum, because its local minimum value is 2.</li>
+    </ul>
+    <div class="callout bug"><p><strong>Disagreement with the answer key.</strong> The key says A and C. Our working gives A and B, which is exactly the set you chose, yet the portal marked it incorrect. We believe the key is wrong for two reasons: the value 3.43 appears nowhere in the calculation (the solution that Made Easy prints itself ends with the maximum 2 7/16 = 2.4375 and the minimum 2, and so supports A and B, not C).</p>
+    <p>The wording of the question is also loose. On the open interval (0, 2) the function has no largest value, because it climbs towards 21 as x approaches 2 without ever reaching it, and it has no smallest value either, because it falls towards 1 as x approaches 0. So "maximum" and "minimum" can only mean the local maximum and local minimum, as the printed solution assumes. We could not check how the portal scored this question beyond the status "Incorrect"; we suggest using the portal's Report Solution button for it.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> Set the first derivative to zero, discard the roots outside the interval, then use the sign of the second derivative to classify each remaining root. Always evaluate the function at the point to get the value. When a key and a careful calculation disagree, trust the calculation and report the question.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q9</span></div>
+  </article>
+
+  <article class="qpage" id="q11">
+    <div class="strap"><span>Q11 · Probability, geometric series</span><span>Section A · 3 / 8</span></div>
+    <div class="qhead">
+      <h2>Two players alternate throws until someone wins</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 31s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B (31/61)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Probability of a repeating game, using independent events and an infinite geometric series. <em>Notes:</em> <code>Notes/01_engineering-mathematics/30_basic-probability-sample-spaces-events-axioms.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/07_probability-random-variables-expectation.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A and B throw alternatively a pair of dice. A wins if he throws 6 before B throws 7 and B wins if he throws 7 before A throws 6. If A starts the game, then the probability that B wins the game is</p><div class="opts two-col"><div class="opt">A. 5/6</div><div class="opt key">B. 31/61</div><div class="opt">C. 30/61</div><div class="opt">D. 36/71</div></div><p style="font-size:.9em;color:var(--muted)">The options are fractions printed as images on the portal; they are transcribed here and match the screenshot.</p>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q11)</div><dl><dt>Throwing a pair of dice</dt><dd>Two six-sided dice are rolled together. There are 6 &times; 6 = 36 equally likely outcomes. &ldquo;Throws 6&rdquo; means that the two numbers add up to 6.</dd><dt>Independent events</dt><dd>Events where the result of one does not change the probability of the other. Each throw of the dice is independent of every earlier throw, so probabilities of successive throws multiply.</dd><dt>Alternating game</dt><dd>The players take turns: A, then B, then A again, and so on, until someone wins.</dd><dt>Infinite geometric series</dt><dd>The sum a + ar + ar<sup>2</sup> + &hellip; equals a/(1 &minus; r) when r is between &minus;1 and 1. Example: 1 + 1/2 + 1/4 + &hellip; = 2.</dd><dt>Complement</dt><dd>The probability that an event does not happen: 1 minus the probability that it happens. Example: A fails to throw 6 with probability 1 &minus; 5/36 = 31/36.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: one round of the game consists of A throwing and then B throwing. Counting the pairs of numbers on two dice: a total of 6 can be made in 5 ways, namely (1, 5), (2, 4), (3, 3), (4, 2) and (5, 1), so A succeeds with probability 5/36. A total of 7 can be made in 6 ways, namely (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) and (6, 1), so B succeeds with probability 6/36.</p>
+    <p>For B to win in the first round, A must fail (probability 31/36) and then B must succeed (probability 6/36), which gives (31/36) &times; (6/36) = 186/1296. If neither player succeeds in the round, which has probability (31/36) &times; (30/36) = 930/1296, the game is in exactly the same position as at the start, because the dice have no memory. So B can also win in the second round, the third round and so on, and each later round is reduced by the same factor 930/1296.</p>
+    <p>P(B wins) = (186/1296) &times; (1 + r + r<sup>2</sup> + &hellip;) where r = 930/1296. The geometric series equals 1/(1 &minus; r) = 1296/366, so P(B wins) = 186/366 = <strong>31/61</strong>.</p>
+    <svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Flow chart of the game. A throws; with probability 5/36 A wins; otherwise B throws; with probability 6/36 B wins; otherwise the game returns to A.">
+      <defs><marker id="ah11" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6073"/></marker></defs>
+      <rect x="40" y="70" width="170" height="54" rx="8" fill="#edf5fb" stroke="#235d85"/><text x="125" y="93" text-anchor="middle" class="b">A throws two dice</text><text x="125" y="111" text-anchor="middle" class="s">A needs a total of 6</text>
+      <rect x="400" y="70" width="170" height="54" rx="8" fill="#edf5fb" stroke="#235d85"/><text x="485" y="93" text-anchor="middle" class="b">B throws two dice</text><text x="485" y="111" text-anchor="middle" class="s">B needs a total of 7</text>
+      <line x1="210" y1="97" x2="398" y2="97" stroke="#4a6073" marker-end="url(#ah11)"/><text x="304" y="88" text-anchor="middle" class="s">A fails: 31/36</text>
+      <line x1="125" y1="124" x2="125" y2="178" stroke="#4a6073" marker-end="url(#ah11)"/><text x="133" y="155" class="s">total is 6: 5/36</text>
+      <line x1="485" y1="124" x2="485" y2="178" stroke="#4a6073" marker-end="url(#ah11)"/><text x="493" y="155" class="s">total is 7: 6/36</text>
+      <rect x="40" y="180" width="170" height="40" rx="8" fill="#fdecec" stroke="#a61b1b"/><text x="125" y="205" text-anchor="middle" class="b r">A wins</text>
+      <rect x="400" y="180" width="170" height="40" rx="8" fill="#eaf7f2" stroke="#00695f"/><text x="485" y="205" text-anchor="middle" class="b t">B wins (the question)</text>
+      <path d="M570,97 H640 V34 H125 V68" fill="none" stroke="#4a6073" marker-end="url(#ah11)"/>
+      <text x="383" y="28" text-anchor="middle" class="s">B fails: 30/36, and the game starts again with A</text>
+    </svg>
+    <pre>from fractions import Fraction as F
+import random
+six = sum(1 for a in range(1, 7) for b in range(1, 7) if a + b == 6)
+seven = sum(1 for a in range(1, 7) for b in range(1, 7) if a + b == 7)
+pa, pb = F(six, 36), F(seven, 36)
+print(&quot;ways to make 6:&quot;, six, &quot;| ways to make 7:&quot;, seven)
+r = (1 - pa) * (1 - pb)
+print(&quot;one full round fails for both players with probability&quot;, r, &quot;=&quot;, float(r))
+b_wins = (1 - pa) * pb / (1 - r)
+a_wins = pa / (1 - r)
+print(&quot;P(B wins) =&quot;, b_wins, &quot;=&quot;, round(float(b_wins), 4), &quot;| P(A wins) =&quot;, a_wins, &quot;| total =&quot;, a_wins + b_wins)
+partial = sum((1 - pa) * pb * r**k for k in range(6))
+print(&quot;P(B wins) from the first 6 rounds only:&quot;, round(float(partial), 4))
+random.seed(1); N = 200000; wins = 0
+for _ in range(N):
+    while True:
+        if random.randint(1, 6) + random.randint(1, 6) == 6: break
+        if random.randint(1, 6) + random.randint(1, 6) == 7: wins += 1; break
+print(&quot;simulation of&quot;, N, &quot;games: B won&quot;, wins / N)
+
+ways to make 6: 5 | ways to make 7: 6
+one full round fails for both players with probability 155/216 = 0.7175925925925926
+P(B wins) = 31/61 = 0.5082 | P(A wins) = 30/61 | total = 1
+P(B wins) from the first 6 rounds only: 0.4388
+simulation of 200000 games: B won 0.50539</pre>
+    <p>The exact fractions give 31/61, and A and B together win with probability 1, so the game always ends. The simulation (0.505) agrees with 31/61 = 0.508 within the expected random fluctuation for 200,000 games.</p>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (5/6)</strong> is the probability that a single throw of B is <em>not</em> a total of 7. It ignores A's turns completely, so it cannot be the answer.</li>
+      <li><strong>B (31/61)</strong> is correct, as computed above.</li>
+      <li><strong>C (30/61)</strong> is the probability that A wins, as the output above shows. It is the trap for a reader who sets up the series for the wrong player. The two probabilities add up to 61/61.</li>
+      <li><strong>D (36/71)</strong> could not be reproduced from any natural calculation we tried, so we cannot name the slip behind it. Its decimal value, 0.507, is close to the correct 0.508 but is a different number, so only exact arithmetic separates them.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Time note:</strong> you spent 31 seconds on this question and skipped it. Setting it up takes about a minute once you recognise the pattern &ldquo;players alternate until someone succeeds&rdquo;.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> In an alternating game, compute the probability that the player you want wins in round 1, then multiply by 1/(1 &minus; r), where r is the probability that nobody wins in a round. The probabilities of the two players winning must add up to 1; use that as a check.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q11</span></div>
+  </article>
+
+  <article class="qpage" id="q12">
+    <div class="strap"><span>Q12 · Conditional probability, Bayes' theorem</span><span>Section A · 4 / 8</span></div>
+    <div class="qhead">
+      <h2>Bayes' theorem: the student who guesses</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 2s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> C (5/7)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Conditional probability and Bayes' theorem. <em>Notes:</em> <code>Notes/01_engineering-mathematics/31_conditional-probability-and-bayes-theorem.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/07_probability-random-variables-expectation.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A student appears for a quiz consisting of only true-false type questions and answer all the questions. The student knows the answers of some questions and guesses the answers for the remaining questions. Whenever the student knows the answer of a question, he gives the correct answer. Assume that the probability of the students giving the correct answer for a question given that he has guessed it, is 1/2. Also assume that the probability of the answer for a question being guessed, given that the student&rsquo;s answer is correct is 1/6. Then the probability that the student knows the answer of a randomly chosen question is</p><div class="opts two-col"><div class="opt">A. 1/12</div><div class="opt">B. 1/7</div><div class="opt key">C. 5/7</div><div class="opt">D. 5/12</div></div><p style="font-size:.9em;color:var(--muted)">The fractions 1/2 and 1/6 and the options are images on the portal; they are transcribed from the screenshot (the portal text also shows a stray full stop after each fraction).</p>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q12)</div><dl><dt>Conditional probability P(E | F)</dt><dd>The probability of the event E when we already know that the event F has happened. It equals P(E and F) divided by P(F). Example: P(guessed | correct) means &ldquo;among the correct answers only, what fraction were guesses&rdquo;.</dd><dt>&ldquo;Given that&rdquo;</dt><dd>The words after &ldquo;given that&rdquo; describe the group we restrict attention to. The two statements in this question restrict to different groups: the first to guessed questions, the second to correct answers.</dd><dt>Law of total probability</dt><dd>P(correct) = P(knows) &times; P(correct | knows) + P(guesses) &times; P(correct | guesses). It adds the ways of being correct over the two separate cases.</dd><dt>Bayes' theorem</dt><dd>P(guessed | correct) = P(guessed) &times; P(correct | guessed) / P(correct). It reverses the direction of a conditional probability.</dd><dt>True-false question</dt><dd>A question with exactly two possible answers. A pure guess is right with probability 1/2, which is the first number given in the question.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Let p be the probability that the student knows the answer of a randomly chosen question, so the probability of guessing is 1 &minus; p. We use the three facts given in the question.</p>
+    <p><strong>Fact 1:</strong> when he knows the answer he is always correct. <strong>Fact 2:</strong> when he guesses, he is correct with probability 1/2. Therefore the probability of a correct answer is P(correct) = p &times; 1 + (1 &minus; p) &times; 1/2 = (1 + p)/2.</p>
+    <p><strong>Fact 3</strong> says P(guessed | correct) = 1/6. By Bayes' theorem, P(guessed | correct) = (1 &minus; p) &times; (1/2) divided by (1 + p)/2, which simplifies to (1 &minus; p)/(1 + p). Setting this equal to 1/6 gives 6(1 &minus; p) = 1 + p, so 6 &minus; 6p = 1 + p, so 5 = 7p and <strong>p = 5/7</strong>.</p>
+    <p>A concrete check with 700 questions: the student knows 500 of them and guesses 200. The 200 guesses produce 100 correct answers, so he gives 500 + 100 = 600 correct answers, and 100 of those 600 were guesses, which is exactly 1/6.</p>
+    <svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Tree for 700 questions: 500 known and always correct; 200 guessed, of which 100 correct and 100 wrong. Of the 600 correct answers, 100 were guesses.">
+      <defs><marker id="ah12" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4a6073"/></marker></defs>
+      <rect x="20" y="95" width="130" height="50" rx="8" fill="#edf5fb" stroke="#235d85"/><text x="85" y="118" text-anchor="middle" class="b">700 questions</text><text x="85" y="135" text-anchor="middle" class="s">p = 5/7 are known</text>
+      <line x1="150" y1="110" x2="260" y2="60" stroke="#4a6073" marker-end="url(#ah12)"/><text x="170" y="70" class="s">known: 5/7</text>
+      <line x1="150" y1="130" x2="260" y2="185" stroke="#4a6073" marker-end="url(#ah12)"/><text x="170" y="178" class="s">guessed: 2/7</text>
+      <rect x="260" y="35" width="150" height="50" rx="8" fill="#eaf7f2" stroke="#00695f"/><text x="335" y="58" text-anchor="middle" class="b">500 known</text><text x="335" y="75" text-anchor="middle" class="s">always answered correctly</text>
+      <rect x="260" y="160" width="150" height="50" rx="8" fill="#fff3e8" stroke="#9a4818"/><text x="335" y="183" text-anchor="middle" class="b">200 guessed</text><text x="335" y="200" text-anchor="middle" class="s">each guess is right with 1/2</text>
+      <line x1="410" y1="175" x2="500" y2="150" stroke="#4a6073" marker-end="url(#ah12)"/><line x1="410" y1="195" x2="500" y2="215" stroke="#4a6073" marker-end="url(#ah12)"/>
+      <rect x="500" y="125" width="180" height="40" rx="8" fill="#eaf7f2" stroke="#00695f"/><text x="590" y="150" text-anchor="middle" class="b">100 guessed and correct</text>
+      <rect x="500" y="195" width="180" height="40" rx="8" fill="#fdecec" stroke="#a61b1b"/><text x="590" y="220" text-anchor="middle" class="b r">100 guessed and wrong</text>
+      <text x="425" y="40" class="s">Correct answers in total: 500 + 100 = 600.</text><text x="425" y="56" class="s">Guesses among them: 100 out of 600 = 1/6.</text>
+    </svg>
+    <pre>from fractions import Fraction as F
+print(&quot;one question out of every 700 (p = 5/7 means 500 are known):&quot;)
+known, guessed = 500, 200
+correct_guess = guessed // 2
+print(&quot;  known:&quot;, known, &quot;| guessed:&quot;, guessed, &quot;| guessed and correct:&quot;, correct_guess, &quot;| guessed and wrong:&quot;, guessed - correct_guess)
+print(&quot;  correct in total:&quot;, known + correct_guess, &quot;| fraction of the correct answers that were guesses:&quot;, F(correct_guess, known + correct_guess))
+print()
+print(&quot;test every option p = P(student knows the answer):&quot;)
+for name, p in ((&quot;A&quot;, F(1, 12)), (&quot;B&quot;, F(1, 7)), (&quot;C&quot;, F(5, 7)), (&quot;D&quot;, F(5, 12))):
+    correct = p + (1 - p) * F(1, 2)
+    posterior = (1 - p) * F(1, 2) / correct
+    print(f&quot;  {name}: p = {str(p):&gt;4}  P(correct) = {str(correct):&gt;5}  P(guessed | correct) = {str(posterior):&gt;5}  needed 1/6: {posterior == F(1, 6)}&quot;)
+
+one question out of every 700 (p = 5/7 means 500 are known):
+  known: 500 | guessed: 200 | guessed and correct: 100 | guessed and wrong: 100
+  correct in total: 600 | fraction of the correct answers that were guesses: 1/6
+
+test every option p = P(student knows the answer):
+  A: p = 1/12  P(correct) = 13/24  P(guessed | correct) = 11/13  needed 1/6: False
+  B: p =  1/7  P(correct) =   4/7  P(guessed | correct) =   3/4  needed 1/6: False
+  C: p =  5/7  P(correct) =   6/7  P(guessed | correct) =   1/6  needed 1/6: True
+  D: p = 5/12  P(correct) = 17/24  P(guessed | correct) =  7/17  needed 1/6: False</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (1/12)</strong> gives P(guessed | correct) = 11/13, far larger than 1/6. A student who knows so few answers would have most of his correct answers from guessing.</li>
+      <li><strong>B (1/7)</strong> gives 3/4. It looks plausible because 1/7 comes from the same equation, 5 = 7p, but it is not the solution of it: it is the number 1/7 that is the denominator of the correct answer 5/7.</li>
+      <li><strong>C (5/7)</strong> gives exactly 1/6 and is correct.</li>
+      <li><strong>D (5/12)</strong> gives 7/17, about 0.41, which is not 1/6.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Also:</strong> This question looks like a probability puzzle but is a single Bayes' theorem equation in one unknown. You spent only 2 seconds on this question before skipping it. Write the unknown p, find P(correct) by the law of total probability, then set the reversed conditional probability equal to the given value.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> Name the unknown, compute P(correct) by adding the two cases, then use Bayes' theorem for the reversed probability. Here it reduces to (1 &minus; p)/(1 + p) = 1/6.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q12</span></div>
+  </article>
+
+  <article class="qpage" id="q13">
+    <div class="strap"><span>Q13 · Sets, inclusion-exclusion</span><span>Section A · 5 / 8</span></div>
+    <div class="qhead">
+      <h2>At most one symptom: a three-set Venn diagram</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-skip">Skipped (0) · 1s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> 0.78 to 0.82 (0.80)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Inclusion&ndash;exclusion for three sets. <em>Notes:</em> <code>Notes/01_engineering-mathematics/10_pigeonhole-principle-and-inclusion-exclusion.md</code> and <code>Notes/01_engineering-mathematics/04_set-theory.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/13_sets-relations-and-functions.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>In a study about a pandemic, data of 900 persons was collected. It was found that</p><ul><li>190 persons had symptom of fever</li><li>220 persons had symptom of cough</li><li>220 persons had symptom of breathing problem</li><li>330 persons had symptom of fever or cough or both</li><li>340 persons had symptom of fever or breathing problem or both</li><li>350 persons had symptom of cough or breathing problem or both</li><li>30 persons had all three symptoms (fever, breathing problem and cough)</li></ul><p>If a person is chosen randomly from these 900 persons, then the probability that the person has at most one symptom is ______.</p><p style="font-size:.9em;color:var(--muted)">NAT. Accepted range in the key: 0.78 to 0.82.</p>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q13)</div><dl><dt>Union (&ldquo;or both&rdquo;)</dt><dd>The set of persons who have at least one of the listed symptoms. &ldquo;Fever or cough or both&rdquo; counts everyone with fever, everyone with cough, and everyone with both, each person once.</dd><dt>Intersection (&ldquo;and&rdquo;)</dt><dd>The set of persons who have all the listed symptoms. The persons with both fever and cough form the intersection of the fever set and the cough set.</dd><dt>Inclusion&ndash;exclusion for two sets</dt><dd>|A &cup; B| = |A| + |B| &minus; |A &cap; B|. The persons in both sets are counted twice when the sizes are added, so one copy is subtracted. Example: 190 + 220 &minus; 330 = 80 persons have both fever and cough.</dd><dt>Inclusion&ndash;exclusion for three sets</dt><dd>|A &cup; B &cup; C| = |A| + |B| + |C| &minus; |A &cap; B| &minus; |A &cap; C| &minus; |B &cap; C| + |A &cap; B &cap; C|. The last term is added back because the persons in all three sets were subtracted once too often.</dd><dt>&ldquo;At most one&rdquo;</dt><dd>Zero or one. It includes the persons with <em>no</em> symptom as well as those with exactly one. Forgetting the first group is the usual slip.</dd><dt>Venn diagram</dt><dd>A picture of overlapping circles in which each region is one exact combination of memberships, so the region counts add up to the total of 900.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: the 900 persons. We want the number of persons with at most one symptom, so we find how many have none and how many have exactly one.</p>
+    <p><strong>Step 1, the overlaps.</strong> From the three union counts: fever and cough = 190 + 220 &minus; 330 = 80; fever and breathing problem = 190 + 220 &minus; 340 = 70; cough and breathing problem = 220 + 220 &minus; 350 = 90.</p>
+    <p><strong>Step 2, the union.</strong> At least one symptom = 190 + 220 + 220 &minus; 80 &minus; 70 &minus; 90 + 30 = 420. So 900 &minus; 420 = 480 persons have no symptom.</p>
+    <p><strong>Step 3, exactly one symptom.</strong> The 80 persons with fever and cough include the 30 with all three, so only 50 have exactly those two. Likewise 70 &minus; 30 = 40 and 90 &minus; 30 = 60. Persons with fever only: 190 &minus; 50 &minus; 40 &minus; 30 = 70. Cough only: 220 &minus; 50 &minus; 60 &minus; 30 = 80. Breathing problem only: 220 &minus; 40 &minus; 60 &minus; 30 = 90. That is 240 persons with exactly one symptom.</p>
+    <p>At most one symptom = 480 + 240 = 720, and the probability is 720/900 = <strong>0.80</strong>.</p>
+    <svg viewBox="0 0 700 330" width="100%" role="img" aria-label="Venn diagram with three circles for fever, cough and breathing problem. Only fever 70, only cough 80, only breathing 90, fever and cough only 50, fever and breathing only 40, cough and breathing only 60, all three 30, no symptom 480.">
+      <rect x="40" y="10" width="620" height="310" fill="#fafcfe" stroke="#4a6073"/>
+      <circle cx="270" cy="130" r="85" fill="#235d85" fill-opacity=".18" stroke="#235d85" stroke-width="2"/>
+      <circle cx="370" cy="130" r="85" fill="#a61b1b" fill-opacity=".15" stroke="#a61b1b" stroke-width="2"/>
+      <circle cx="320" cy="215" r="85" fill="#00695f" fill-opacity=".18" stroke="#00695f" stroke-width="2"/>
+      <text x="170" y="52" class="b">Fever: 190</text><text x="425" y="52" class="b r">Cough: 220</text><text x="400" y="312" class="b t">Breathing problem: 220</text>
+      <text x="228" y="120" text-anchor="middle" class="b">70</text><text x="228" y="135" text-anchor="middle" class="s">fever only</text>
+      <text x="412" y="120" text-anchor="middle" class="b">80</text><text x="412" y="135" text-anchor="middle" class="s">cough only</text>
+      <text x="320" y="262" text-anchor="middle" class="b">90</text><text x="320" y="277" text-anchor="middle" class="s">breathing only</text>
+      <text x="320" y="96" text-anchor="middle" class="b">50</text><text x="320" y="110" text-anchor="middle" class="s">fever,</text><text x="320" y="122" text-anchor="middle" class="s">cough</text>
+      <text x="268" y="186" text-anchor="middle" class="b">40</text><text x="268" y="199" text-anchor="middle" class="s">fever,</text><text x="268" y="211" text-anchor="middle" class="s">breathing</text>
+      <text x="372" y="186" text-anchor="middle" class="b">60</text><text x="372" y="199" text-anchor="middle" class="s">cough,</text><text x="372" y="211" text-anchor="middle" class="s">breathing</text>
+      <text x="320" y="160" text-anchor="middle" class="b">30</text><text x="320" y="173" text-anchor="middle" class="s">all three</text>
+      <text x="62" y="300" class="b">480</text><text x="62" y="314" class="s" style="font-size:10px">no symptom</text>
+    </svg>
+    <pre>n = 900
+fever, cough, breath = 190, 220, 220
+f_or_c, f_or_b, c_or_b = 330, 340, 350
+all3 = 30
+fc = fever + cough - f_or_c      # fever and cough (including those with all three)
+fb = fever + breath - f_or_b
+cb = cough + breath - c_or_b
+union = fever + cough + breath - fc - fb - cb + all3
+print(&quot;pairwise overlaps: fever&amp;cough =&quot;, fc, &quot;, fever&amp;breathing =&quot;, fb, &quot;, cough&amp;breathing =&quot;, cb)
+print(&quot;people with at least one symptom:&quot;, union, &quot;| with no symptom:&quot;, n - union)
+only = (fever - fc - fb + all3, cough - fc - cb + all3, breath - fb - cb + all3)
+two = (fc - all3, fb - all3, cb - all3)
+print(&quot;exactly one symptom (fever, cough, breathing):&quot;, only, &quot;sum&quot;, sum(only))
+print(&quot;exactly two symptoms (F+C, F+B, C+B):&quot;, two, &quot;sum&quot;, sum(two))
+print(&quot;all three:&quot;, all3)
+print(&quot;regions add up to&quot;, sum(only) + sum(two) + all3 + (n - union), &quot;of&quot;, n)
+at_most_one = (n - union) + sum(only)
+print(&quot;at most one symptom:&quot;, at_most_one, &quot;-&gt;&quot;, at_most_one / n)
+print(&quot;check with the complement (at least two symptoms):&quot;, sum(two) + all3, &quot;-&gt; 1 -&quot;, (sum(two) + all3) / n, &quot;=&quot;, 1 - (sum(two) + all3) / n)
+
+pairwise overlaps: fever&amp;cough = 80 , fever&amp;breathing = 70 , cough&amp;breathing = 90
+people with at least one symptom: 420 | with no symptom: 480
+exactly one symptom (fever, cough, breathing): (70, 80, 90) sum 240
+exactly two symptoms (F+C, F+B, C+B): (50, 40, 60) sum 150
+all three: 30
+regions add up to 900 of 900
+at most one symptom: 720 -&gt; 0.8
+check with the complement (at least two symptoms): 180 -&gt; 1 - 0.2 = 0.8</pre>
+    <p>The eight regions add up to 900, which confirms the counts. The complement check also gives 0.8: 50 + 40 + 60 + 30 = 180 persons have two or more symptoms, and 1 &minus; 180/900 = 0.8.</p>
+
+    <h3>Typical wrong answers</h3>
+    <ul>
+      <li><strong>240/900 = 0.27</strong> counts only the persons with exactly one symptom and forgets the 480 persons with none.</li>
+      <li><strong>420/900 = 0.47</strong> is the probability of at least one symptom, not at most one.</li>
+      <li><strong>180/900 = 0.2</strong> is the probability of two or more symptoms, which is the complement of the event asked for.</li>
+    </ul>
+    <p>The answer 0.8 lies inside the accepted range 0.78 to 0.82. This question was skipped after one second, so none of these slips was yours; the list is only to show where the traps are.</p>
+    <div class="callout warn"><p><strong>Extra:</strong> &ldquo;At most one&rdquo; always includes zero. Get the pairwise overlaps from the pairwise union counts, subtract the all-three count to get the &ldquo;exactly two&rdquo; regions, and check that the eight Venn regions add up to the total.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> &ldquo;At most one&rdquo; includes zero. Find the pairwise overlaps from the pairwise unions, subtract the all-three count to get the regions with exactly two symptoms, and check that all eight regions add up to the total.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q13</span></div>
+  </article>
+
+  <article class="qpage" id="q14">
+    <div class="strap"><span>Q14 · Probability, independent trials</span><span>Section A · 6 / 8</span></div>
+    <div class="qhead">
+      <h2>At least 7 points in four matches</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 6s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> B (0.0875)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Probability of combined independent trials (binomial-style counting with three outcomes). <em>Notes:</em> <code>Notes/01_engineering-mathematics/33_discrete-probability-distributions-uniform-binomial-poisson.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>India plays two matches each with England and Australia. In any match the probabilities of India getting points 0, 1 and 2 are 0.45, 0.05 and 0.50 respectively. Assuming that the outcomes are independent. The probability of India getting at least 7 points is</p><div class="opts two-col"><div class="opt">A. 0.8750</div><div class="opt key">B. 0.0875</div><div class="opt">C. 0.0625</div><div class="opt">D. 0.0250</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q14)</div><dl><dt>Independent outcomes</dt><dd>The result of one match does not change the probabilities for another match, so the probability of a particular sequence of results is the product of the individual probabilities. Example: two wins in a row, each with probability 0.5, have probability 0.25.</dd><dt>&ldquo;At least 7&rdquo;</dt><dd>7 or more points. With four matches and at most 2 points each, the highest possible total is 8, so &ldquo;at least 7&rdquo; means exactly 7 or exactly 8 points.</dd><dt>Number of arrangements C(4, 1) = 4</dt><dd>If exactly one match is worth 1 point and the other three are worth 2, the 1-point match can be any of the 4 matches, so there are 4 different sequences. Each has the same probability 0.05 &times; 0.5 &times; 0.5 &times; 0.5.</dd><dt>Mutually exclusive cases</dt><dd>Cases that cannot happen together, such as a total of exactly 7 points and a total of exactly 8 points. The probability that one or the other happens is the sum of the two probabilities.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: four matches in total (two against England and two against Australia). In each match India scores 2 points with probability 0.5, 1 point with probability 0.05 and 0 points with probability 0.45. The most India can score is 4 &times; 2 = 8.</p>
+    <p><strong>Exactly 8 points.</strong> India must score 2 points in all four matches: 0.5<sup>4</sup> = 0.0625.</p>
+    <p><strong>Exactly 7 points.</strong> The only way is three matches worth 2 points and one match worth 1 point, because two matches worth less than 2 would already bring the maximum down to 6. The one 1-point match can be in any of 4 positions, and each sequence has probability 0.05 &times; 0.5<sup>3</sup> = 0.00625, so the total is 4 &times; 0.00625 = 0.025.</p>
+    <p>Because the two cases cannot happen together, P(at least 7) = 0.0625 + 0.025 = <strong>0.0875</strong>.</p>
+    <svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Bar chart of the probability of each total number of points from 0 to 8 over four matches. The bars for 7 and 8 points are red and are 0.0250 and 0.0625.">
+      <line x1="50" y1="200" x2="660" y2="200" stroke="#4a6073"/><rect x="70" y="180.2" width="44" height="19.8" fill="#235d85"/><text x="92" y="218" text-anchor="middle" class="s">0</text><text x="92" y="174.2" text-anchor="middle" class="s">0.0410</text><rect x="140" y="191.2" width="44" height="8.8" fill="#235d85"/><text x="162" y="218" text-anchor="middle" class="s">1</text><text x="162" y="185.2" text-anchor="middle" class="s">0.0182</text><rect x="210" y="110.5" width="44" height="89.5" fill="#235d85"/><text x="232" y="218" text-anchor="middle" class="s">2</text><text x="232" y="104.5" text-anchor="middle" class="s">0.1853</text><rect x="280" y="170.5" width="44" height="29.5" fill="#235d85"/><text x="302" y="218" text-anchor="middle" class="s">3</text><text x="302" y="164.5" text-anchor="middle" class="s">0.0610</text><rect x="350" y="50.0" width="44" height="150.0" fill="#235d85"/><text x="372" y="218" text-anchor="middle" class="s">4</text><text x="372" y="44.0" text-anchor="middle" class="s">0.3105</text><rect x="420" y="167.3" width="44" height="32.7" fill="#235d85"/><text x="442" y="218" text-anchor="middle" class="s">5</text><text x="442" y="161.3" text-anchor="middle" class="s">0.0677</text><rect x="490" y="89.5" width="44" height="110.5" fill="#235d85"/><text x="512" y="218" text-anchor="middle" class="s">6</text><text x="512" y="83.5" text-anchor="middle" class="s">0.2287</text><rect x="560" y="187.9" width="44" height="12.1" fill="#a61b1b"/><text x="582" y="218" text-anchor="middle" class="s">7</text><text x="582" y="181.9" text-anchor="middle" class="s">0.0250</text><rect x="630" y="169.8" width="44" height="30.2" fill="#a61b1b"/><text x="652" y="218" text-anchor="middle" class="s">8</text><text x="652" y="163.8" text-anchor="middle" class="s">0.0625</text>
+      <text x="70" y="240">Total points in the four matches</text>
+      <text x="440" y="40" class="b r">Red: 7 or 8 points, together 0.0875</text>
+    </svg>
+    <pre>from itertools import product
+from collections import defaultdict
+p = {0: 0.45, 1: 0.05, 2: 0.50}
+dist = defaultdict(float)
+for outcome in product(p, repeat=4):          # all 3**4 = 81 ordered results of the four matches
+    w = 1.0
+    for pts in outcome: w *= p[pts]
+    dist[sum(outcome)] += w
+for total in sorted(dist): print(&quot;total points&quot;, total, &quot;-&gt; probability&quot;, round(dist[total], 6))
+print(&quot;P(at least 7 points) =&quot;, round(dist[7] + dist[8], 6))
+print(&quot;by formula: 4 * 0.05 * 0.5**3 + 0.5**4 =&quot;, 4 * 0.05 * 0.5**3 + 0.5**4)
+print(&quot;only 7 points:&quot;, 4 * 0.05 * 0.5**3, &quot;| only 8 points:&quot;, 0.5**4)
+
+total points 0 -&gt; probability 0.041006
+total points 1 -&gt; probability 0.018225
+total points 2 -&gt; probability 0.185288
+total points 3 -&gt; probability 0.060975
+total points 4 -&gt; probability 0.310506
+total points 5 -&gt; probability 0.06775
+total points 6 -&gt; probability 0.22875
+total points 7 -&gt; probability 0.025
+total points 8 -&gt; probability 0.0625
+P(at least 7 points) = 0.0875
+by formula: 4 * 0.05 * 0.5**3 + 0.5**4 = 0.0875
+only 7 points: 0.025 | only 8 points: 0.0625</pre>
+    <p>The program lists all 3<sup>4</sup> = 81 ordered results of the four matches and adds up the probabilities for each total, and it confirms 0.0875. Made Easy's solution writes the same calculation as <sup>4</sup>C<sub>3</sub>(0.05)(0.5)<sup>3</sup> + <sup>4</sup>C<sub>4</sub>(0.5)<sup>4</sup>.</p>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (0.8750)</strong> is ten times the correct value. It comes from a slip of one decimal place; no case reaches such a high probability, because scoring 7 or more needs three or four wins of 0.5 each.</li>
+      <li><strong>B (0.0875)</strong> is correct.</li>
+      <li><strong>C (0.0625)</strong> is the probability of 8 points only. It forgets the 7-point case.</li>
+      <li><strong>D (0.0250)</strong> is the probability of 7 points only. It forgets the 8-point case.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Also:</strong> List the totals that satisfy &ldquo;at least&rdquo; first (here only 7 and 8), then count the arrangements of each. Options C and D are the two halves of the answer, so check that both halves are in your sum. You spent 6 seconds on this question; it takes about one minute.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> List which totals satisfy the condition, then add the probability of each, using the number of arrangements times the probability of one arrangement.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q14</span></div>
+  </article>
+
+  <article class="qpage" id="q16">
+    <div class="strap"><span>Q16 · Integration</span><span>Section A · 7 / 8</span></div>
+    <div class="qhead">
+      <h2>Integral of 1/(1 + cos x) from &pi;/4 to 3&pi;/4</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 106s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> A (2)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Definite integrals, trigonometric identities and the reflection property. <em>Notes:</em> <code>Notes/01_engineering-mathematics/28_integration-techniques-and-applications.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/11_calculus-for-gate.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p><img class="qimg" src="assets/topicwise10_engineering_mathematics_2/q16_fig1.png" alt="Integral of dx over 1 plus cos x from pi over 4 to 3 pi over 4" style="max-height:70px"></p><p>In words: the integral from &pi;/4 to 3&pi;/4 of dx/(1 + cos x) is equal to</p><div class="opts two-col"><div class="opt key">A. 2</div><div class="opt">B. &minus;2</div><div class="opt">C. 1/2</div><div class="opt">D. &minus;1/2</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q16)</div><dl><dt>Definite integral</dt><dd>The area under a curve between two limits, counted positive when the curve is above the axis. Example: the integral of 1 from 0 to 3 is 3.</dd><dt>Antiderivative</dt><dd>A function whose derivative is the integrand. The definite integral is the antiderivative at the upper limit minus the antiderivative at the lower limit. Example: the antiderivative of sec<sup>2</sup>(x) is tan(x).</dd><dt>Half-angle identity</dt><dd>1 + cos x = 2 cos<sup>2</sup>(x/2). At x = 1 both sides equal 1.5403.</dd><dt>sec x</dt><dd>The reciprocal of cos x, that is 1/cos x. Its square has the antiderivative tan x.</dd><dt>Reflection property</dt><dd>The integral from a to b of f(x) dx equals the integral from a to b of f(a + b &minus; x) dx. It is the trick in Made Easy's solution: here a + b = &pi;, and cos(&pi; &minus; x) = &minus;cos x.</dd><dt>cosec x and cot x</dt><dd>cosec x = 1/sin x and cot x = cos x / sin x. The antiderivative of cosec<sup>2</sup>(x) is &minus;cot x.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: I = the integral of 1/(1 + cos x) from &pi;/4 to 3&pi;/4. Two methods lead to the same answer.</p>
+    <p><strong>Method 1, half-angle identity.</strong> Since 1 + cos x = 2cos<sup>2</sup>(x/2), the integrand is 1/(2cos<sup>2</sup>(x/2)) = (1/2) sec<sup>2</sup>(x/2). An antiderivative of (1/2)sec<sup>2</sup>(x/2) is tan(x/2), because the derivative of tan(x/2) is (1/2)sec<sup>2</sup>(x/2). Therefore I = tan(3&pi;/8) &minus; tan(&pi;/8). Using tan(3&pi;/8) = 1 + &radic;2 and tan(&pi;/8) = &radic;2 &minus; 1, we get I = (1 + &radic;2) &minus; (&radic;2 &minus; 1) = <strong>2</strong>.</p>
+    <p><strong>Method 2, Made Easy's reflection trick.</strong> Replacing x by &pi; &minus; x (the limits &pi;/4 and 3&pi;/4 add up to &pi;) gives the same integral with 1 &minus; cos x in the denominator. Adding the two integrals, the integrand becomes 1/(1 + cos x) + 1/(1 &minus; cos x) = 2/(1 &minus; cos<sup>2</sup>x) = 2cosec<sup>2</sup>x, so 2I is twice the integral of cosec<sup>2</sup>x, that is I = [&minus;cot x] from &pi;/4 to 3&pi;/4 = &minus;(&minus;1) + 1 = 2. Both methods agree.</p>
+    <svg viewBox="0 0 700 270" width="100%" role="img" aria-label="Graph of 1 over (1 plus cosine x) from 0.2 to about 2.4. The area between x equal to pi over 4 and 3 pi over 4 is shaded and equals 2.">
+      <line x1="60" y1="220" x2="680" y2="220" stroke="#4a6073"/><line x1="60" y1="30" x2="60" y2="220" stroke="#4a6073"/>
+      <path d="M206.3,220.0 L206.3,193.6 L210.3,193.5 L214.2,193.3 L218.1,193.1 L222.1,192.9 L226.0,192.7 L229.9,192.5 L233.8,192.3 L237.8,192.1 L241.7,191.9 L245.6,191.7 L249.5,191.4 L253.5,191.2 L257.4,190.9 L261.3,190.7 L265.3,190.4 L269.2,190.2 L273.1,189.9 L277.0,189.6 L281.0,189.3 L284.9,189.1 L288.8,188.7 L292.7,188.4 L296.7,188.1 L300.6,187.8 L304.5,187.5 L308.5,187.1 L312.4,186.8 L316.3,186.4 L320.2,186.0 L324.2,185.6 L328.1,185.2 L332.0,184.8 L335.9,184.4 L339.9,184.0 L343.8,183.5 L347.7,183.1 L351.6,182.6 L355.6,182.1 L359.5,181.6 L363.4,181.1 L367.4,180.6 L371.3,180.0 L375.2,179.4 L379.1,178.9 L383.1,178.3 L387.0,177.7 L390.9,177.0 L394.8,176.4 L398.8,175.7 L402.7,175.0 L406.6,174.3 L410.6,173.5 L414.5,172.8 L418.4,172.0 L422.3,171.2 L426.3,170.3 L430.2,169.5 L434.1,168.6 L438.0,167.6 L442.0,166.7 L445.9,165.7 L449.8,164.6 L453.7,163.6 L457.7,162.4 L461.6,161.3 L465.5,160.1 L469.5,158.9 L473.4,157.6 L477.3,156.3 L481.2,154.9 L485.2,153.4 L489.1,151.9 L493.0,150.4 L496.9,148.8 L500.9,147.1 L504.8,145.4 L508.7,143.5 L512.7,141.6 L516.6,139.7 L520.5,137.6 L524.4,135.4 L528.4,133.2 L532.3,130.8 L536.2,128.3 L540.1,125.8 L544.1,123.1 L548.0,120.2 L551.9,117.2 L555.9,114.1 L559.8,110.8 L563.7,107.4 L567.6,103.7 L571.6,99.9 L575.5,95.9 L579.4,91.6 L583.3,87.1 L587.3,82.4 L591.2,77.3 L595.1,72.0 L599.0,66.4 L599.0,220.0 Z" fill="#00695f" fill-opacity=".22" stroke="none"/>
+      <path d="M60.0,197.3 L61.2,197.3 L62.5,197.3 L63.8,197.2 L65.0,197.2 L66.2,197.2 L67.5,197.2 L68.8,197.2 L70.0,197.2 L71.2,197.2 L72.5,197.1 L73.8,197.1 L75.0,197.1 L76.2,197.1 L77.5,197.1 L78.8,197.1 L80.0,197.1 L81.2,197.0 L82.5,197.0 L83.8,197.0 L85.0,197.0 L86.2,197.0 L87.5,197.0 L88.8,196.9 L90.0,196.9 L91.2,196.9 L92.5,196.9 L93.8,196.9 L95.0,196.8 L96.2,196.8 L97.5,196.8 L98.8,196.8 L100.0,196.8 L101.2,196.7 L102.5,196.7 L103.8,196.7 L105.0,196.7 L106.2,196.6 L107.5,196.6 L108.8,196.6 L110.0,196.6 L111.2,196.6 L112.5,196.5 L113.8,196.5 L115.0,196.5 L116.2,196.5 L117.5,196.4 L118.8,196.4 L120.0,196.4 L121.2,196.3 L122.5,196.3 L123.8,196.3 L125.0,196.3 L126.2,196.2 L127.5,196.2 L128.8,196.2 L130.0,196.2 L131.2,196.1 L132.5,196.1 L133.8,196.1 L135.0,196.0 L136.2,196.0 L137.5,196.0 L138.8,195.9 L140.0,195.9 L141.2,195.9 L142.5,195.8 L143.8,195.8 L145.0,195.8 L146.2,195.7 L147.5,195.7 L148.8,195.7 L150.0,195.6 L151.2,195.6 L152.5,195.6 L153.8,195.5 L155.0,195.5 L156.2,195.5 L157.5,195.4 L158.8,195.4 L160.0,195.3 L161.2,195.3 L162.5,195.3 L163.8,195.2 L165.0,195.2 L166.2,195.2 L167.5,195.1 L168.8,195.1 L170.0,195.0 L171.2,195.0 L172.5,194.9 L173.8,194.9 L175.0,194.9 L176.2,194.8 L177.5,194.8 L178.8,194.7 L180.0,194.7 L181.2,194.6 L182.5,194.6 L183.8,194.5 L185.0,194.5 L186.3,194.5 L187.5,194.4 L188.8,194.4 L190.0,194.3 L191.3,194.3 L192.5,194.2 L193.8,194.2 L195.0,194.1 L196.3,194.1 L197.5,194.0 L198.8,194.0 L200.0,193.9 L201.3,193.9 L202.5,193.8 L203.8,193.8 L205.0,193.7 L206.2,193.6 L207.5,193.6 L208.8,193.5 L210.0,193.5 L211.2,193.4 L212.5,193.4 L213.8,193.3 L215.0,193.2 L216.2,193.2 L217.5,193.1 L218.8,193.1 L220.0,193.0 L221.2,193.0 L222.5,192.9 L223.8,192.8 L225.0,192.8 L226.2,192.7 L227.5,192.6 L228.8,192.6 L230.0,192.5 L231.2,192.4 L232.5,192.4 L233.8,192.3 L235.0,192.2 L236.3,192.2 L237.5,192.1 L238.8,192.0 L240.0,192.0 L241.3,191.9 L242.5,191.8 L243.8,191.8 L245.0,191.7 L246.3,191.6 L247.5,191.5 L248.8,191.5 L250.0,191.4 L251.3,191.3 L252.5,191.3 L253.8,191.2 L255.0,191.1 L256.2,191.0 L257.5,190.9 L258.8,190.9 L260.0,190.8 L261.2,190.7 L262.5,190.6 L263.8,190.5 L265.0,190.5 L266.3,190.4 L267.5,190.3 L268.8,190.2 L270.0,190.1 L271.2,190.0 L272.5,190.0 L273.8,189.9 L275.0,189.8 L276.2,189.7 L277.5,189.6 L278.8,189.5 L280.0,189.4 L281.2,189.3 L282.5,189.2 L283.8,189.1 L285.0,189.0 L286.2,188.9 L287.5,188.9 L288.8,188.8 L290.0,188.7 L291.2,188.6 L292.5,188.5 L293.8,188.4 L295.0,188.3 L296.2,188.2 L297.5,188.1 L298.8,187.9 L300.0,187.8 L301.2,187.7 L302.5,187.6 L303.8,187.5 L305.0,187.4 L306.2,187.3 L307.5,187.2 L308.8,187.1 L310.0,187.0 L311.2,186.9 L312.5,186.7 L313.8,186.6 L315.0,186.5 L316.2,186.4 L317.5,186.3 L318.8,186.2 L320.0,186.0 L321.2,185.9 L322.5,185.8 L323.8,185.7 L325.0,185.5 L326.2,185.4 L327.5,185.3 L328.8,185.2 L330.0,185.0 L331.2,184.9 L332.5,184.8 L333.8,184.6 L335.0,184.5 L336.2,184.4 L337.5,184.2 L338.8,184.1 L340.0,183.9 L341.2,183.8 L342.5,183.7 L343.8,183.5 L345.0,183.4 L346.2,183.2 L347.5,183.1 L348.8,182.9 L350.0,182.8 L351.2,182.6 L352.5,182.5 L353.8,182.3 L355.0,182.2 L356.2,182.0 L357.5,181.9 L358.8,181.7 L360.0,181.5 L361.2,181.4 L362.5,181.2 L363.8,181.0 L365.0,180.9 L366.2,180.7 L367.5,180.5 L368.8,180.4 L370.0,180.2 L371.2,180.0 L372.5,179.8 L373.8,179.7 L375.0,179.5 L376.3,179.3 L377.5,179.1 L378.8,178.9 L380.0,178.7 L381.2,178.6 L382.5,178.4 L383.8,178.2 L385.0,178.0 L386.2,177.8 L387.5,177.6 L388.8,177.4 L390.0,177.2 L391.2,177.0 L392.5,176.8 L393.8,176.6 L395.0,176.3 L396.2,176.1 L397.5,175.9 L398.8,175.7 L400.0,175.5 L401.2,175.3 L402.5,175.0 L403.8,174.8 L405.0,174.6 L406.2,174.4 L407.5,174.1 L408.8,173.9 L410.0,173.6 L411.2,173.4 L412.5,173.2 L413.8,172.9 L415.0,172.7 L416.2,172.4 L417.5,172.2 L418.8,171.9 L420.0,171.7 L421.2,171.4 L422.5,171.1 L423.8,170.9 L425.0,170.6 L426.2,170.3 L427.5,170.1 L428.8,169.8 L430.0,169.5 L431.2,169.2 L432.5,168.9 L433.8,168.6 L435.0,168.3 L436.3,168.0 L437.5,167.8 L438.8,167.4 L440.0,167.1 L441.3,166.8 L442.5,166.5 L443.8,166.2 L445.0,165.9 L446.2,165.6 L447.5,165.2 L448.8,164.9 L450.0,164.6 L451.2,164.2 L452.5,163.9 L453.8,163.6 L455.0,163.2 L456.2,162.9 L457.5,162.5 L458.8,162.1 L460.0,161.8 L461.2,161.4 L462.5,161.0 L463.8,160.7 L465.0,160.3 L466.2,159.9 L467.5,159.5 L468.8,159.1 L470.0,158.7 L471.2,158.3 L472.5,157.9 L473.8,157.5 L475.0,157.0 L476.2,156.6 L477.5,156.2 L478.8,155.8 L480.0,155.3 L481.2,154.9 L482.5,154.4 L483.8,154.0 L485.0,153.5 L486.2,153.0 L487.5,152.6 L488.8,152.1 L490.0,151.6 L491.2,151.1 L492.5,150.6 L493.8,150.1 L495.0,149.6 L496.2,149.1 L497.5,148.6 L498.8,148.0 L500.0,147.5 L501.3,146.9 L502.5,146.4 L503.8,145.8 L505.0,145.3 L506.3,144.7 L507.5,144.1 L508.8,143.5 L510.0,142.9 L511.2,142.3 L512.5,141.7 L513.8,141.1 L515.0,140.5 L516.2,139.8 L517.5,139.2 L518.8,138.5 L520.0,137.9 L521.2,137.2 L522.5,136.5 L523.8,135.8 L525.0,135.1 L526.2,134.4 L527.5,133.7 L528.8,132.9 L530.0,132.2 L531.2,131.4 L532.5,130.7 L533.8,129.9 L535.0,129.1 L536.2,128.3 L537.5,127.5 L538.8,126.7 L540.0,125.9 L541.2,125.0 L542.5,124.2 L543.8,123.3 L545.0,122.4 L546.2,121.5 L547.5,120.6 L548.8,119.7 L550.0,118.7 L551.2,117.8 L552.5,116.8 L553.8,115.8 L555.0,114.8 L556.2,113.8 L557.5,112.8 L558.8,111.7 L560.0,110.6 L561.2,109.6 L562.5,108.5 L563.8,107.3 L565.0,106.2 L566.2,105.0 L567.5,103.9 L568.8,102.7 L570.0,101.5 L571.2,100.2 L572.5,99.0 L573.8,97.7 L575.0,96.4 L576.2,95.1 L577.5,93.7 L578.8,92.4 L580.0,91.0 L581.2,89.6 L582.5,88.1 L583.8,86.7 L585.0,85.2 L586.2,83.6 L587.5,82.1 L588.8,80.5 L590.0,78.9 L591.2,77.3 L592.5,75.6 L593.8,73.9 L595.0,72.2 L596.2,70.4 L597.5,68.6 L598.8,66.8 L600.0,64.9 L601.2,63.0 L602.5,61.1 L603.8,59.1 L605.0,57.1 L606.2,55.1 L607.5,53.0 L608.8,50.8 L610.0,48.6 L611.2,46.4 L612.5,44.1 L613.8,41.8" fill="none" stroke="#235d85" stroke-width="2.4"/>
+      <line x1="206.3" y1="220" x2="206.3" y2="193.6" stroke="#00695f"/><line x1="599.0" y1="220" x2="599.0" y2="66.4" stroke="#00695f"/>
+      <text x="194.3" y="238" class="s">π/4</text><text x="587.0" y="238" class="s">3π/4</text>
+      <text x="136.3" y="187.6" class="s">height 0.586</text><text x="605.0" y="68.4" class="s">height 3.414</text>
+      <text x="354.5" y="197.5" class="b t">shaded area = 2</text>
+      <text x="64" y="44" class="s">vertical axis: 1/(1 + cos x), clipped at 4</text>
+      <text x="60" y="258" class="s">The curve grows without limit as x approaches π, but the integral stops at 3π/4, so it is finite.</text>
+    </svg>
+    <pre>import math
+g = lambda x: 1 / (1 + math.cos(x))
+a, b, N = math.pi / 4, 3 * math.pi / 4, 200000
+h = (b - a) / N
+simpson = (g(a) + g(b) + sum((4 if i % 2 else 2) * g(a + i * h) for i in range(1, N))) * h / 3
+print(&quot;numerical integral (Simpson&#x27;s rule):&quot;, round(simpson, 8))
+print(&quot;antiderivative tan(x/2) at 3pi/4 minus at pi/4:&quot;, round(math.tan(b / 2) - math.tan(a / 2), 8))
+print(&quot;tan(3pi/8) =&quot;, round(math.tan(3 * math.pi / 8), 6), &quot;= 1 + sqrt(2) =&quot;, round(1 + math.sqrt(2), 6))
+print(&quot;tan(pi/8)  =&quot;, round(math.tan(math.pi / 8), 6), &quot;= sqrt(2) - 1 =&quot;, round(math.sqrt(2) - 1, 6))
+print(&quot;integrand is positive; its smallest value on the interval is&quot;, round(g(a), 4), &quot;so the integral is at least&quot;, round(g(a) * (b - a), 3))
+
+numerical integral (Simpson&#x27;s rule): 2.0
+antiderivative tan(x/2) at 3pi/4 minus at pi/4: 2.0
+tan(3pi/8) = 2.414214 = 1 + sqrt(2) = 2.414214
+tan(pi/8)  = 0.414214 = sqrt(2) - 1 = 0.414214
+integrand is positive; its smallest value on the interval is 0.5858 so the integral is at least 0.92</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (2)</strong> is correct.</li>
+      <li><strong>B (&minus;2)</strong> has the wrong sign. The integrand 1/(1 + cos x) is positive for every x in the interval, and the limits run upward, so the integral must be positive.</li>
+      <li><strong>C (1/2) and D (&minus;1/2)</strong> are too small in size. The smallest value of the integrand on the interval is 0.586 (at x = &pi;/4), and the interval has width &pi;/2 = 1.571, so the integral is at least 0.586 &times; 1.571 = 0.92. That alone rules out 1/2 and every negative option, and leaves only 2.</li>
+    </ul>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> Rewrite 1 + cos x as 2cos<sup>2</sup>(x/2) to get a standard antiderivative, and use a size estimate to eliminate wrong options before computing.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q16</span></div>
+  </article>
+
+  <article class="qpage" id="q17">
+    <div class="strap"><span>Q17 · Limits and continuity</span><span>Section A · 8 / 8</span></div>
+    <div class="qhead">
+      <h2>Which functions are continuous on (0, &pi;)?</h2>
+      <div class="badges"><span class="badge b-meta">MSQ</span><span class="badge b-wrong">Wrong (0) · 136s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B, D</span><span><strong>Correct:</strong> B, C</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Continuity of piecewise functions, and of integral functions. <em>Notes:</em> <code>Notes/01_engineering-mathematics/24_limits-continuity-differentiability.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/11_calculus-for-gate.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Which of the following functions are continuous on (0, &pi;)?</p><div class="opts"><div class="opt">A. tan x</div><div class="opt key">B. the function f(x) = the integral from 0 to x of t sin(1/t) dt <em>(you chose it; correct)</em></div><div class="opt key">C. f(x) = 1 for 0 &le; x &le; 3&pi;/4, and f(x) = 2 sin(2x/9) for 3&pi;/4 &lt; x &lt; &pi; <em>(correct; you did not choose it)</em></div><div class="opt user-bad">D. f(x) = x sin x for 0 &le; x &le; &pi;/2, and f(x) = (&pi;/2) sin(&pi; + x) for &pi;/2 &lt; x &lt; &pi; <em>(you chose it; not continuous)</em></div></div><p style="font-size:.9em;color:var(--muted)">Options B, C and D are images on the portal; they are transcribed here and match the screenshot. The key lists B and C.</p>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q17)</div><dl><dt>Continuous on (0, &pi;)</dt><dd>The function is continuous at every point strictly between 0 and &pi;. At each such point c the function has a value, a limit, and the two are equal. The end points 0 and &pi; are not required.</dd><dt>Left limit and right limit</dt><dd>The value the function approaches as x comes towards c from the left side, and from the right side. A function is continuous at c only when both limits exist, are equal, and equal the value at c.</dd><dt>Jump discontinuity</dt><dd>A point where the left limit and the right limit both exist but are different. The graph breaks into two pieces at different heights.</dd><dt>Undefined point</dt><dd>A point where the function has no value, such as tan x at &pi;/2, where cos x = 0. A function cannot be continuous at a point where it is not defined.</dd><dt>Integral function F(x)</dt><dd>F(x) is the integral from a fixed number to x of a function g(t) dt. If g is bounded (stays between two fixed numbers) then F is continuous, because adding a thin slice of width h changes the area by at most (the bound) &times; h.</dd><dt>Piecewise function</dt><dd>A function defined by different formulas on different parts of its domain. Continuity has to be checked at the point where the formulas meet; each formula by itself is continuous in its own interval here.</dd><dt>MSQ</dt><dd>Multiple select question: all correct options must be chosen and no wrong one.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Running example: each option is tested at the place where it might break. We check that the function has a value, and that the left and right limits agree.</p>
+    <p><strong>Option A, tan x.</strong> At x = &pi;/2 we have cos x = 0, so tan x is not defined, and the value of tan x grows without limit on both sides (it is very large and positive just before &pi;/2 and very large and negative just after). The point &pi;/2 is inside (0, &pi;), so tan x is not continuous on the interval.</p>
+    <p><strong>Option B, the integral of t sin(1/t).</strong> The integrand g(t) = t sin(1/t) is continuous for every t greater than 0, and its size is at most t, because sin(1/t) always lies between &minus;1 and 1. So it is bounded on (0, &pi;), and the integral starting from 0 exists. An integral function of a bounded function is continuous, which the printed numbers below illustrate: moving x from 1 to 1.001 changes F by only 0.00084, about the integrand 0.84 times the step 0.001.</p>
+    <p><strong>Option C, the 1 and 2 sin(2x/9) pieces.</strong> Each piece is continuous in its own interval. The only point to check is where they meet, x = 3&pi;/4. The left side gives 1. The right side gives 2 sin(2 &times; (3&pi;/4)/9) = 2 sin(&pi;/6) = 2 &times; 1/2 = 1. The left limit, the right limit and the value 1 all agree, so the function is continuous there.</p>
+    <p><strong>Option D, the x sin x and (&pi;/2) sin(&pi; + x) pieces.</strong> At x = &pi;/2 the left side gives (&pi;/2) sin(&pi;/2) = &pi;/2. The right side gives (&pi;/2) sin(&pi; + &pi;/2) = (&pi;/2) sin(3&pi;/2) = (&pi;/2)(&minus;1) = &minus;&pi;/2. The two limits are different, so the function has a jump discontinuity at &pi;/2.</p>
+    <svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Two graphs. Option C: the function equals 1 up to 3 pi over 4 and then follows 2 sin(2x/9), which also equals 1 at 3 pi over 4, so the pieces meet. Option D: x sin x rises to 1.571 at pi over 2, then the second piece starts at minus 1.571, so there is a jump.">
+      <text x="20" y="22" class="b t">Option C: the two pieces meet</text>
+      <line x1="30" y1="190" x2="330" y2="190" stroke="#4a6073"/><line x1="30" y1="40" x2="30" y2="200" stroke="#4a6073"/>
+      <line x1="30" y1="110" x2="200" y2="110" stroke="#235d85" stroke-width="2.5"/>
+      <path d="M200,110 Q260,100 320,86" fill="none" stroke="#a61b1b" stroke-width="2.5"/>
+      <circle cx="200" cy="110" r="4" fill="#00695f"/>
+      <text x="36" y="104" class="s">f(x) = 1</text><text x="205" y="132" class="s">x = 3&#960;/4, value 1</text><text x="230" y="76" class="s">f(x) = 2 sin(2x/9)</text>
+      <text x="14" y="114" class="s">1</text><text x="322" y="206" class="s">&#960;</text><text x="26" y="206" class="s">0</text>
+      <text x="370" y="22" class="b r">Option D: a jump at x = &#960;/2</text>
+      <line x1="380" y1="140" x2="690" y2="140" stroke="#4a6073"/><line x1="380" y1="40" x2="380" y2="220" stroke="#4a6073"/>
+      <path d="M380,140 Q450,140 520,70" fill="none" stroke="#235d85" stroke-width="2.5"/>
+      <path d="M520,210 Q600,200 680,140" fill="none" stroke="#a61b1b" stroke-width="2.5"/>
+      <line x1="520" y1="60" x2="520" y2="220" stroke="#4a6073" stroke-dasharray="4 3"/>
+      <circle cx="520" cy="70" r="4" fill="#235d85"/><circle cx="520" cy="210" r="4" fill="#fff" stroke="#a61b1b" stroke-width="2"/>
+      <text x="526" y="66" class="s">left limit &#960;/2 = 1.571</text><text x="526" y="226" class="s">right limit &#8722;&#960;/2 = &#8722;1.571</text>
+      <text x="512" y="236" class="s" text-anchor="end">x = &#960;/2</text>
+      <text x="40" y="244" class="s">Filled circle: the value is included. Open circle: the value is approached but not included.</text>
+    </svg>
+    <pre>import math
+pi = math.pi
+C = lambda x: 1.0 if x &lt;= 3 * pi / 4 else 2 * math.sin(2 * x / 9)
+D = lambda x: x * math.sin(x) if x &lt;= pi / 2 else (pi / 2) * math.sin(pi + x)
+for name, f, c in ((&quot;C at x = 3pi/4&quot;, C, 3 * pi / 4), (&quot;D at x = pi/2 &quot;, D, pi / 2)):
+    print(name, &quot;| value:&quot;, round(f(c), 6))
+    for h in (1e-2, 1e-4, 1e-6):
+        print(f&quot;   h = {h:g}:  f(c - h) = {f(c - h):9.6f}   f(c + h) = {f(c + h):9.6f}&quot;)
+print(&quot;exact join for C: 2*sin(2*(3*pi/4)/9) = 2*sin(pi/6) =&quot;, round(2 * math.sin(pi / 6), 6))
+def F(x, N=400000):                              # midpoint rule for the integral of t*sin(1/t) from 0 to x
+    h = x / N
+    return sum(((i + .5) * h) * math.sin(1 / ((i + .5) * h)) * h for i in range(N))
+for x in (1.0, 1.001, 2.0, 2.001, 3.0):
+    print(f&quot;   B: F({x}) = {F(x):.6f}&quot;)
+print(&quot;tan(x) just either side of pi/2:&quot;, [round(math.tan(pi / 2 + d)) for d in (-1e-3, -1e-6, 1e-6, 1e-3)])
+
+C at x = 3pi/4 | value: 1.0
+   h = 0.01:  f(c - h) =  1.000000   f(c + h) =  1.003847
+   h = 0.0001:  f(c - h) =  1.000000   f(c + h) =  1.000038
+   h = 1e-06:  f(c - h) =  1.000000   f(c + h) =  1.000000
+D at x = pi/2  | value: 1.570796
+   h = 0.01:  f(c - h) =  1.560718   f(c + h) = -1.570718
+   h = 0.0001:  f(c - h) =  1.570696   f(c + h) = -1.570796
+   h = 1e-06:  f(c - h) =  1.570795   f(c + h) = -1.570796
+exact join for C: 2*sin(2*(3*pi/4)/9) = 2*sin(pi/6) = 1.0
+   B: F(1.0) = 0.378530
+   B: F(1.001) = 0.379372
+   B: F(2.0) = 1.297589
+   B: F(2.001) = 1.298548
+   B: F(3.0) = 2.270055
+tan(x) just either side of pi/2: [1000, 1000000, -1000000, -1000]</pre>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A (tan x)</strong> is not continuous on (0, &pi;) because it is undefined at &pi;/2.</li>
+      <li><strong>B</strong> is continuous. You chose it, correctly.</li>
+      <li><strong>C</strong> is continuous. You did not choose it. The check needed one calculation, sin(&pi;/6) = 1/2, and the pieces then meet at the height 1.</li>
+      <li><strong>D</strong> is not continuous. You chose it, and this pick is what made the answer wrong. The trap is the sign: sin(&pi; + x) is equal to &minus;sin x, so the second formula starts at the opposite height to the first formula's end. The first formula ends at &pi;/2, which is positive, while the second formula starts at &minus;&pi;/2.</li>
+    </ul>
+    <div class="callout bug"><p><strong>Small typo in Made Easy's printed solution.</strong> For option D the key writes the right-hand limit as the limit of (&pi;/2) sin(&pi; + h) as h approaches 0 and then states &minus;&pi;/2. The correct expression is (&pi;/2) sin(&pi; + &pi;/2 + h) = (&pi;/2) sin(3&pi;/2 + h), whose limit is (&pi;/2)(&minus;1) = &minus;&pi;/2. The printed intermediate expression would give 0, but the final value &minus;&pi;/2 and the conclusion (not continuous) are right. The key B, C agrees with our working.</p></div>
+
+    <div class="callout warn"><p><strong>Takeaway:</strong> At a joining point of a piecewise function, compute the left limit, the right limit and the value, and compare them, evaluating both formulas at the actual joining x. In a multiple-select question every option needs its own decision: you got B right and D wrong, and left out C, so the answer is incorrect.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q17</span></div>
+  </article>
+
+  <article class="qpage brief" id="sectionB">
+    <div class="strap"><span>Section B</span><span>Answered correctly</span></div>
+    <h1>Section B: Answered correctly</h1>
+    <p class="deck">The pages before this one (Section A) covered the 8 questions you got wrong or skipped. This section covers the <strong>9 questions you answered correctly</strong>: Q1, Q3, Q4, Q5, Q6, Q7, Q8, Q10 and Q15, in question order. Each page keeps the same structure as Section A but is brief: the question as printed with your correct answer marked, a short list of terms, a concise walkthrough with a Python check, and a shortcut. None of the nine looks like a lucky guess: each answer was reproduced independently, and no disagreement with the answer key was found except for a label typo on Q15.</p>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Section B</span></div>
+  </article>
+
+  <article class="qpage brief" id="q1">
+    <div class="strap"><span>Q1 · Mean value theorem</span><span>Section B · 1 / 9</span></div>
+    <div class="qhead">
+      <h2>Finding c in the mean value theorem</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-ok">Correct (2 marks) · 340s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 0.24</span><span><strong>Correct:</strong> 0.22 to 0.24</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Mean value theorem. <em>Notes:</em> <code>Notes/01_engineering-mathematics/25_mean-value-theorems.md</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>In the mean value theorem f(b) &minus; f(a) = (b &minus; a) f&prime;(c) determining c lying between a and b, if f(x) = x(x &minus; 1)(x &minus; 2), a = 0 and b = 1/2. (Upto 2 decimal places.)</p><div class="opts"><div class="opt key">Your answer: 0.24 (accepted range 0.22 to 0.24)</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q1)</div><dl><dt>Mean value theorem</dt><dd>If a function is continuous on [a, b] and differentiable on (a, b), then some point c strictly between a and b has a tangent slope f&prime;(c) equal to the average slope (f(b) &minus; f(a)) / (b &minus; a). Example: a car whose average speed over a trip was 60 km/h must have been travelling at exactly 60 km/h at some instant.</dd><dt>Derivative f&prime;(x)</dt><dd>The slope of the tangent to the graph at x. For f(x) = x<sup>3</sup> the derivative is 3x<sup>2</sup>.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Expanding gives f(x) = x<sup>3</sup> &minus; 3x<sup>2</sup> + 2x, so f&prime;(x) = 3x<sup>2</sup> &minus; 6x + 2. Here f(0) = 0 and f(1/2) = 3/8, so the average slope is (3/8) / (1/2) = 3/4. Setting 3c<sup>2</sup> &minus; 6c + 2 = 3/4 and multiplying by 4 gives 12c<sup>2</sup> &minus; 24c + 5 = 0, whose roots are c = 1 &plusmn; 0.764. Only 1 &minus; 0.764 = 0.236 lies between 0 and 1/2, so c is about 0.24 when rounded to 2 decimal places.</p>
+    <pre>from fractions import Fraction as F
+import math
+f = lambda x: x*(x-1)*(x-2)
+a, b = 0, F(1, 2)
+slope = (f(b) - f(a)) / (b - a)
+print(&quot;f(a) =&quot;, f(a), &quot; f(b) =&quot;, f(b), &quot; average slope =&quot;, slope)
+# f&#x27;(c) = 3c^2 - 6c + 2 = 3/4  gives  12c^2 - 24c + 5 = 0
+A, B, C = 12, -24, 5
+disc = B*B - 4*A*C
+for sign in (+1, -1):
+    c = (-B + sign*math.sqrt(disc)) / (2*A)
+    print(f&quot;root {c:.4f}&quot;, &quot;lies in (0, 1/2)&quot; if 0 &lt; c &lt; 0.5 else &quot;is outside (0, 1/2)&quot;)
+
+f(a) = 0  f(b) = 3/8  average slope = 3/4
+root 1.7638 is outside (0, 1/2)
+root 0.2362 lies in (0, 1/2)</pre>
+    <p>The printed output agrees with the key (0.22 to 0.24). No disagreement with the answer key was found. There is no sign that this was a lucky answer, since it needs the full calculation; it simply took a long time (340 seconds).</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> Compute the average slope first, then solve f&prime;(c) equal to that slope and keep only the root strictly inside (a, b). Writing the quadratic once and using the formula avoids the long expansion that took 340 seconds.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q1</span></div>
+  </article>
+
+  <article class="qpage brief" id="q3">
+    <div class="strap"><span>Q3 · Increasing, decreasing, maxima, minima</span><span>Section B · 2 / 9</span></div>
+    <div class="qhead">
+      <h2>Reading a cubic from its derivative</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (2 marks) · 164s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> D</span><span><strong>Correct:</strong> D</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Maxima and minima. <em>Notes:</em> <code>Notes/01_engineering-mathematics/27_maxima-and-minima.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/11_calculus-for-gate.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A function is defined by f(x) = 2x<sup>3</sup> &minus; 3x<sup>2</sup> &minus; 12x + 5 for &minus;2 &le; x &le; 3. Which one of the following statements is true about this function?</p><div class="opts"><div class="opt">A. function is decreasing for (&minus;2, &minus;1).</div><div class="opt">B. function has a minima for x = &minus;1.</div><div class="opt">C. function has a maxima for x = 2.</div><div class="opt key">D. function is decreasing for (&minus;1, 2). &nbsp;(your pick, correct)</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q3)</div><dl><dt>Increasing and decreasing function</dt><dd>A function is increasing on an interval where f&prime;(x) is positive (the graph rises) and decreasing where f&prime;(x) is negative (the graph falls).</dd><dt>Local maximum and local minimum</dt><dd>A point where the function changes from increasing to decreasing is a local maximum; from decreasing to increasing, a local minimum. The second derivative f&Prime;(x) = 12x &minus; 6 is negative at x = &minus;1 (maximum) and positive at x = 2 (minimum).</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>The derivative is f&prime;(x) = 6x<sup>2</sup> &minus; 6x &minus; 12 = 6(x + 1)(x &minus; 2), which is zero at x = &minus;1 and x = 2. Between these two points the product (x + 1)(x &minus; 2) is negative, so f is decreasing on (&minus;1, 2). To the left of &minus;1 and to the right of 2 it is positive, so f is increasing there.</p>
+    <pre>f  = lambda x: 2*x**3 - 3*x**2 - 12*x + 5
+fp = lambda x: 6*x**2 - 6*x - 12          # = 6(x+1)(x-2)
+for x in (-2, -1, 0, 2, 3):
+    print(f&quot;x = {x:&gt;4}   f&#x27;(x) = {fp(x):&gt;7.2f}   f(x) = {f(x):&gt;7.2f}&quot;)
+
+x =   -2   f&#x27;(x) =   24.00   f(x) =    1.00
+x =   -1   f&#x27;(x) =    0.00   f(x) =   12.00
+x =    0   f&#x27;(x) =  -12.00   f(x) =    5.00
+x =    2   f&#x27;(x) =    0.00   f(x) =  -15.00
+x =    3   f&#x27;(x) =   24.00   f(x) =   -4.00</pre>
+    <ul>
+      <li><strong>A</strong> is false: on (&minus;2, &minus;1) the derivative is positive, so the function is increasing.</li>
+      <li><strong>B</strong> is false: at x = &minus;1 the second derivative is negative, so it is a local maximum, not a minimum.</li>
+      <li><strong>C</strong> is false: at x = 2 the second derivative is positive, so it is a local minimum, not a maximum.</li>
+      <li><strong>D</strong> is true, as shown by the sign of the derivative between the two stationary points. No disagreement with the key, and no sign of luck.</li>
+    </ul>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> A cubic with a positive leading coefficient rises, falls and rises again. It falls between its two stationary points, so the whole question can be answered by factorising the derivative.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q3</span></div>
+  </article>
+
+  <article class="qpage brief" id="q4">
+    <div class="strap"><span>Q4 · Local maximum of a cubic</span><span>Section B · 3 / 9</span></div>
+    <div class="qhead">
+      <h2>Local maximum of a cubic</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (1 mark) · 101s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A (&minus;2)</span><span><strong>Correct:</strong> A (&minus;2)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Maxima and minima. <em>Notes:</em> <code>Notes/01_engineering-mathematics/27_maxima-and-minima.md</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>The function f(x) = 2x<sup>3</sup> &minus; 3x<sup>2</sup> &minus; 36x + 10 has a local maximum value at &lsquo;x&rsquo; equals to</p><div class="opts two-col"><div class="opt key">A. &minus;2 &nbsp;(your pick, correct)</div><div class="opt">B. &minus;1</div><div class="opt">C. 3</div><div class="opt">D. 4</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q4)</div><dl><dt>Stationary point</dt><dd>A point where f&prime;(x) = 0. Every local maximum or minimum of a differentiable function is a stationary point, but not every stationary point is one of them.</dd><dt>Second derivative test</dt><dd>At a stationary point, a negative second derivative means a local maximum and a positive one means a local minimum.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>f&prime;(x) = 6x<sup>2</sup> &minus; 6x &minus; 36 = 6(x &minus; 3)(x + 2), so the stationary points are x = 3 and x = &minus;2. The second derivative is f&Prime;(x) = 12x &minus; 6, which is 30 at x = 3 (a local minimum) and &minus;30 at x = &minus;2 (a local maximum).</p>
+    <pre>f  = lambda x: 2*x**3 - 3*x**2 - 36*x + 10
+fpp = lambda x: 12*x - 6
+for x in (-2, 3):   # roots of f&#x27;(x) = 6x^2 - 6x - 36 = 6(x-3)(x+2)
+    print(f&quot;x = {x:&gt;2}: f&#x27;(x) = {6*x*x - 6*x - 36}, f&#x27;&#x27;(x) = {fpp(x):&gt;3}, f(x) = {f(x)}&quot;, &quot;-&gt; local maximum&quot; if fpp(x) &lt; 0 else &quot;-&gt; local minimum&quot;)
+
+x = -2: f&#x27;(x) = 0, f&#x27;&#x27;(x) = -30, f(x) = 54 -&gt; local maximum
+x =  3: f&#x27;(x) = 0, f&#x27;&#x27;(x) =  30, f(x) = -71 -&gt; local minimum</pre>
+    <p>Options B and D are not stationary points at all, and option C is the local minimum. No disagreement with the key; no sign of luck.</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> For a cubic with a positive leading coefficient, the smaller stationary point is the local maximum and the larger is the local minimum, so no second derivative is needed.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q4</span></div>
+  </article>
+
+  <article class="qpage brief" id="q5">
+    <div class="strap"><span>Q5 · Continuity of a piecewise function</span><span>Section B · 4 / 9</span></div>
+    <div class="qhead">
+      <h2>Choosing constants so a piecewise function is continuous</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (2 marks) · 298s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> A</span><span><strong>Correct:</strong> A</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Limits and continuity. <em>Notes:</em> <code>Notes/01_engineering-mathematics/24_limits-continuity-differentiability.md</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Let f(x) = x<sup>2</sup>/a for 0 &le; x &lt; 1; a for 1 &le; x &lt; &radic;2; (2b<sup>2</sup> &minus; 4b)/x<sup>2</sup> for &radic;2 &le; x. If f is continuous in [0, &infin;), then the most suitable values of a and b are:</p><img class="qimg" src="assets/topicwise10_engineering_mathematics_2/q05_fig1.png" alt="The piecewise function of question 5 as printed on the portal" style="max-height:150px"><div class="opts"><div class="opt key">A. a = &minus;1 and b = 1 &nbsp;(your pick, correct)</div><div class="opt">B. a = &minus;1 and b = 1 + &radic;2</div><div class="opt">C. a = 1 and b = &minus;1</div><div class="opt">D. None of these</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q5)</div><dl><dt>Continuity at a point</dt><dd>A function is continuous at x = p when the limit from the left, the limit from the right and the value f(p) are all the same number. A piecewise function can only fail at the places where one formula hands over to another.</dd><dt>Piecewise function</dt><dd>A function defined by different formulas on different intervals, such as a different rule for 0 to 1 and for 1 to &radic;2.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>At x = 1 the left limit is 1<sup>2</sup>/a = 1/a and the value is a, so 1/a = a, which means a<sup>2</sup> = 1 and a = 1 or a = &minus;1. At x = &radic;2 the left limit is a and the right limit is (2b<sup>2</sup> &minus; 4b)/2 = b<sup>2</sup> &minus; 2b, so b<sup>2</sup> &minus; 2b = a. For a = &minus;1 this gives (b &minus; 1)<sup>2</sup> = 0, so b = 1. For a = 1 it gives b = 1 &plusmn; &radic;2, which is not among the options. Option A therefore works, and testing the options directly is the fastest route.</p>
+    <pre>import math
+r2 = math.sqrt(2)
+def pieces(a, b):
+    left1, mid1 = 1/a, a                      # at x = 1: x^2/a from the left, a from the right
+    leftr2, rightr2 = a, (2*b*b - 4*b)/2      # at x = sqrt(2): a from the left, (2b^2-4b)/x^2 from the right
+    return left1, mid1, leftr2, rightr2
+options = {&quot;A&quot;: (-1, 1), &quot;B&quot;: (-1, 1 + r2), &quot;C&quot;: (1, -1)}
+for k, (a, b) in options.items():
+    l1, m1, l2, r2v = pieces(a, b)
+    ok = abs(l1 - m1) &lt; 1e-9 and abs(l2 - r2v) &lt; 1e-9
+    print(f&quot;option {k}: a={a}, b={b:.4f}   at x=1: {l1:.4f} vs {m1:.4f}   at x=sqrt2: {l2:.4f} vs {r2v:.4f}   continuous: {ok}&quot;)
+l1, m1, l2, r2v = pieces(1, 1 + r2)
+print(&quot;a=1 with b=1+sqrt2 is also continuous:&quot;, abs(l1 - m1) &lt; 1e-9 and abs(l2 - r2v) &lt; 1e-9)
+
+option A: a=-1, b=1.0000   at x=1: -1.0000 vs -1.0000   at x=sqrt2: -1.0000 vs -1.0000   continuous: True
+option B: a=-1, b=2.4142   at x=1: -1.0000 vs -1.0000   at x=sqrt2: -1.0000 vs 1.0000   continuous: False
+option C: a=1, b=-1.0000   at x=1: 1.0000 vs 1.0000   at x=sqrt2: 1.0000 vs 3.0000   continuous: False
+a=1 with b=1+sqrt2 is also continuous: True</pre>
+    <p>The printout confirms that only option A is continuous at both joining points. Options B and C fail at x = &radic;2. No disagreement with the key; the question word &ldquo;most suitable&rdquo; is loose, since a = 1 with b = 1 + &radic;2 would also work but is not offered.</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> Substitute each option into the two joining equations (at x = 1 and at x = &radic;2) instead of solving for general a and b; it takes under a minute.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q5</span></div>
+  </article>
+
+  <article class="qpage brief" id="q6">
+    <div class="strap"><span>Q6 · Bayes' theorem</span><span>Section B · 5 / 9</span></div>
+    <div class="qhead">
+      <h2>Which bag did the black marble come from?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (1 mark) · 197s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> C</span><span><strong>Correct:</strong> C (9/16)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Conditional probability and Bayes' theorem. <em>Notes:</em> <code>Notes/01_engineering-mathematics/31_conditional-probability-and-bayes-theorem.md</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Suppose we have 2 bags. Bag 1 contains 3 black and 4 red marbles. Bag 2 contains 3 black and 6 red marbles. A person tosses a coin. If it shows head, he goes to bag 1, else bag 2 and draws a marble. If the marble drawn is black, then probability that it comes from bag 1 will be</p><div class="opts two-col"><div class="opt">A. 3/14</div><div class="opt">B. 8/21</div><div class="opt key">C. 9/16 &nbsp;(your pick, correct)</div><div class="opt">D. 3/7</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q6)</div><dl><dt>Bayes' theorem</dt><dd>It reverses a conditional probability: P(cause | result) = P(cause and result) / P(result). Here the cause is the bag and the result is the black marble.</dd><dt>Total probability</dt><dd>P(black) is found by adding, over every bag, the probability of that bag times the probability of black from that bag.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Bag 1 is chosen with probability 1/2 and gives black with probability 3/7, so P(bag 1 and black) = 3/14. Bag 2 is chosen with probability 1/2 and gives black with probability 3/9 = 1/3, so P(bag 2 and black) = 1/6. The total P(black) = 3/14 + 1/6 = 8/21 (this is option B, which is the total, not the asked probability). Dividing, (3/14) / (8/21) = 9/16.</p>
+    <pre>from fractions import Fraction as F
+p_bag1, p_bag2 = F(1, 2), F(1, 2)
+b1, b2 = F(3, 7), F(3, 9)               # probability of drawing black from each bag
+joint1 = p_bag1 * b1
+total = p_bag1 * b1 + p_bag2 * b2
+print(&quot;P(bag 1 and black) =&quot;, joint1)
+print(&quot;P(black)           =&quot;, total)
+print(&quot;P(bag 1 | black)   =&quot;, joint1 / total, &quot;=&quot;, float(joint1 / total))
+
+P(bag 1 and black) = 3/14
+P(black)           = 8/21
+P(bag 1 | black)   = 9/16 = 0.5625</pre>
+    <p>Option A (3/14) is only the numerator, and option D (3/7) is the chance of black from bag 1 alone, ignoring the bag choice. No disagreement with the key. Your pick agrees with 71.95 percent of students; there is no sign of luck.</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> For Bayes' problems, write the two joint probabilities, add them to get the total, and divide the one you want by the total. Wrong options are often the numerator or the total on their own.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q6</span></div>
+  </article>
+
+  <article class="qpage brief" id="q7">
+    <div class="strap"><span>Q7 · Waiting-time probability</span><span>Section B · 6 / 9</span></div>
+    <div class="qhead">
+      <h2>The third tail on the eighth toss</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-ok">Correct (1 mark) · 148s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> B (0.082)</span><span><strong>Correct:</strong> B (0.082)</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Discrete distributions. <em>Notes:</em> <code>Notes/01_engineering-mathematics/33_discrete-probability-distributions-uniform-binomial-poisson.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/08_discrete-distributions.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>An unbiased coin is tossed an infinite number of times. The probability that the 3rd tails appears at the 8th toss is</p><div class="opts two-col"><div class="opt">A. 0.050</div><div class="opt key">B. 0.082 &nbsp;(your pick, correct)</div><div class="opt">C. 0.072</div><div class="opt">D. 0.086</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q7)</div><dl><dt>Negative binomial (waiting for the r-th success)</dt><dd>The probability that the r-th success happens exactly on trial n is C(n &minus; 1, r &minus; 1) p<sup>r</sup> (1 &minus; p)<sup>n &minus; r</sup>.</dd><dt>Binomial coefficient C(n, k)</dt><dd>The number of ways to choose k items from n, equal to n! / (k!(n &minus; k)!). Example: C(7, 2) = 21.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>For the third tail to appear on toss 8, exactly 2 of the first 7 tosses must be tails (C(7, 2) = 21 ways, each with probability (1/2)<sup>7</sup>) and toss 8 must be a tail (probability 1/2). The result is 21/256 = 0.082.</p>
+    <pre>from math import comb
+n, k = 8, 3
+# the 3rd tail on toss 8: exactly 2 tails in the first 7 tosses, then a tail
+p = comb(7, 2) * (1/2)**7 * (1/2)
+print(&quot;C(7,2) =&quot;, comb(7, 2), &quot;  probability =&quot;, comb(7, 2), &quot;/ 2^8 =&quot;, comb(7, 2), &quot;/&quot;, 2**8, &quot;=&quot;, round(p, 4))
+import random
+random.seed(1)
+hits = 0; N = 400000
+for _ in range(N):
+    tails = 0
+    for t in range(1, 9):
+        if random.random() &lt; 0.5:
+            tails += 1
+            if tails == 3: hits += (t == 8); break
+print(&quot;simulation:&quot;, hits / N)
+
+C(7,2) = 21   probability = 21 / 2^8 = 21 / 256 = 0.082
+simulation: 0.08238</pre>
+    <p>The exact value and the simulation agree and match option B. No disagreement with the key. This was a standard formula; there is no sign of luck.</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> The r-th success on trial n means exactly r &minus; 1 successes in the first n &minus; 1 trials, followed by a success on trial n.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q7</span></div>
+  </article>
+
+  <article class="qpage brief" id="q8">
+    <div class="strap"><span>Q8 · Bayes' theorem</span><span>Section B · 7 / 9</span></div>
+    <div class="qhead">
+      <h2>Probability that a colour blind person is male</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-ok">Correct (1 mark) · 195s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 0.95</span><span><strong>Correct:</strong> 0.92 to 0.96</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Conditional probability and Bayes' theorem. <em>Notes:</em> <code>Notes/01_engineering-mathematics/31_conditional-probability-and-bayes-theorem.md</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>Suppose 5 men out of 100 and 25 women out of 10000 are color blind. A color blind person is chosen at random. The probability of the person being a male is ________. (Assume male and female to be in equal numbers) [Upto 2 decimal places]</p><div class="opts"><div class="opt key">Your answer: 0.95 (accepted range 0.92 to 0.96)</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q8)</div><dl><dt>Colour blind</dt><dd>A person who cannot tell certain colours apart. Here it is only the event on which we condition.</dd><dt>Conditional probability</dt><dd>P(A | B) = P(A and B) / P(B): the chance of A once B is known to be true.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Men and women are equally numerous, so each has probability 1/2. A man is colour blind with probability 5/100 = 0.05, and a woman with probability 25/10000 = 0.0025. Bayes' theorem gives (0.5 &times; 0.05) / (0.5 &times; 0.05 + 0.5 &times; 0.0025) = 0.05/0.0525 = 0.952, which is 0.95 when rounded.</p>
+    <pre>from fractions import Fraction as F
+male = F(1, 2) * F(5, 100)
+female = F(1, 2) * F(25, 10000)
+print(&quot;P(male and colour blind)   =&quot;, male)
+print(&quot;P(female and colour blind) =&quot;, female)
+print(&quot;P(male | colour blind)     =&quot;, male / (male + female), &quot;=&quot;, round(float(male / (male + female)), 4))
+
+P(male and colour blind)   = 1/40
+P(female and colour blind) = 1/800
+P(male | colour blind)     = 20/21 = 0.9524</pre>
+    <p>No disagreement with the key (0.92 to 0.96). The common factor 1/2 cancels, so the answer is simply 0.05 divided by 0.0525. No sign of luck.</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> When the two groups are equally large, the group probabilities cancel and the answer is the male rate divided by the sum of the two rates.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q8</span></div>
+  </article>
+
+  <article class="qpage brief" id="q10">
+    <div class="strap"><span>Q10 · Eigenvalues and determinant</span><span>Section B · 8 / 9</span></div>
+    <div class="qhead">
+      <h2>Determinant from the characteristic equation</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-ok">Correct (1 mark) · 51s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> &minus;2</span><span><strong>Correct:</strong> &minus;2</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Eigenvalues. <em>Notes:</em> <code>Notes/01_engineering-mathematics/22_eigenvalues-and-eigenvectors.md</code>. <em>Concept Byte:</em> <code>Concept Bytes/Engineering Mathematics/05_eigenvalues-eigenvectors.html</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>If A is a square matrix of order three with its characteristic equation: x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; x + 2 = 0, then its determinant is</p><div class="opts"><div class="opt key">Your answer: &minus;2 (correct)</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q10)</div><dl><dt>Characteristic equation</dt><dd>The equation det(A &minus; &lambda;I) = 0 whose roots are the eigenvalues of A. For a 3 by 3 matrix it is a cubic.</dd><dt>Eigenvalue</dt><dd>A number &lambda; for which A multiplied by some nonzero vector v gives &lambda; times v.</dd><dt>Determinant and eigenvalues</dt><dd>The determinant of a square matrix is the product of its eigenvalues.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>Factorising, x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; x + 2 = (x &minus; 1)(x &minus; 2)(x + 1), so the eigenvalues are 1, 2 and &minus;1, and their product is &minus;2. Without factorising, for a cubic x<sup>3</sup> + &hellip; + c the product of the roots is &minus;c, and here c = 2.</p>
+    <pre>import itertools
+p = lambda x: x**3 - 2*x**2 - x + 2
+roots = [x for x in range(-5, 6) if p(x) == 0]
+print(&quot;integer roots of the characteristic equation:&quot;, roots)
+prod = 1
+for r in roots: prod *= r
+print(&quot;product of the eigenvalues =&quot;, prod, &quot;= determinant of A&quot;)
+print(&quot;check with  det(A) = -p(0) for order three:&quot;, -p(0))
+print(&quot;determinant of a diagonal matrix with these eigenvalues on its diagonal =&quot;, roots[0]*roots[1]*roots[2])
+
+integer roots of the characteristic equation: [-1, 1, 2]
+product of the eigenvalues = -2 = determinant of A
+check with  det(A) = -p(0) for order three: -2
+determinant of a diagonal matrix with these eigenvalues on its diagonal = -2</pre>
+    <p>No disagreement with the key. You answered in 51 seconds, which fits a known rule, so this was skill and not luck.</p>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> For a cubic characteristic equation, the determinant is minus the constant term (the product of the three roots); the trace is the coefficient of x<sup>2</sup> with its sign reversed.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q10</span></div>
+  </article>
+
+  <article class="qpage brief" id="q15">
+    <div class="strap"><span>Q15 · Extreme points of a function</span><span>Section B · 9 / 9</span></div>
+    <div class="qhead">
+      <h2>Finding constants from known extreme points</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-ok">Correct (2 marks) · 216s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> &minus;3</span><span><strong>Correct:</strong> &minus;3</span></div>
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Maxima and minima. <em>Notes:</em> <code>Notes/01_engineering-mathematics/27_maxima-and-minima.md</code>.</p></div>
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>If X = &minus;1 and x = 2 are extreme points of f(x) = &alpha; log|X| + &beta;X<sup>2</sup> + X then 2&beta; &minus; &alpha; = ?</p><div class="opts"><div class="opt key">Your answer: &minus;3 (correct)</div></div>
+    </div>
+    <div class="terms"><div class="qbox-label">Terms you must know (Q15)</div><dl><dt>Extreme point</dt><dd>A point where the function has a local maximum or a local minimum. At such a point the derivative is zero.</dd><dt>Logarithm derivative</dt><dd>The derivative of log|x| is 1/x for every nonzero x.</dd><dt>Simultaneous equations</dt><dd>Two equations in two unknowns that must both be true; here one comes from each extreme point.</dd></dl></div>
+    
+    <h3>Walkthrough</h3>
+    <p>The derivative is f&prime;(x) = &alpha;/x + 2&beta;x + 1. At x = &minus;1 it gives &minus;&alpha; &minus; 2&beta; + 1 = 0, so &alpha; + 2&beta; = 1. At x = 2 it gives &alpha;/2 + 4&beta; + 1 = 0, so &alpha; + 8&beta; = &minus;2. Subtracting, 6&beta; = &minus;3, so &beta; = &minus;1/2 and &alpha; = 2. Then 2&beta; &minus; &alpha; = &minus;1 &minus; 2 = &minus;3.</p>
+    <pre>from fractions import Fraction as F
+# f&#x27;(x) = alpha/x + 2*beta*x + 1.  Unknowns (alpha, beta); one equation per extreme point.
+def solve(x1, x2):
+    # rows: [1/x, 2x] . (alpha, beta) = -1
+    a11, a12, a21, a22 = F(1, x1), F(2*x1), F(1, x2), F(2*x2)
+    det = a11*a22 - a12*a21
+    alpha = (-1*a22 - a12*(-1)) / det
+    beta = (a11*(-1) - a21*(-1)) / det
+    return alpha, beta
+al, be = solve(-1, 2)
+print(&quot;extreme points -1 and 2:  alpha =&quot;, al, &quot; beta =&quot;, be, &quot;  2*beta - alpha =&quot;, 2*be - al)
+print(&quot;check f&#x27;(-1) =&quot;, al/-1 + 2*be*-1 + 1, &quot;  f&#x27;(2) =&quot;, al/2 + 2*be*2 + 1)
+al2, be2 = solve(-1, -2)
+print(&quot;if the key&#x27;s label f&#x27;(-2) were meant (points -1 and -2): 2*beta - alpha =&quot;, 2*be2 - al2)
+
+extreme points -1 and 2:  alpha = 2  beta = -1/2   2*beta - alpha = -3
+check f&#x27;(-1) = 0   f&#x27;(2) = 0
+if the key&#x27;s label f&#x27;(-2) were meant (points -1 and -2): 2*beta - alpha = -1/3</pre>
+    <div class="callout bug"><p><strong>Answer-key note:</strong> the printed solution labels its second equation &ldquo;f&prime;(&minus;2)&rdquo; although it uses the value of f&prime; at x = 2 (it writes &alpha;/2 + 4&beta; + 1). The question says x = 2, so the equation is right and only the label is a typo; the final answer &minus;3 is correct, as the first printed line shows.</p></div>
+
+    <div class="callout warn"><p><strong>Shortcut:</strong> An extreme point means the derivative is zero there, giving one linear equation in the unknown constants for each point. Use the point stated in the question (here x = 2, not &minus;2).</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-10 EM-2</span><span>Q15</span></div>
+  </article>
+
+
+  <article class="qpage" id="glossary">
+    <div class="strap"><span>EM-2 glossary, A&ndash;Z</span><span>Revision sheet</span></div>
+    <h2>EM-2 glossary, A&ndash;Z</h2>
+    <p class="deck" style="font-size:.92em">Every term defined in the terms boxes of the individual questions, in alphabetical order, with the questions in which it appears.</p>
+    <table class="gl"><thead><tr><th>Term</th><th>Definition and example</th><th>Used in</th></tr></thead><tbody><tr><th colspan="3" style="background:#eaf7f2">A</th></tr><tr><td>Alternating game</td><td>The players take turns: A, then B, then A again, and so on, until someone wins.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Antiderivative</td><td>A function whose derivative is the integrand. The definite integral is the antiderivative at the upper limit minus the antiderivative at the lower limit. Example: the antiderivative of sec<sup>2</sup>(x) is tan(x).</td><td><a href="#q16">Q16</a></td></tr><tr><td>&ldquo;At least 7&rdquo;</td><td>7 or more points. With four matches and at most 2 points each, the highest possible total is 8, so &ldquo;at least 7&rdquo; means exactly 7 or exactly 8 points.</td><td><a href="#q14">Q14</a></td></tr><tr><td>&ldquo;At most one&rdquo;</td><td>Zero or one. It includes the persons with <em>no</em> symptom as well as those with exactly one. Forgetting the first group is the usual slip.</td><td><a href="#q13">Q13</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">B</th></tr><tr><td>Bayes' theorem</td><td>P(guessed | correct) = P(guessed) &times; P(correct | guessed) / P(correct). It reverses the direction of a conditional probability.</td><td><a href="#q12">Q12</a>, <a href="#q6">Q6</a></td></tr><tr><td>Binomial coefficient C(n, k)</td><td>The number of ways to choose k items from n, equal to n! / (k!(n &minus; k)!). Example: C(7, 2) = 21.</td><td><a href="#q7">Q7</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">C</th></tr><tr><td>Characteristic equation</td><td>The equation det(A &minus; &lambda;I) = 0 whose roots are the eigenvalues of A. For a 3 by 3 matrix it is a cubic.</td><td><a href="#q10">Q10</a></td></tr><tr><td>Cofactor (Laplace) expansion</td><td>The rule det A = the sum, along any one chosen row, of (entry) &times; (cofactor sign) &times; (minor). Choosing a row with many zeros removes most terms.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Cofactor sign (&minus;1)<sup>i+j</sup></td><td>The sign attached to the entry in row i and column j. It is plus when i + j is even and minus when i + j is odd, so the signs form a checkerboard that starts with plus in the top-left corner. The entry 3 sits in row 1, column 4, so its sign is (&minus;1)<sup>5</sup> = &minus;1.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Colour blind</td><td>A person who cannot tell certain colours apart. Here it is only the event on which we condition.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Complement</td><td>The probability that an event does not happen: 1 minus the probability that it happens. Example: A fails to throw 6 with probability 1 &minus; 5/36 = 31/36.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Conditional probability</td><td>P(A | B) = P(A and B) / P(B): the chance of A once B is known to be true.</td><td><a href="#q8">Q8</a></td></tr><tr><td>Conditional probability P(E | F)</td><td>The probability of the event E when we already know that the event F has happened. It equals P(E and F) divided by P(F). Example: P(guessed | correct) means &ldquo;among the correct answers only, what fraction were guesses&rdquo;.</td><td><a href="#q12">Q12</a></td></tr><tr><td>Continuity at a point</td><td>A function is continuous at x = p when the limit from the left, the limit from the right and the value f(p) are all the same number. A piecewise function can only fail at the places where one formula hands over to another.</td><td><a href="#q5">Q5</a></td></tr><tr><td>Continuous on (0, &pi;)</td><td>The function is continuous at every point strictly between 0 and &pi;. At each such point c the function has a value, a limit, and the two are equal. The end points 0 and &pi; are not required.</td><td><a href="#q17">Q17</a></td></tr><tr><td>cosec x and cot x</td><td>cosec x = 1/sin x and cot x = cos x / sin x. The antiderivative of cosec<sup>2</sup>(x) is &minus;cot x.</td><td><a href="#q16">Q16</a></td></tr><tr><td>Critical point</td><td>A point where the derivative f&prime;(x) is zero. A maximum or a minimum inside an interval can only occur at a critical point (or at an end point that belongs to the interval).</td><td><a href="#q9">Q9</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">D</th></tr><tr><td>Definite integral</td><td>The area under a curve between two limits, counted positive when the curve is above the axis. Example: the integral of 1 from 0 to 3 is 3.</td><td><a href="#q16">Q16</a></td></tr><tr><td>Derivative f&prime;(x)</td><td>The slope of the tangent to the graph at x. For f(x) = x<sup>3</sup> the derivative is 3x<sup>2</sup>.</td><td><a href="#q1">Q1</a></td></tr><tr><td>Determinant</td><td>A single number computed from a square matrix. It is zero exactly when the rows of the matrix are linearly dependent. For the 2 by 2 matrix with rows [a, b] and [c, d] it is ad &minus; bc.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Determinant and eigenvalues</td><td>The determinant of a square matrix is the product of its eigenvalues.</td><td><a href="#q10">Q10</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">E</th></tr><tr><td>Eigenvalue</td><td>A number &lambda; for which A multiplied by some nonzero vector v gives &lambda; times v.</td><td><a href="#q10">Q10</a></td></tr><tr><td>Extreme point</td><td>A point where the function has a local maximum or a local minimum. At such a point the derivative is zero.</td><td><a href="#q15">Q15</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">G</th></tr><tr><td>&ldquo;Given that&rdquo;</td><td>The words after &ldquo;given that&rdquo; describe the group we restrict attention to. The two statements in this question restrict to different groups: the first to guessed questions, the second to correct answers.</td><td><a href="#q12">Q12</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">H</th></tr><tr><td>Half-angle identity</td><td>1 + cos x = 2 cos<sup>2</sup>(x/2). At x = 1 both sides equal 1.5403.</td><td><a href="#q16">Q16</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">I</th></tr><tr><td>Inclusion&ndash;exclusion for three sets</td><td>|A &cup; B &cup; C| = |A| + |B| + |C| &minus; |A &cap; B| &minus; |A &cap; C| &minus; |B &cap; C| + |A &cap; B &cap; C|. The last term is added back because the persons in all three sets were subtracted once too often.</td><td><a href="#q13">Q13</a></td></tr><tr><td>Inclusion&ndash;exclusion for two sets</td><td>|A &cup; B| = |A| + |B| &minus; |A &cap; B|. The persons in both sets are counted twice when the sizes are added, so one copy is subtracted. Example: 190 + 220 &minus; 330 = 80 persons have both fever and cough.</td><td><a href="#q13">Q13</a></td></tr><tr><td>Increasing and decreasing function</td><td>A function is increasing on an interval where f&prime;(x) is positive (the graph rises) and decreasing where f&prime;(x) is negative (the graph falls).</td><td><a href="#q3">Q3</a></td></tr><tr><td>Independent events</td><td>Events where the result of one does not change the probability of the other. Each throw of the dice is independent of every earlier throw, so probabilities of successive throws multiply.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Independent outcomes</td><td>The result of one match does not change the probabilities for another match, so the probability of a particular sequence of results is the product of the individual probabilities. Example: two wins in a row, each with probability 0.5, have probability 0.25.</td><td><a href="#q14">Q14</a></td></tr><tr><td>Infinite geometric series</td><td>The sum a + ar + ar<sup>2</sup> + &hellip; equals a/(1 &minus; r) when r is between &minus;1 and 1. Example: 1 + 1/2 + 1/4 + &hellip; = 2.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Integral function F(x)</td><td>F(x) is the integral from a fixed number to x of a function g(t) dt. If g is bounded (stays between two fixed numbers) then F is continuous, because adding a thin slice of width h changes the area by at most (the bound) &times; h.</td><td><a href="#q17">Q17</a></td></tr><tr><td>Intersection (&ldquo;and&rdquo;)</td><td>The set of persons who have all the listed symptoms. The persons with both fever and cough form the intersection of the fever set and the cough set.</td><td><a href="#q13">Q13</a></td></tr><tr><td>Interval (0, 2)</td><td>The open interval: all real numbers strictly between 0 and 2. The end points 0 and 2 are not included, so a value reached only at an end point does not count.</td><td><a href="#q9">Q9</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">J</th></tr><tr><td>Jump discontinuity</td><td>A point where the left limit and the right limit both exist but are different. The graph breaks into two pieces at different heights.</td><td><a href="#q17">Q17</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">L</th></tr><tr><td>Law of total probability</td><td>P(correct) = P(knows) &times; P(correct | knows) + P(guesses) &times; P(correct | guesses). It adds the ways of being correct over the two separate cases.</td><td><a href="#q12">Q12</a></td></tr><tr><td>Left limit and right limit</td><td>The value the function approaches as x comes towards c from the left side, and from the right side. A function is continuous at c only when both limits exist, are equal, and equal the value at c.</td><td><a href="#q17">Q17</a></td></tr><tr><td>Local maximum / local minimum</td><td>A point where the function is higher (or lower) than at every nearby point. A local value is not necessarily the largest or smallest value on the whole interval. Example: x<sup>2</sup> has a local minimum of 0 at x = 0.</td><td><a href="#q9">Q9</a></td></tr><tr><td>Local maximum and local minimum</td><td>A point where the function changes from increasing to decreasing is a local maximum; from decreasing to increasing, a local minimum. The second derivative f&Prime;(x) = 12x &minus; 6 is negative at x = &minus;1 (maximum) and positive at x = 2 (minimum).</td><td><a href="#q3">Q3</a></td></tr><tr><td>Logarithm derivative</td><td>The derivative of log|x| is 1/x for every nonzero x.</td><td><a href="#q15">Q15</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">M</th></tr><tr><td>Mean value theorem</td><td>If a function is continuous on [a, b] and differentiable on (a, b), then some point c strictly between a and b has a tangent slope f&prime;(c) equal to the average slope (f(b) &minus; f(a)) / (b &minus; a). Example: a car whose average speed over a trip was 60 km/h must have been travelling at exactly 60 km/h at some instant.</td><td><a href="#q1">Q1</a></td></tr><tr><td>Minor M<sub>ij</sub></td><td>The determinant of the smaller matrix left after deleting row i and column j. Example: deleting row 1 and column 4 of the matrix here leaves a 4 by 4 matrix.</td><td><a href="#q2">Q2</a></td></tr><tr><td>MSQ</td><td>Multiple select question: one or more options are correct, and full marks need exactly the correct set. There is no negative marking.</td><td><a href="#q9">Q9</a>, <a href="#q17">Q17</a></td></tr><tr><td>Mutually exclusive cases</td><td>Cases that cannot happen together, such as a total of exactly 7 points and a total of exactly 8 points. The probability that one or the other happens is the sum of the two probabilities.</td><td><a href="#q14">Q14</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">N</th></tr><tr><td>NAT</td><td>Numerical answer type: the answer is typed as a number, and there is no negative marking for a wrong one.</td><td><a href="#q2">Q2</a></td></tr><tr><td>Negative binomial (waiting for the r-th success)</td><td>The probability that the r-th success happens exactly on trial n is C(n &minus; 1, r &minus; 1) p<sup>r</sup> (1 &minus; p)<sup>n &minus; r</sup>.</td><td><a href="#q7">Q7</a></td></tr><tr><td>Number of arrangements C(4, 1) = 4</td><td>If exactly one match is worth 1 point and the other three are worth 2, the 1-point match can be any of the 4 matches, so there are 4 different sequences. Each has the same probability 0.05 &times; 0.5 &times; 0.5 &times; 0.5.</td><td><a href="#q14">Q14</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">P</th></tr><tr><td>Piecewise function</td><td>A function defined by different formulas on different parts of its domain. Continuity has to be checked at the point where the formulas meet; each formula by itself is continuous in its own interval here.</td><td><a href="#q17">Q17</a>, <a href="#q5">Q5</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">R</th></tr><tr><td>Reflection property</td><td>The integral from a to b of f(x) dx equals the integral from a to b of f(a + b &minus; x) dx. It is the trick in Made Easy's solution: here a + b = &pi;, and cos(&pi; &minus; x) = &minus;cos x.</td><td><a href="#q16">Q16</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">S</th></tr><tr><td>sec x</td><td>The reciprocal of cos x, that is 1/cos x. Its square has the antiderivative tan x.</td><td><a href="#q16">Q16</a></td></tr><tr><td>Second derivative test</td><td>At a critical point c, if f&Prime;(c) is negative then c is a local maximum, and if f&Prime;(c) is positive then c is a local minimum. If it is zero the test does not decide.</td><td><a href="#q9">Q9</a>, <a href="#q4">Q4</a></td></tr><tr><td>Simultaneous equations</td><td>Two equations in two unknowns that must both be true; here one comes from each extreme point.</td><td><a href="#q15">Q15</a></td></tr><tr><td>Stationary point</td><td>A point where f&prime;(x) = 0. Every local maximum or minimum of a differentiable function is a stationary point, but not every stationary point is one of them.</td><td><a href="#q4">Q4</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">T</th></tr><tr><td>Throwing a pair of dice</td><td>Two six-sided dice are rolled together. There are 6 &times; 6 = 36 equally likely outcomes. &ldquo;Throws 6&rdquo; means that the two numbers add up to 6.</td><td><a href="#q11">Q11</a></td></tr><tr><td>Total probability</td><td>P(black) is found by adding, over every bag, the probability of that bag times the probability of black from that bag.</td><td><a href="#q6">Q6</a></td></tr><tr><td>True-false question</td><td>A question with exactly two possible answers. A pure guess is right with probability 1/2, which is the first number given in the question.</td><td><a href="#q12">Q12</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">U</th></tr><tr><td>Undefined point</td><td>A point where the function has no value, such as tan x at &pi;/2, where cos x = 0. A function cannot be continuous at a point where it is not defined.</td><td><a href="#q17">Q17</a></td></tr><tr><td>Union (&ldquo;or both&rdquo;)</td><td>The set of persons who have at least one of the listed symptoms. &ldquo;Fever or cough or both&rdquo; counts everyone with fever, everyone with cough, and everyone with both, each person once.</td><td><a href="#q13">Q13</a></td></tr><tr><th colspan="3" style="background:#eaf7f2">V</th></tr><tr><td>Venn diagram</td><td>A picture of overlapping circles in which each region is one exact combination of memberships, so the region counts add up to the total of 900.</td><td><a href="#q13">Q13</a></td></tr></tbody></table>
+  </article>
+
+</main>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>

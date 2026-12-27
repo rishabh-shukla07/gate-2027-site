@@ -1,0 +1,167 @@
+[
+ {
+  "n": 1,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Skipped\nTime Taken: 36\ni\nQuestion No. 1\n\nConsider two cache organizations:\n(i) The first one is a 128 KB, 2 way set associative cache with 32 byte block size.\n(ii) The second one is a 128 KB direct-mapped cache.\u00a0Both use 32 bits addressing.\u00a0A 2 to 1 multiplexer has latency of 0.5 ns and K-bit comparator has a latency of\nWhat is the difference between the hit latencies of the two cache (i.e., associative hit latency\u00a0direct mapped hit latency) in nano seconds?\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:40.79%\nAvg Time Taken:\n194.95\ni\nSolution\nCorrect Answer: 0.75\n\nReport Solution\nNext\nBack to Results",
+  "figs": [
+   "q01_fig1.png",
+   "q01_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip38-1775201720875.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip39-1775201752688.png"
+  ]
+ },
+ {
+  "n": 2,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 82\ni\nQuestion No. 2\n\nWhich of the following statement are false?\n\nA.\n\nDMA controller is initialized by the I/O device for number of bytes to be transferred.\n\nB.\n\nThe DMA controller sends DMA-ACK signal to I/O device after \u00a0getting DMA-REQ signal from I/O device.\n\nC.\n\nThe DMA transfer begins after CPU relinquishes the bus control.\n\nMarked Answer\nD.\n\nCPU provides information about number of bytes to be transferred and memory address to\u00a0DMA controller.\n\nAvg Attempt Rate:86.4%\nAvg Time Taken:\n92.62\ni\nSolution\nCorrect Answer: A, B\n\n\u2022 DMA is a method that allows an I/O device to send or receive data directly to or from the\u00a0memory, bypassing the CPU to speedup memory operations. The process is managed by a\u00a0chip known as a DMA controller.\n\u2022 DMA controller asserts a DMA request signal to the CPU.\n\u2022 CPU complete its current bus activity and returns a DMA-ACK signal to DMA controller.\n\u2022 DMA transfer begins only after receiving the DMA ACK.\n\u2022 CPU does not provide information about number of bytes to be transferred to DMA controller.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 3,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 327\ni\nQuestion No. 3\n\nConsider 4 MBPS IO device connected to 64 bits CPU using DMA interface. 64 words data is\u00a0transferred from the IO to memory using DMA interface main memory machine cycle time is\u00a00.5 micro sec. Percentage of CPU time consumed in he DMA operation is ________.\n\nA.\n\n25\n\nB.\n\n20\n\nC.\n\n4\n\nD.\n\n80\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 56.41% students)\nAvg Attempt Rate:34.21%\nAvg Time Taken:\n191.04\ni\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q03_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip37-1775201533782.png"
+  ]
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 70\ni\nQuestion No. 4\n\nConsider cache memory with a hit ratio of 80% having access time of 40 ns. Access time of a main\u00a0memory is 5 times of a cache memory access time.\u00a0What is the average memory access time?\n\nA.\n\n72 ns\n\nB.\n\n92 ns\n\nMarked Answer\nC.\n\n80 ns\n\nD.\n\n68 ns\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nA (Chosen by 50.47% students)\nAvg Attempt Rate:92.98%\nAvg Time Taken:\n113.05\ni\nSolution\nCorrect Answer: C\n\nTavg\u00a0 = (0.8 \u00d7 40) + (1 \u2013 0.8) (200 + 40)\n= 32 + 48 = 80 ns\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 239\ni\nQuestion No. 5\n\nA 8 way set associative cache of 128 KB is organized with 64 byte blocks. The main memory size\u00a0is 4 GB. Each line in a set has 1 valid bit, 1 dirty bit and 3 replacement bits along with a tag. How\u00a0much tag directory space is present in the cache controller. (In K bits)\n\nA.\n\n42\n\nMarked Answer\nB.\n\n46\n\nC.\n\n44\n\nD.\n\n36\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 82.12% students)\nAvg Attempt Rate:78.51%\nAvg Time Taken:\n219.67\ni\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q05_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip36-1775201354766.png"
+  ]
+ },
+ {
+  "n": 6,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 164\ni\nQuestion No. 6\n\nConsider a 2-way set associative cache with 8 cache blocks. If the memory block requests are\u00a0accessed 2 time in the following order 0, 4, 8, 4, 0, 4, 8, 4, 3, 15, 19, 15, 3, 15, 19, 15. If LRU\u00a0replacement policy is used, then the total number of misses are ________.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:80.26%\nAvg Time Taken:\n234.31\ni\nSolution\nCorrect Answer: 18\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q06_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip35-1775201267199.png"
+  ]
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 48\ni\nQuestion No. 7\n\nWhich of the following statements is/are correct?\n\nMarked Answer\nA.\n\nPolling can increase CPU overhead because the processor periodically checks the status of\u00a0I/O devices, even when no device requires service.\n\nB.\n\nIn polling, control is initiated by the peripheral device to notify the CPU when it is ready.\n\n\n\nMarked Answer\nC.\n\nDuring cycle-stealing DMA, the CPU is temporarily prevented from accessing the system bus\u00a0while the DMA controller performs a data transfer.\n\nMarked Answer\nD.\n\nThe DMA controller communicates directly with memory without involving the CPU for each\u00a0data word transfer.\n\nAvg Attempt Rate:85.53%\nAvg Time Taken:\n72.76\ni\nSolution\nCorrect Answer: C, A, D\nIn polling, the CPU periodically checks the status of an I/O device to determine whether it\u00a0requires service. Even when no device needs attention, the processor continues performing\u00a0these checks, resulting in unnecessary CPU overhead. So, option (a) is correct.\nIn polling, the CPU initiates the process of checking the device status. The peripheral does not\u00a0independently notify the CPU when it is ready. Such notification is associated with interruptdriven\u00a0I/O. So, option (b) is incorrect.\nDuring cycle-stealing DMA, the DMA controller temporarily takes control of the system bus\u00a0to perform a data transfer. During this period, the CPU is temporarily prevented from accessing\u00a0the bus. However, the CPU is not halted throughout the entire DMA operation. So, option (c)\u00a0is correct.\nIn DMA, the DMA controller transfers data directly between the I/O device and main memory\u00a0without requiring CPU intervention for every individual data word. The CPU is involved in\u00a0initiating the DMA operation and is notified upon its completion. So, option (d) is correct.\n\nTherefore, the correct options are (a), (c) and (d).\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 8,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 180\ni\nQuestion No. 8\n\nA cache memory provides a speed up of 7.27 over main memory. If the cache is 40 times faster\u00a0than main memory, what percentage of total execution time is spent accessing the cache?\n\nA.\n\n82%\n\nB.\n\n85%\n\nMarked Answer\nC.\n\n88%\n\nD.\n\n90%\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 75.81% students)\nAvg Attempt Rate:27.19%\nAvg Time Taken:\n179.35\ni\nSolution\nCorrect Answer: C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q08_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip34-1775201083068.png"
+  ]
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 122\ni\nQuestion No. 9\n\nConsider the following statements:\nS1\u00a0: If compulsory misses are more common then the designers should consider increasing the\u00a0cache line size to take better advantage of locality.\nS2\u00a0: If capacity misses are most common then the designer should consider increasing the total\u00a0cache size so it can contain more lines.\nS3\u00a0: If conflict misses are most common then the designer should increases the cache\u2019s associatively,\u00a0in order to provide more flexibility when collision occur.\nWhich of the above statements are true, with respect to reducing number of cache misses.\n\nA.\n\nOnly S2 is true\n\nB.\n\nOnly S3 is true\n\nC.\n\nBoth S1 and S2 are true\n\nMarked Answer\nD.\n\nAll the statements are true\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 84.78% students)\nAvg Attempt Rate:80.7%\nAvg Time Taken:\n77.23\ni\nSolution\nCorrect Answer: D\n\n\u2022 By increasing cache line size, number of cache blocks will decrease. So, compulsory misses are\u00a0decrease and we can take advantage of locality.\n\u2022 By increasing cache size, number of lines per cache increase so, capacity misses are reduced.\n\u2022 By increasing cache associativity, we have more lines in particular set, so it provide more\u00a0flexibility and reduce number of conflict misses.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 132\ni\nQuestion No. 10\n\nConsider a hypothetical computer system which has DMA support. The DMA module transfer\u00a0one 16-bit character in one CPU cycle from a device to memory through cycle stealing mode at\u00a0regular intervals. Consider a 4 MHz processor. If 0.4% of processor cycles are used for DMA, the\u00a0data transfer rate of the device is ________ bytes per second.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:50.44%\nAvg Time Taken:\n164.66\ni\nSolution\nCorrect Answer: 32000\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q10_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip33-1775200741059.png"
+  ]
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 61\ni\nQuestion No. 11\n\nConsider cache memory with an access time of 50 ns having hit ratio of 70%. Miss penalty of a\u00a0cache is 300 ns. Average memory access time is ________ (ns)?\n\nMarked Answer\nA.\n\n140 ns\n\nB.\n\n125 ns\n\nC.\n\n110 ns\n\nD.\n\n135 ns\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 55.24% students)\nAvg Attempt Rate:92.11%\nAvg Time Taken:\n77.17\ni\nSolution\nCorrect Answer: B\n\nTavg\u00a0 = (0.7 \u00d7 50) + (1 \u2013 0.7) 300 ns\n= 35 + 90 = 125 ns\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 12,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 282\ni\nQuestion No. 12\n\nConsider a disk that rotates at 60000 rotations per minute and has a transfer rate of 80 MBps. If\u00a0the average seek time of the disk is twice the average rotational delay and the controller\u2019s transfer\u00a0time is 8 times the disk transfer time, the average time to read or write a 128 byte sector of the\u00a0disk is ________ msec. (Upto 4 decimal places)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:32.89%\nAvg Time Taken:\n147.97\ni\nSolution\nCorrect Answer: 1.513 - 1.513\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q12_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip32-1775200543506.png"
+  ]
+ },
+ {
+  "n": 13,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 123\ni\nQuestion No. 13\n\nConsider m-way set associative cache with 32-bit addresses and having block size 128 Bytes. If\u00a0cache memory has 1024 blocks and TAG bits are 17, then what is the number of sets and associativity\u00a0of cache?\n\nA.\n\n128 sets, 8-way set associativity\n\nMarked Answer\nB.\n\n256 sets, 4-way set associativity\n\nC.\n\n256 sets, 8-way set associativity\n\nD.\n\nCannot be determined\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 79.4% students)\nAvg Attempt Rate:87.28%\nAvg Time Taken:\n146.17\ni\nSolution\nCorrect Answer: B\n\nNumber of sets bits = 32 \u2013 (17 + 7)\n= 32 \u2013 24 = 8\ni.e. 256 sets are present.\nSince number of block in cache = 1024\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q13_fig1.png",
+   "q13_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip29-1775200454086.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip31-1775200480676.png"
+  ]
+ },
+ {
+  "n": 14,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 146\ni\nQuestion No. 14\n\nConsider the following statements:\nS1\u00a0: Direct mapped caches do not need a cache block replacement policy, where as fully associative\u00a0cache need.\nS2\u00a0: Direct mapped cache, may produce more misses if programs refers to memory words that\u00a0occupy a same tag value.\nWhich of the following options is correct?\n\nMarked Answer\nA.\n\nOnly S1 is true\n\nB.\n\nOnly S2\u00a0is true\n\nC.\n\nBoth S1\u00a0and S2\u00a0are true\n\nD.\n\nNeither of S1 nor S2 is true.\n\nMost Deceptive Choice\ni\nThe most popular option chosen by students. Deceptive as it was not the correct answer \u2014 a common trap worth reviewing carefully.\n:\nC (Chosen by 40.98% students)\nAvg Attempt Rate:80.26%\nAvg Time Taken:\n73.29\ni\nSolution\nCorrect Answer: A\n\n\u2022 Since in direct mapped cache a block can mapped to only a particular block by using formula\u00a0[MM block % cache blocks = cache block number]. Where as in fully associative cache a block\u00a0can mapped to more than one cache block with in a set so only fully associative cache needs\u00a0cache replacement policy. So, statement is true.\n\u2022 Since in direct mapped cache, mapping is based on line offset not on TAG and those memory\u00a0addresses having same line offset are mapped to same cache line. Therefore, if a program\u00a0refers to memory access with same TAG value does not ensure more misses. Hence this\u00a0statement is false.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 15,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 265\ni\nQuestion No. 15\n\nConsider a two-way set associative cache with total of 8 cache blocks and the following sequence\u00a0of memory block requests arrived:\n20, 17, 21, 32, 20, 16, 27, 22, 7, 16, 32\nIf LRU replacement policy is used then the hit ratio will be ________. (Upto 2 decimal places\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:83.77%\nAvg Time Taken:\n169.15\ni\nSolution\nCorrect Answer: 0.18 - 0.19\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q15_fig1.png",
+   "q15_fig2.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip27-1775200071402.png",
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip28-1775200079757.png"
+  ]
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: NAT\nStatus: Correct\nTime Taken: 335\ni\nQuestion No. 16\n\nSuppose that in 1200 memory references, there are 240 misses in the first-level cache and 60 misses\u00a0in the second-level cache.\nAssume that miss penalty from L2\u00a0cache to main memory is 120 cycles, and the hit time of the L2 cache is 30 cycles.\nIf there are 3 memory references per instruction, the average stall per instruction is ________\ncycles.\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:30.7%\nAvg Time Taken:\n138.62\ni\nSolution\nCorrect Answer: 36\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip26-1775199998718.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 41\ni\nQuestion No. 17\n\nConsider the following statements:\nS1\u00a0: In write back protocol, cache location and main memory location are updated simultaneously.\nS2\u00a0: Modified or dirty bits are used by write through protocol.\nWhich of the following is false?\n\nA.\n\nOnly S1\n\nB.\n\nOnly S2\n\nMarked Answer\nC.\n\nBoth S1\u00a0and S2\n\nD.\n\nNeither S1 Nor S2\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 64.74% students)\nAvg Attempt Rate:83.33%\nAvg Time Taken:\n53.67\ni\nSolution\nCorrect Answer: C\n\nWrite back protocol first cache is updated and market by dirty bit then main memory is update.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ }
+]

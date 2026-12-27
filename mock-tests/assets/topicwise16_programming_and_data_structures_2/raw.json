@@ -1,0 +1,145 @@
+[
+ {
+  "n": 1,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 197\ni\nQuestion No. 1\n\nConsider the following keys, insert into a hash table keys:\nk = {18, 26, 35, 41, 57, 63, 70, 89, 97, 104}\nHash table size m = 13\nWhich of the following hash function will result in the minimum number of collision using linear\u00a0probing.\n\nA.\n\nh1 (k) = k mod 13\n\nB.\n\nh2(k) = (2k + 5) mod 13\n\nC.\n\nh3 (k) = (k \u00f7 7) mod 13\n\nD.\n\nh4 (k) = (k * k + 3) mod 13\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 45.77% students)\nAvg Attempt Rate:47.33%\nAvg Time Taken:\n277.04\ni\nSolution\nCorrect Answer: C\n\nReport Solution\nNext\nBack to Results",
+  "figs": [
+   "q01_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip0-1796105286330.png"
+  ]
+ },
+ {
+  "n": 2,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 138\ni\nQuestion No. 2\n\nConsider the function f defined below:\nstruct item\n{\nint data;\nstruct item * next;\n};\nint f (struct item *p)\n{\nreturn((p == NULL ||(p \u2192 next == NULL)||\n((p \u2192 data <= p \u2192 next \u2192 data) &&\nf (p \u2192 next)));\n}\nFor a given linked list p, the function f return 1 if and only if\n\nA.\n\nthe list is empty or has exactly one element\n\nMarked Answer\nB.\n\nthe elements in the list are sorted in non-decreasing order of data value\n\nC.\n\nthe elements in the list are sorted in non-increasing order of data value\n\nD.\n\nnot all elements in the list have the same data value\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 77.78% students)\nAvg Attempt Rate:78%\nAvg Time Taken:\n134.14\ni\nSolution\nCorrect Answer: B\n\nFor a given linked list p, the function returns 1 if and only if the elements in the list are sorted in\u00a0non-decreasing order of the data value. f returns 1, if p == NULL or p \u2192 next == NULL.\nBut, if and only if makes option (a) as false.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 3,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 184\ni\nQuestion No. 3\n\nSuppose that queue operations are implemented using stack operation. Enqueue(x) and Dequeue( )\u00a0are queue operations whereas Pop( ) and Push(x) are stack operations. Consider the following\u00a0code:\n\nEnqueue(S1, x)\n{\nPush(S1, x);\n}\nDequeue(S1, S2)\n{\nif(!IsEmptyStack(S2))\nreturn Pop(S2);\nelse{\nwhile(!IsEmptyStack(S1\n))\nStmt1;\nreturn Stmt2;\n}\n}\nFill the missing statement Stmt1 and Stmt2 to perform Dequeue operation correctly (here S1\n\u00a0and\nS2\n\u00a0are two stacks)\nNote: Queue is implemented using two stacks (S1\n\u00a0and S2)\n\nMarked Answer\nA.\n\nStmt1: Push (S2, Pop (S1)); Stmt2: pop(S2);\n\nB.\n\nStmt1: Push (S1, Pop (S2)); Stmt2: pop(S1);\n\nC.\n\nStmt1: Push (S1, Pop (S2)); Stmt2: pop(S2);\n\nD.\n\nStmt1: Push (S2, Pop (S1)); Stmt2: pop(S1);\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 83.61% students)\nAvg Attempt Rate:61%\nAvg Time Taken:\n143.85\ni\nSolution\nCorrect Answer: A\n\nThis is just the implementation of queue using two stacks.\nEnqueue(q, x)\n1. Push x to stack1\nDequeue(q)\n1. If both stacks are empty then error.\n2. If stack2 is empty\nWhile stack1 is not empty, push everything from stack1 to stack2.\n3. Pop the element from stack2 and return it.\nStmt1: Push (S2, Pop (S1)); Stmt2: pop(S2);\nHence option (a) is answer.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 4,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 108\ni\nQuestion No. 4\n\nConsider the doubly circular linked list, initialized with the nodes 5, 10, 15, 20, 25, 30, 35 and 40.\n\n\nEach node have prev and next pointer; to hold address values of previous and next connected\nnode.\nConsider the pseudo C code:\n{\nHead = Head \u2192 next \u2192 next \u2192 prev;\nHead = Head \u2192 next\n}\nWhat will be the value of\nHead \u2192 next \u2192 prev \u2192 prev \u2192 prev \u2192 prev \u2192 next \u2192 data\n\nA.\n\n10\n\nMarked Answer\nB.\n\n5\n\nC.\n\n35\n\nD.\n\n40\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 63.4% students)\nAvg Attempt Rate:88.33%\nAvg Time Taken:\n144.76\ni\nSolution\nCorrect Answer: B\n\nHead \u2192 pointing to node 15\nHead \u2192 next : point to 20\nHead \u2192 next \u2192 prev: point to 15\nMoving head 3 time prev: point to 40 node\nNow (head) \u2192 next: point to node 5\n(head) \u2192 next \u2192 data: gives node 5 value\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q04_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip19-1775452504116.png"
+  ]
+ },
+ {
+  "n": 5,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 100\ni\nQuestion No. 5\n\nWhat does the following C statement declare?\nchar (* x[5]) (int *);\n\nA.\n\nx is a pointer to array of 5 functions which take int pointer as argument and return char.\n\nB.\n\nx is a pointer to array to 5 pointers to function which takes int pointer as argument and return\u00a0char.\n\nMarked Answer\nC.\n\nx is an array of 5 pointers to function which takes int pointer as argument and return char.\n\nD.\n\nx is an array of 5 functions which take int pointer as argument and return char.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 62.35% students)\nAvg Attempt Rate:82.33%\nAvg Time Taken:\n82.27\ni\nSolution\nCorrect Answer: C\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 6,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 16\ni\nQuestion No. 6\n\nConsider the following C program:\n# include <stdio.h>\nextern int a;\nextern int b;\nint fun( )\n{\nstatic int i = 10;\ni++;\nreturn a * b + i;\n}\nint main( )\n{\nint x = fun( );\nprintf(\u201c%d\u201d, x);\nreturn 0;\n}\nint a = 5;\nint b = 6;\nWhich of the following is correct for above program?\n\nA.\n\nOutput of the program is 41.\n\nB.\n\nOutput of program is 11.\n\nC.\n\nMemory allocated to variable i is in activation record of function \u2018fun\u2019.\n\nD.\n\nNone of the above\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nA (Chosen by 86.87% students)\nAvg Attempt Rate:86.33%\nAvg Time Taken:\n107.1\ni\nSolution\nCorrect Answer: A\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 7,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 358\ni\nQuestion No. 7\n\nConsider inserting the following sequence of disk net integer into an initially empty tree.\n[50, 30, 70, 20, 40, 60, 80, 10, 25, 35]\nLet tree A be a binary search tree built using this order.\nLet tree B be an AVL built using same key but insert from right to left.\n\nA.\n\nThe height of tree A is greater than the height of tree B.\n\nMarked Answer\nB.\n\nThe postorder travel of Tree B, is [10, 30, 25, 20, 50, 40, 70, 80, 60, 35]\n\nMarked Answer\nC.\n\nThe node 25 is at a different depth in tree A and tree B.\n\nD.\n\nTree B will require two rotation to maintain balance during insertion.\n\nAvg Attempt Rate:66%\nAvg Time Taken:\n309.74\ni\nSolution\nCorrect Answer: B, C\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q07_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip18-1775452274848.png"
+  ]
+ },
+ {
+  "n": 8,
+  "status": "Incorrect",
+  "text": "Marks Awarded:-0.33\nQuestion Type: MCQ\nStatus: Incorrect\nTime Taken: 117\ni\nQuestion No. 8\n\nConsider a pointer head1 pointing to the first node of a singly linked list and head2 pointing to\u00a0the first node of a circular singly linked list.\nWhich of the following approaches can be used to distinguish between the two types without\u00a0modifying the list?\nS1 : Keep traversing the list until you reach a node where (node \u2192 next == NULL), so that it is\u00a0single linked list.\nS2 : Keep two pointer moving at different speeds (slow and fast); if they ever met, the list is\u00a0circular.\nS3 : Check if the last nodes next is head, so that it is circular single linked list.\nWhich of the above statement are correct?\n\nA.\n\nS1 and S2\u00a0are sufficient not S3\n\n\n\nMarked Answer\nB.\n\nS3 is the incorrect approach.\n\nC.\n\nOnly S2 and S3 are correct approach.\n\nD.\n\nEach statement is individually satisfies for distinguishing.\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nD (Chosen by 58.33% students)\nAvg Attempt Rate:76%\nAvg Time Taken:\n103.43\ni\nSolution\nCorrect Answer: D\n\nAll statements are individually correct and correctly check, whether a linked list is singly linked\u00a0list or circular singly linked list.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 9,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 134\ni\nQuestion No. 9\n\nConsider the following program fragment, where \u2018k\u2019 is int type variable. What is the value stored\u00a0in the variable \u2018k\u2019 immediately after the for loop terminates?\nfor(k = 1; k < 100; ++k)\nk* = (k + 1);\n\nA.\n\n1806\n\nMarked Answer\nB.\n\n183\n\nC.\n\n265\n\nD.\n\n677\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 72.82% students)\nAvg Attempt Rate:65%\nAvg Time Taken:\n162.53\ni\nSolution\nCorrect Answer: B\n\nThe statement k* = (k + 1) is executed 3 times.\nk = 1 * (1 + 1);\u00a0 \u00a0 \u00a0 \u00a0 \u00a0// k = 2\n++k;\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0// k = 3\nk = 3 * (3 + 1);\u00a0 \u00a0 \u00a0 \u00a0 \u00a0// k = 12\n++k;\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0// k = 13\nk = 13 * (13 + 1);\u00a0 \u00a0 \u00a0// k = 182\n++k;\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0// k = 183\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 10,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 136\ni\nQuestion No. 10\n\nConsider a binary search tree with N nodes, where all values are distinct:\nPerform the following operation:\n(i) Remove all the nodes from the BST in such a way that their values are collected in inorder\u00a0traversal order.\n(ii) Insert the removed values one by one into a singly linked list.\nWhat is the overall time complexity of this operation?\n\nA.\n\n\u0398(N log N)\n\nB.\n\n\u039f(N log N)\n\nMarked Answer\nC.\n\n\u039f(N2)\n\nD.\n\n\u2126(N log N)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 44.5% students)\nAvg Attempt Rate:72.67%\nAvg Time Taken:\n92.39\ni\nSolution\nCorrect Answer: C\n\nDeletion of a single node in BST cost \u039f(log N)\nFor,\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 N nodes = \u039f(N log N)\nIn balanced BST.\nFor skewed BST, deletion of single node cost \u2248 \u039f(N)\nFor,\nN nodes \u2248 \u039f(N2)\nInsertion in linked list cost \u039f(N)\nSo worst case time complexity\n= \u039f(N2) + \u039f(N)\n= \u039f(N2)\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 11,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: NAT\nStatus: Incorrect\nTime Taken: 170\ni\nQuestion No. 11\n\nConsider inserting the following 10 keys into an empty AVL tree, in the given order:\n[50, 30, 70, 20, 40, 25, 10, 35, 37, 45]\nWhat is the number of LR and RL notations performed during tree construction (e.g., if your\u00a0answer is 2 and 3 write 23)\n\nBackspace\n7\n8\n9\n4\n5\n6\n1\n2\n3\n0\n.\n-\n\u2190\u2192\nClear All\nAvg Attempt Rate:55%\nAvg Time Taken:\n183.47\ni\nSolution\nCorrect Answer: 20\n\nLR = 2,LL = 1, RL = 0\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 12,
+  "status": "Correct",
+  "text": "Marks Awarded:2\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 41\ni\nQuestion No. 12\n\nConsider the following binary search tree:\n\nIf we remove the root node, which of the node can be the new root?\n\nA.\n\n23\n\nMarked Answer\nB.\n\n27\n\nMarked Answer\nC.\n\n45\n\nD.\n\n49\n\nAvg Attempt Rate:88%\nAvg Time Taken:\n75.83\ni\nSolution\nCorrect Answer: B, C\n\nIf we delete root node of a binary search tree, then it can be replaced by inorder successor or\u00a0predecessor of node so, either 27 or 45 can be new root.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q12_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip17-1775451651885.png"
+  ]
+ },
+ {
+  "n": 13,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 173\ni\nQuestion No. 13\n\nWhich of the following statements is/are correct?\n\nA.\n\nMinimum size of array to store a binary tree with \u2018n\u2019 nodes = \u2018n\u2019.\n\nMarked Answer\nB.\n\nMaximum number of nodes in a binary tree of height \u2018h\u2019 = 2h + 1\u2013 1.\n\nMarked Answer\nC.\n\nNumber of pointer modified to insert a new node at beginning of double linked list = 3.\n\nD.\n\nAll enum constant must be unique in their scope.\n\nAvg Attempt Rate:88.67%\nAvg Time Taken:\n93.91\ni\nSolution\nCorrect Answer: A, B, D\n\nNumber of pointers modified to insert a node at beginning = 4\nnewnode \u2192 next = root;\nnewnode \u2192 prev = null;\nroot \u2192 prev = newnode;\nroot = newnode;\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 14,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MCQ\nStatus: Correct\nTime Taken: 233\ni\nQuestion No. 14\n\nConsider a hash table size of 11 that uses separate chaining for collision resolution. The hash\u00a0function used is:\nh(x) = x% 11\nFollowing 13 integers are insert into the hash table:\n21, 34, 56, 43, 78, 17, 92, 11, 66, 39, 50, 28, 18\nConsider the following statements:\n(i) The average chain length in the hash table is greater than 2 for non empty slots.\n(ii) The index with maximum chain length is 6.\n(iii) The are exactly seven chains and four empty slots in the hash table.\n(iv) The total number of collision during key insertion is 11.\nWhich of the following is correct?\n\nA.\n\n1, 2 and 4\n\nMarked Answer\nB.\n\n1 and 2\n\nC.\n\n3 and 4\n\nD.\n\n1, 2 and 3\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nB (Chosen by 76.37% students)\nAvg Attempt Rate:60.67%\nAvg Time Taken:\n179.99\ni\nSolution\nCorrect Answer: B\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q14_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip16-1775451346301.png"
+  ]
+ },
+ {
+  "n": 15,
+  "status": "Incorrect",
+  "text": "Marks Awarded:0\nQuestion Type: MSQ\nStatus: Incorrect\nTime Taken: 269\ni\nQuestion No. 15\n\nConsider the following function written in C, which is intended to delete every alternate node in\u00a0a circular singly linked list, starting from the second node.\nAssume the list has atleast two nodes, and the last node points back to the head.\nvoid nodedelete(struct Node * head) {\nif(head == NULL || head \u2192 next == head)\nreturn;\nstruct Node * current = head;\ndo {\nstruct Node * temp = ________; // Line 1\ncurrent \u2192 next = ________; // Line 2\nFere(temp);\ncurrent = \u00a0________; // Line 3\n} while (current != head && current \u2192 next != head);\n}\nWhich of the following option(s) correctly replace Line 1, Line 2 and Line 3 to achieve the desired\u00a0functionality?\n\nMarked Answer\nA.\n\nLine 1: current \u2192 next\nLine 2: current \u2192 next \u2192 next\nLine 3: current \u2192 next\n\nB.\n\nLine 1: current \u2192 next \u2192 next\nLine 2: temp\nLine 3: current \u2192 next\n\nC.\n\nLine 1: current \u2192 next\nLine 2: current \u2192 next \u2192 next\nLine 3: temp \u2192 next\n\nD.\n\nLine 1: current \u2192 next\nLine 2: temp \u2192 next\nLine 3: current \u2192 next\n\nAvg Attempt Rate:52.33%\nAvg Time Taken:\n108.73\ni\nSolution\nCorrect Answer: A, D\n\nBoth option (a) and (d) given the desired functionality in given code.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ },
+ {
+  "n": 16,
+  "status": "Correct",
+  "text": "Marks Awarded:1\nQuestion Type: MSQ\nStatus: Correct\nTime Taken: 244\ni\nQuestion No. 16\n\nConsider a hash table of size m = 13 and two hash functions:\n1. h1 (k) = k mod 13\n2. h2 (k) = 7 \u2013 (k mod 7)\nInsert the following key in the table {49, 24, 74, 51, 98, 63, 27} using double hashing.\u00a0Which of the following are true after all keys have been inserted?\n\nMarked Answer\nA.\n\nThe key 63 has a collision at index 11 and will be inserted at index 5 after probing.\n\nMarked Answer\nB.\n\nThe final table after all insertion is [\u2014, 27, \u2014, \u2014, \u2014, 63, \u2014, 98, \u2014, 74, 49, 24, 51]\n\nC.\n\nThe key 27 is inserted at index 1 due to collision.\n\nMarked Answer\nD.\n\nThe key 74 is inserted at index 9 without any collision.\n\nAvg Attempt Rate:46.67%\nAvg Time Taken:\n130.4\ni\nSolution\nCorrect Answer: A, B, D\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [
+   "q16_fig1.png"
+  ],
+  "fig_urls": [
+   "https://cdnstatic.madeeasyprime.com/resources/image/mceclip15-1775451030284.png"
+  ]
+ },
+ {
+  "n": 17,
+  "status": "Skipped",
+  "text": "Marks Awarded:0\nQuestion Type: MCQ\nStatus: Skipped\nTime Taken: 36\ni\nQuestion No. 17\n\nConsider a rooted binary tree with n nodes, represented using pointers. Which of the following\u00a0is the best possible upper bound, to compute the number of such subtrees, which are full binary\u00a0tree (0 or 2 children) and have exactly k nodes.\n\nA.\n\n\u039f(n2)\n\nB.\n\n\u039f(n log n)\n\nC.\n\n\u039f(n)\n\nD.\n\n\u039f(n \u00d7 k)\n\nMost Popular Choice\ni\nThe most popular option chosen by students \u2014 and rightfully so, as it was also the correct answer.\n:\nC (Chosen by 39.04% students)\nAvg Attempt Rate:48.67%\nAvg Time Taken:\n51.13\ni\nSolution\nCorrect Answer: C\n\n\u2022 A post order traversal checks all nodes in \u039f(n) time.\n\u2022 For each node, verifying if its subtree is a full binary tree with exactly k nodes takes \u039f(1)\n(since k is fixed).\n\u2022 Thus, the total time is linear in n.\n\nReport Solution\nPrevious\nNext\nBack to Results",
+  "figs": [],
+  "fig_urls": []
+ }
+]

@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made Easy GATE 2026 Topicwise Test-11 · General Aptitude-1 · Solutions</title>
+<style>
+  :root{
+    --ink:#172b40; --muted:#4a6073; --line:#d0dde5; --paper:#fff;
+    --teal:#00695f; --mint:#eaf7f2; --mist:#f4f8fb;
+    --amber:#9a4818; --peach:#fff3e8;
+    --red:#a61b1b; --rose:#fdecec;
+    --blue:#235d85; --sky:#edf5fb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#e6edf1;color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif}
+  nav{max-width:56rem;margin:0 auto;padding:14px 18px;display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:.82rem}
+  nav strong{margin-right:auto}
+  a{color:var(--teal);text-underline-offset:3px}
+  main{max-width:56rem;margin:0 auto 48px;padding:0 14px}
+
+  .qpage{
+    background:var(--paper);
+    padding:34px 40px 28px;
+    margin:0 0 26px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px #172b400a;
+  }
+  .strap{
+    display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+    border-top:5px solid var(--teal);padding-top:11px;margin-bottom:14px;
+    color:var(--muted);font-size:.74em;letter-spacing:.07em;font-weight:700;text-transform:uppercase
+  }
+  .strap span:first-child{color:var(--teal)}
+  .qhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h1{margin:0;color:var(--ink);font:700 2.05rem/1.12 Georgia,serif;letter-spacing:-.025em}
+  h2{margin:0;color:var(--ink);font:700 1.45rem/1.2 Georgia,serif;letter-spacing:-.02em}
+  h3{font-size:1.03em;margin:18px 0 8px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:4px}
+  .deck{margin:.5em 0 0;color:var(--muted);font-size:1.04em}
+  p{margin:8px 0}
+  ul,ol{margin:6px 0;padding-left:1.4em}
+  li{margin:5px 0}
+  code,pre{font-family:Consolas,'Courier New',monospace;font-size:.9em}
+  code{background:var(--mist);padding:1px 5px;border-radius:4px;border:1px solid #dce6ec}
+  pre{background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:11px 14px;overflow-x:auto;margin:8px 0;line-height:1.42}
+
+  .badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .badge{font-size:.73em;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+  .b-wrong{background:var(--rose);color:var(--red);border:1px solid #f5c2c2}
+  .b-skip{background:var(--peach);color:var(--amber);border:1px solid #f3cfb2}
+  .b-meta{background:var(--sky);color:var(--blue);border:1px solid #c5dcf0}
+  .b-bug{background:#fff3cd;color:#7a5200;border:1px solid #f0d78c}
+
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+  .stat{border:1px solid var(--line);border-radius:8px;padding:11px 13px;background:var(--mist)}
+  .stat .k{font-size:.73em;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+  .stat .v{font-size:1.25em;font-weight:800;color:var(--ink);margin-top:3px}
+
+  .qbox{
+    border:1px solid #c6d5df;border-radius:9px;padding:14px 16px;
+    background:#fafcfe;margin:10px 0 14px;
+  }
+  .qbox-label{font-size:.72em;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+  .qimg{
+    display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:left top;
+    border-radius:6px;background:#fff;
+  }
+  .opts{display:grid;grid-template-columns:1fr;gap:6px;margin:10px 0 2px;font-size:.95em}
+  .opts.two-col{grid-template-columns:1fr 1fr}
+  .opt{padding:6px 10px;border-radius:6px;background:#fff;border:1px solid #dce6ec}
+  .opt.key{background:var(--mint);border-color:#9dd6c4;font-weight:600}
+  .opt.user-bad{background:var(--rose);border-color:#f2bcbc}
+  .opt img{display:block;margin-top:4px;height:96px;width:auto}
+
+  .ansbar{
+    display:flex;gap:18px;flex-wrap:wrap;
+    background:var(--mist);border:1px solid var(--line);border-radius:8px;
+    padding:8px 14px;margin:0 0 14px;font-size:.93em
+  }
+  .callout{border-left:4px solid var(--teal);background:var(--mint);padding:10px 14px;margin:14px 0 6px;border-radius:0 7px 7px 0;break-inside:avoid}
+  .callout.warn{border-left-color:var(--amber);background:var(--peach)}
+  .callout.bug{border-left-color:#b8860b;background:#fff8e1}
+  .callout p{margin:3px 0}
+
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.89em;break-inside:avoid}
+  th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--mist);font-weight:700}
+
+  .qfoot{
+    display:flex;justify-content:space-between;align-items:center;
+    border-top:1px solid var(--line);padding-top:9px;margin-top:20px;
+    color:var(--muted);font-size:.74em;letter-spacing:.06em;font-weight:700;text-transform:uppercase
+  }
+
+  @media screen and (max-width:650px){
+    .qpage{padding:20px 16px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.opts.two-col{grid-template-columns:1fr}
+  }
+  @page{size:A4;margin:13mm 15mm 12mm}
+  @media print{
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:10.8pt;line-height:1.48}
+    nav{display:none}
+    main{max-width:none;margin:0;padding:0}
+    .qpage{
+      margin:0;padding:0;border:0;box-shadow:none;border-radius:0;
+      break-after:page;
+    }
+    .qpage:last-child{break-after:auto}
+    h1{font-size:22pt}
+    h2{font-size:15pt}
+    .qimg{max-height:300px}
+    .qbox{padding:11px 13px;margin:8px 0 11px}
+    .qfoot{margin-top:14px}
+  }
+
+  svg{display:block;max-width:100%;height:auto;margin:10px 0;background:#fafcfe;border:1px solid #dce6ec;border-radius:8px;break-inside:avoid}
+  img.qimg{border:1px solid #dce6ec;padding:4px}
+  .callout{overflow-wrap:anywhere}
+  @media print{ pre{break-inside:avoid;font-size:8.6pt} h3{break-after:avoid} .qpage{font-size:10pt} table{font-size:8.8pt} }
+  pre{white-space:pre-wrap;word-break:break-word}
+
+  .terms{border:1px solid #c5dcf0;background:var(--sky);border-radius:9px;padding:10px 14px;margin:10px 0 12px}
+  .terms .qbox-label{color:var(--blue)}
+  .terms dl{margin:0;display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,.68fr);gap:3px 12px;font-size:.84em;line-height:1.4}
+  .terms dt{font-weight:700;color:var(--ink)}
+  .terms dd{margin:0;color:#233a50}
+  .terms dd,.terms dt{padding:3px 0;border-top:1px solid #d9e8f4}
+  .terms dt:first-of-type,.terms dt:first-of-type+dd{border-top:0}
+  .gl{break-inside:auto}
+  .gl td:first-child{white-space:nowrap;font-weight:700;width:24%}
+  .gl td:last-child{width:11%;font-size:.9em}
+  @media print{ .terms dl{font-size:8.6pt} .gl{font-size:8.4pt} .gl tr{break-inside:avoid} }
+  .b-ok{background:var(--mint);color:var(--teal);border:1px solid #9dd6c4}
+</style>
+<meta name="portal-title" content="General Aptitude-1: Full Solutions">
+<meta name="portal-description" content="Made Easy GATE 2026 Topicwise Test-11: worked solutions with verified Python checks for the 2 questions not answered correctly (paper folding and punching, counting 4-digit integers in an interval).">
+</head>
+<body>
+<nav aria-label="Contents"><strong>GATE 2027 · Made Easy Topicwise-11 GA-1</strong><a href="#summary">Summary</a><a href="#q4">Q4</a><a href="#q5">Q5</a><a href="#glossary">Glossary</a></nav>
+<main>
+  <!-- SUMMARY -->
+  <article class="qpage" id="summary">
+    <div class="strap"><span>Made Easy · GATE 2026 Topicwise Test-11</span><span>General Aptitude-1 · Wrong &amp; Skipped</span></div>
+    <h1>General Aptitude-1: Full Solutions</h1>
+    <p class="deck">One question per page for the <strong>2 questions you did not answer correctly</strong>: the question as printed, a list of terms you must know, a walkthrough that builds the answer from a concrete example with a Python check, an option-by-option review, and a takeaway. An A&ndash;Z glossary closes the document. The other 15 questions were answered correctly and are left out.</p>
+
+    <div class="stats">
+      <div class="stat"><div class="k">Score</div><div class="v">22 / 25</div></div>
+      <div class="stat"><div class="k">Rank</div><div class="v">8 / 308</div></div>
+      <div class="stat"><div class="k">Percentile</div><div class="v">97.4%</div></div>
+      <div class="stat"><div class="k">Time taken</div><div class="v">44 min</div></div>
+      <div class="stat"><div class="k">Correct</div><div class="v">15</div></div>
+      <div class="stat"><div class="k">Incorrect</div><div class="v">1</div></div>
+      <div class="stat"><div class="k">Unattempted</div><div class="v">1</div></div>
+      <div class="stat"><div class="k">Covered here</div><div class="v">2 of 17</div></div>
+    </div>
+    <p style="font-size:.85em;color:var(--muted)">How the score adds up: the test is out of 25 marks and you scored 22, so the two questions covered here are worth 3 marks between them (inferred from 25 minus 22; the portal does not show the marks of each question that was not answered correctly, so we do not say which of the two is worth 1 mark and which is worth 2). A skipped question scores zero, and a wrong answer to a numerical-answer question (NAT, where you type a number) carries no negative mark, so both questions here scored zero.</p>
+
+    <h3>Question Index</h3>
+    <table>
+      <thead><tr><th>Q</th><th>Status</th><th>Topic</th><th>Yours</th><th>Key</th><th>Cause of the error</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#q4">Q4</a></td><td>Skipped (MCQ)</td><td>Paper folding and punching: which fold and punch produce the given pattern of holes</td><td>Skipped (161 seconds)</td><td><strong>D</strong></td><td>You spent 161 seconds and left it blank. The method is to count the holes to find the number of layers, then to place the one punch so that its mirror images land where the holes are. Our check singles out D by how close the hole is to the vertical fold line, but the printed figures are not exactly to scale (see the note on that page).</td></tr>
+        <tr><td><a href="#q5">Q5</a></td><td>Incorrect (NAT)</td><td>Counting 4-digit integers from a digit set inside an interval</td><td>390</td><td><strong>569</strong></td><td>The count is 569, and our own check by brute force agrees. We cannot recover exactly how 390 arose; one possibility is that a whole block of numbers (for example 2200 to 2999, which has 180) was dropped. This is only a guess.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="callout warn">
+      <p><strong>Patterns across these two questions:</strong> (1) Both are <strong>procedure questions</strong>: there is no formula to remember, only a method to follow step by step. For folding, the method is to count the layers and then to mirror the hole once per fold. For counting, the method is to split the interval into blocks with a fixed prefix and multiply the choices for the free positions. (2) <strong>Each took a long time</strong> (161 seconds skipped, 238 seconds wrong) against an average of about 111 and 197 seconds for the whole group. A written, fixed method saves that time. (3) <strong>Q4 has an imprecise figure</strong>; the question is explained, and the imprecision flagged, on its page.</p>
+    </div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-11 GA-1</span><span>Page 1 · Summary</span></div>
+  </article>
+
+  <!-- Q4 -->
+  <article class="qpage" id="q4">
+    <div class="strap"><span>Q4 · Spatial aptitude, paper folding and punching</span><span>1 / 2</span></div>
+    <div class="qhead">
+      <h2>Which fold and punch give eight holes?</h2>
+      <div class="badges"><span class="badge b-meta">MCQ</span><span class="badge b-skip">Skipped (0) · 161s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> Skipped</span><span><strong>Correct:</strong> D</span><span><strong>Chosen by:</strong> D by 48.93% of students; average time 110.97 seconds</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Paper folding, punching and unfolding, in particular the mirror rule, the doubling of layers at every fold, and working backwards from the unfolded sheet to the folded packet. <em>Notes:</em> <code>Notes/11_general-aptitude/18_paper-folding-cutting-pattern-completion.md</code> (sections 2 and 3 and Worked Example 1).</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>A square paper is folded in a particular manner and a punch is made. When unfolded the paper appears as given below :</p>
+      <img class="qimg" style="max-height:170px;width:auto" src="assets/topicwise11_general_aptitude_1/q04_fig1.png" alt="A square sheet with a vertical dashed line down the middle. On each side of the dashed line there are two stacked circles near the top and two stacked circles near the bottom, eight holes in total.">
+      <p>Select the manner in which the paper is folded and punch is made from the responses given.</p>
+      <div class="opts two-col">
+        <div class="opt">A.<img src="assets/topicwise11_general_aptitude_1/q04_fig2.png" alt="Option A: a square with a small rectangle in the bottom-left corner; the punched circle is at the far left edge of the rectangle, near its bottom."></div>
+        <div class="opt">B.<img src="assets/topicwise11_general_aptitude_1/q04_fig3.png" alt="Option B: a square with a small rectangle in the bottom-left corner; the punched circle is at the far left edge of the rectangle, near its top."></div>
+        <div class="opt">C.<img src="assets/topicwise11_general_aptitude_1/q04_fig4.png" alt="Option C: a square with a small rectangle in the bottom-left corner; the punched circle is near the middle of the rectangle."></div>
+        <div class="opt key">D.<img src="assets/topicwise11_general_aptitude_1/q04_fig5.png" alt="Option D: a square with a small rectangle in the bottom-left corner; the punched circle is in the right half of the rectangle, near its middle height."></div>
+      </div>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q4)</div><dl>
+      <dt>Fold line (crease)</dt><dd>The straight line along which the paper is bent. In the question the dashed vertical line in the middle of the unfolded sheet is a fold line.</dd>
+      <dt>Layer</dt><dd>One thickness of paper in the folded stack. Folding a stack in half doubles the number of layers. Example: after one fold there are 2 layers, after two folds 4 layers, after three folds 8 layers.</dd>
+      <dt>Punch</dt><dd>A hole made through every layer at the same spot at the same moment. One punch through 8 layers makes 8 holes once the paper is opened out.</dd>
+      <dt>Folded packet</dt><dd>The small rectangle that remains after all the folds. In each option the packet is the small rectangle in the bottom-left corner of the square, and the circle shows where the punch was made inside it.</dd>
+      <dt>Mirror rule</dt><dd>When paper is opened out along a fold line, each hole appears again on the opposite side of that line at the same distance from the line, as in a mirror. Example: a hole 2 centimetres to the left of a vertical fold line also appears 2 centimetres to the right of it.</dd>
+      <dt>Unfolding in reverse order</dt><dd>The folds are undone in the opposite order from the order in which they were made. The last fold made is the first one opened.</dd>
+      <dt>Symmetry about a line</dt><dd>A pattern is symmetric about a line if the pattern on one side of the line is the mirror image of the pattern on the other side. The eight holes in the question are symmetric about the vertical dashed line and also about the horizontal line through the middle of the sheet.</dd>
+      <dt>MCQ</dt><dd>Multiple choice question with exactly one correct option out of four.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Running example: the question already shows the final result, so we work backwards from it. The unfolded sheet has <strong>8 holes</strong>, arranged in 2 columns (one column on each side of the dashed vertical line) and 4 rows. One punch makes one hole in each layer, so the folded packet must have had <strong>8 layers</strong>. Eight is 2 multiplied by itself 3 times, so the paper was folded in half <strong>3 times</strong>: once along the vertical line and twice along horizontal lines. After 3 folds in half, the packet is one half of the width and one quarter of the height of the sheet, which is the small rectangle in the bottom-left corner of each option.</p>
+    <p>The picture below opens the folds in the reverse order, using option D. Step 1 shows the packet with the single punched hole. Step 2 opens the last horizontal fold, so the packet becomes twice as tall and the hole is mirrored once. Step 3 opens the first horizontal fold, so the left half of the sheet now has 4 holes. Step 4 opens the vertical fold along the dashed line, and the 4 holes are mirrored to the right-hand side, giving 8.</p>
+
+    <svg id="q4svg" viewBox="0 0 700 215" width="100%" role="img" aria-label="Four squares showing the unfolding of option D. Step 1: a packet in the bottom-left with one hole. Step 2: the packet doubles in height and has two holes. Step 3: the left half of the sheet has four holes. Step 4: the full sheet has eight holes, four on each side of the dashed vertical line.">
+      <style>#q4svg text{font-family:Segoe UI,Arial,sans-serif;font-size:11px;fill:#172b40}#q4svg .s{fill:#4a6073}#q4svg .h{fill:#fff;stroke:#a61b1b;stroke-width:1.6}#q4svg .p{fill:#eaf7f2;stroke:#00695f;stroke-width:1.6}#q4svg .o{fill:none;stroke:#8aa2b3;stroke-width:1;stroke-dasharray:3 3}#q4svg .f{stroke:#235d85;stroke-width:1.4;stroke-dasharray:5 3}</style>
+      <!-- Step 1: packet one half wide and one quarter tall -->
+      <rect class="o" x="20" y="30" width="120" height="120"/>
+      <rect class="p" x="20" y="120" width="60" height="30"/>
+      <circle class="h" cx="64.4" cy="134.6" r="4.5"/>
+      <!-- Step 2 -->
+      <rect class="o" x="190" y="30" width="120" height="120"/>
+      <rect class="p" x="190" y="90" width="60" height="60"/>
+      <circle class="h" cx="234.4" cy="134.6" r="4.5"/><circle class="h" cx="234.4" cy="105.4" r="4.5"/>
+      <!-- Step 3 -->
+      <rect class="o" x="360" y="30" width="120" height="120"/>
+      <rect class="p" x="360" y="30" width="60" height="120"/>
+      <circle class="h" cx="404.4" cy="134.6" r="4.5"/><circle class="h" cx="404.4" cy="105.4" r="4.5"/><circle class="h" cx="404.4" cy="74.6" r="4.5"/><circle class="h" cx="404.4" cy="45.4" r="4.5"/>
+      <!-- Step 4 -->
+      <rect class="p" x="530" y="30" width="120" height="120"/>
+      <circle class="h" cx="574.4" cy="134.6" r="4.5"/><circle class="h" cx="574.4" cy="105.4" r="4.5"/><circle class="h" cx="574.4" cy="74.6" r="4.5"/><circle class="h" cx="574.4" cy="45.4" r="4.5"/>
+      <circle class="h" cx="605.6" cy="134.6" r="4.5"/><circle class="h" cx="605.6" cy="105.4" r="4.5"/><circle class="h" cx="605.6" cy="74.6" r="4.5"/><circle class="h" cx="605.6" cy="45.4" r="4.5"/>
+      <!-- vertical fold line on every panel -->
+      <line class="f" x1="80" y1="26" x2="80" y2="154"/><line class="f" x1="250" y1="26" x2="250" y2="154"/><line class="f" x1="420" y1="26" x2="420" y2="154"/><line class="f" x1="590" y1="26" x2="590" y2="154"/>
+      <text x="20" y="18">Step 1: the folded packet</text><text x="190" y="18">Step 2: open the last fold</text><text x="360" y="18">Step 3: open the first fold</text><text x="530" y="18">Step 4: open the vertical fold</text>
+      <text x="20" y="170" class="s">1 layer shown, 8 layers</text><text x="20" y="184" class="s">stacked in the real packet.</text>
+      <text x="190" y="170" class="s">Packet is now 2 layers</text><text x="190" y="184" class="s">tall: 2 holes shown.</text>
+      <text x="360" y="170" class="s">Left half of the sheet:</text><text x="360" y="184" class="s">4 holes, one above another.</text>
+      <text x="530" y="170" class="s">Full sheet: 4 holes on</text><text x="530" y="184" class="s">each side, 8 in total.</text>
+      <text x="20" y="206" class="s">Green: the part of the sheet that is flat at that step. Dashed blue line: the vertical fold line. Red circles: holes.</text>
+    </svg>
+
+    <p>The vertical fold line is the right-hand edge of the packet. A hole that is close to the right edge of the packet therefore opens out as two holes close to the dashed line, one on each side of it. A hole that is close to the left edge of the packet opens out as two holes close to the left and right edges of the sheet. In the question, the holes are all close to the dashed line: each is about 0.09 of the sheet width away from it, which is about 18 percent of the half-width. So the punched circle must sit close to the right edge of the packet. We check this with a Python program. It places the hole at the position measured from each option picture (as a fraction of the packet width and height), opens the three folds, and compares the result with the hole positions measured from the question picture.</p>
+
+    <pre>tx = [0.409, 0.591]                    # hole columns in the question (fraction of the sheet width)
+ty = [0.104, 0.258, 0.742, 0.896]      # hole rows in the question (fraction of the sheet height, from the bottom)
+opts = {"A": (0.15, 0.34), "B": (0.13, 0.74), "C": (0.46, 0.46), "D": (0.74, 0.51)}
+for k, (rx, ry) in opts.items():
+    x = 0.5 * rx          # the packet is the left half of the sheet
+    y = 0.25 * ry         # and the bottom quarter of the sheet
+    xs = sorted([x, 1 - x])                       # open the vertical fold
+    ys = sorted([y, 0.5 - y, 0.5 + y, 1 - y])     # open the two horizontal folds
+    ex = max(abs(a - b) for a, b in zip(xs, tx))
+    ey = max(abs(a - b) for a, b in zip(ys, ty))
+    print(k, "holes =", len(xs) * len(ys), "columns", [round(v, 3) for v in xs],
+          "rows", [round(v, 3) for v in ys],
+          "| column error", round(ex, 3), "| row error", round(ey, 3))
+
+A holes = 8 columns [0.075, 0.925] rows [0.085, 0.415, 0.585, 0.915] | column error 0.334 | row error 0.157
+B holes = 8 columns [0.065, 0.935] rows [0.185, 0.315, 0.685, 0.815] | column error 0.344 | row error 0.081
+C holes = 8 columns [0.23, 0.77] rows [0.115, 0.385, 0.615, 0.885] | column error 0.179 | row error 0.127
+D holes = 8 columns [0.37, 0.63] rows [0.128, 0.372, 0.627, 0.873] | column error 0.039 | row error 0.115</pre>
+    <p>Every option gives 8 holes, so counting holes does not separate them. The columns do: option D puts the two columns at 0.37 and 0.63 of the width, which is close to the question's 0.41 and 0.59, and every other option misses by at least 0.18. The row figures are discussed in the note below.</p>
+
+    <div class="callout bug"><p><strong>Figure imprecision, so this is only partly verified:</strong> Made Easy's key is D, and D is also the most popular choice (48.93 percent). Our check agrees with D on the horizontal position, which is decisive. The vertical spacing does <em>not</em> match exactly for any option. A sheet folded in half twice from the bottom must produce rows at heights y, 0.5 minus y, 0.5 plus y and 1 minus y, so the gap between the two rows near the bottom is always the same as the gap between the two rows near the top, and the middle gap is 2y. The question picture has a small gap of about 0.15 between the two rows near each end and a big gap of about 0.48 in the middle, while option D gives rows that are almost evenly spaced (0.13, 0.37, 0.63 and 0.87). Option B is closer to the printed row spacing, but it puts the hole at the left edge of the packet and so would open into holes near the left and right edges of the sheet, nowhere near the dashed line. We believe the drawings are schematic and the horizontal position is the intended clue. We could not confirm the exact folding sequence Made Easy had in mind, and the hole positions above were measured from small pictures (each picture is only about 100 pixels wide, so an error of about 0.02 is possible), so treat the numbers as approximate.</p></div>
+
+    <h3>Option by option</h3>
+    <ul>
+      <li><strong>A</strong> puts the hole at the left edge of the packet, close to the bottom. After unfolding, the holes would sit close to the left and right edges of the sheet (columns at about 0.08 and 0.92), but in the question the holes lie next to the dashed middle line. A is wrong.</li>
+      <li><strong>B</strong> also puts the hole at the left edge of the packet, close to the top, and so has the same problem: its columns open out at about 0.07 and 0.93 of the width, far from the dashed line. B is wrong.</li>
+      <li><strong>C</strong> puts the hole near the middle of the packet width. The mirrored holes would then be at about 0.23 and 0.77 of the width, noticeably farther apart than the printed holes, which are only about 0.18 apart. C is wrong.</li>
+      <li><strong>D</strong> puts the hole in the right half of the packet, close to the fold line. After unfolding the holes are at about 0.37 and 0.63 of the width, very close to the printed 0.41 and 0.59. D is the key.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> Count the holes first to find the number of layers (8 holes means 3 folds in half). Then ask which fold line each pair of holes is mirrored across: a pair of holes close to a fold line comes from a hole close to that fold line in the packet. When the options all have the right number of holes, the distance of the hole from each fold line is the quickest way to separate them.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-11 GA-1</span><span>Q4</span></div>
+  </article>
+
+  <!-- Q5 -->
+  <article class="qpage" id="q5">
+    <div class="strap"><span>Q5 · Quantitative aptitude, counting</span><span>2 / 2</span></div>
+    <div class="qhead">
+      <h2>4-digit integers in [2022, 4482] from the digits 0, 2, 3, 4, 6, 7</h2>
+      <div class="badges"><span class="badge b-meta">NAT</span><span class="badge b-wrong">Incorrect (0) · 238s</span></div>
+    </div>
+    <div class="ansbar"><span><strong>Your Answer:</strong> 390</span><span><strong>Correct:</strong> 569</span><span><strong>Average time:</strong> 196.75 seconds; attempted by 58.42% of students</span></div>
+
+    <div class="callout" style="margin-top:0"><p><strong>Topic to study:</strong> Counting with the rule of product, splitting a range into blocks that share a prefix. <em>Notes:</em> <code>Notes/11_general-aptitude/08_permutations-combinations-probability-series.md</code> (section 1, fundamental counting principles).</p></div>
+
+    <div class="qbox">
+      <div class="qbox-label">Original Question</div>
+      <p>The number of 4-digit integers in the closed interval [2022, 4482] formed by using the digits 0, 2, 3, 4, 6, 7 is</p>
+      <p style="font-size:.9em;color:var(--muted)">(Numerical answer type: you type the number. Your submitted answer was 390; the printed correct answer is 569.)</p>
+    </div>
+
+    <div class="terms"><div class="qbox-label">Terms you must know (Q5)</div><dl>
+      <dt>Closed interval [2022, 4482]</dt><dd>All integers from 2022 up to 4482 <em>including both end values</em>. Example: 2022 and 4482 themselves count if all their digits are allowed. 4482 contains the digit 8, which is not in the set, so it does not count; 2022 uses only 2 and 0, so it does count.</dd>
+      <dt>4-digit integer</dt><dd>A whole number written with four digits in which the first digit is not 0. Example: 2030 is a 4-digit integer; 0230 is not.</dd>
+      <dt>Formed by using the digits 0, 2, 3, 4, 6, 7</dt><dd>Every digit of the number must come from this set of six digits. The question does not say that a digit may not repeat, so digits may repeat (2022 repeats the digit 2). See the note below about the other reading.</dd>
+      <dt>Rule of product</dt><dd>If a task has several independent stages, the number of ways is the product of the numbers of choices at each stage. Example: for the last two digits of a number, with 6 choices each, there are 6 &times; 6 = 36 ways.</dd>
+      <dt>Rule of sum</dt><dd>If the cases cannot happen together, the total is the sum of the counts of the cases. Example: the blocks of numbers below are separate, so their counts are added.</dd>
+      <dt>Prefix</dt><dd>The first few digits of a number. Example: numbers that begin with 20 have the prefix 20.</dd>
+      <dt>Lower and upper bound</dt><dd>The smallest and largest allowed values. A bound that is not made of allowed digits (here 4482, with the digit 8) still limits the count, because the digit choices must keep the number at most 4482.</dd>
+      <dt>NAT</dt><dd>Numerical answer type: you type a number, with no options and, in this test, no negative mark for a wrong answer.</dd>
+    </dl></div>
+
+    <h3>Walkthrough</h3>
+    <p>Running example: the numbers 2022 and 4482. The smallest number in the interval is 2022 and the largest is 4482, so we count the numbers between them whose four digits all come from the set {0, 2, 3, 4, 6, 7}. The set has <strong>6 digits</strong>. Because the numbers lie between 2022 and 4482, the first digit is 2, 3 or 4. (The digit 0 cannot be first, and 6 or 7 as the first digit would give numbers above 4482.) We split by the prefix, so that the choices inside each block are independent.</p>
+    <table>
+      <thead><tr><th>Block of numbers</th><th>How the digits are chosen</th><th>Count</th></tr></thead>
+      <tbody>
+        <tr><td>2022 to 2029</td><td>The first three digits are 2, 0 and 2, fixed. The last digit can be any digit from the set that is at least 2 (so that the number is at least 2022): 2, 3, 4, 6 or 7, which is 5 choices.</td><td>5</td></tr>
+        <tr><td>2030 to 2099</td><td>The first two digits are 2 and 0, fixed. The third digit must be bigger than 2 so that the number is at least 2030: 3, 4, 6 or 7, which is 4 choices. The last digit is free: 6 choices. So 4 &times; 6 = 24.</td><td>24</td></tr>
+        <tr><td>2200 to 2999</td><td>The first digit is 2. The second digit must be at least 2, since 20xx was counted above and there is no digit 1: 2, 3, 4, 6 or 7, which is 5 choices. The last two digits are free: 6 &times; 6. So 5 &times; 6 &times; 6 = 180.</td><td>180</td></tr>
+        <tr><td>3000 to 3999</td><td>The first digit is 3, and the last three digits are free: 6 &times; 6 &times; 6 = 216.</td><td>216</td></tr>
+        <tr><td>4000 to 4482</td><td>The first digit is 4. The second digit must be at most 4 so that the number is at most 4482: 0, 2, 3 or 4, which is 4 choices. The last two digits are free: 6 &times; 6, because every number from 4400 to 4482 has a third digit of at most 8, and the digits 0, 2, 3, 4, 6, 7 are all below 8. So 4 &times; 6 &times; 6 = 144.</td><td>144</td></tr>
+        <tr><td><strong>Total</strong></td><td>The blocks do not overlap, so we add their counts (rule of sum): 5 + 24 + 180 + 216 + 144.</td><td><strong>569</strong></td></tr>
+      </tbody>
+    </table>
+
+    <svg id="q5svg" viewBox="0 0 700 150" width="100%" role="img" aria-label="A horizontal bar made of five blocks whose widths show the counts 5, 24, 180, 216 and 144 that add to 569.">
+      <style>#q5svg text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#172b40}#q5svg .s{font-size:11px;fill:#4a6073}</style>
+      <!-- widths proportional to counts: 600 / 569 = 1.0545 per number -->
+      <rect x="50" y="40" width="5.3" height="40" fill="#9a4818"/>
+      <rect x="55.3" y="40" width="25.3" height="40" fill="#c97a3b"/>
+      <rect x="80.6" y="40" width="189.8" height="40" fill="#235d85"/>
+      <rect x="270.4" y="40" width="227.8" height="40" fill="#00695f"/>
+      <rect x="498.2" y="40" width="151.8" height="40" fill="#7a4aa0"/>
+      <text x="50" y="30" class="s">Count of valid numbers, drawn to scale (569 in total)</text>
+      <text x="120" y="64" style="fill:#fff">2200 to 2999: 180</text>
+      <text x="320" y="64" style="fill:#fff">3000 to 3999: 216</text>
+      <text x="530" y="64" style="fill:#fff">4000 to 4482: 144</text>
+      <text x="40" y="104" class="s">2022 to 2029: 5 (dark orange, very thin)</text>
+      <text x="40" y="120" class="s">2030 to 2099: 24 (light orange, thin)</text>
+      <text x="40" y="140">5 + 24 + 180 + 216 + 144 = 569</text>
+    </svg>
+
+    <p>Now the Python check, which counts directly by testing every integer from 2022 to 4482, and also by block:</p>
+    <pre>allowed = set("023467")
+def ok(n):
+    return set(str(n)) &lt;= allowed
+cases = [("2022 to 2029", 2022, 2029), ("2030 to 2099", 2030, 2099),
+         ("2200 to 2999", 2100, 2999), ("3000 to 3999", 3000, 3999),
+         ("4000 to 4482", 4000, 4482)]
+total = 0
+for name, lo, hi in cases:
+    c = sum(ok(n) for n in range(lo, hi + 1)); total += c
+    print(name, c)
+print("total by cases       =", total)
+print("total by brute force =", sum(ok(n) for n in range(2022, 4483)))
+print("if no digit may repeat =", sum(ok(n) and len(set(str(n))) == 4 for n in range(2022, 4483)))
+
+2022 to 2029 5
+2030 to 2099 24
+2200 to 2999 180
+3000 to 3999 216
+4000 to 4482 144
+total by cases       = 569
+total by brute force = 569
+if no digit may repeat = 156</pre>
+    <p>Both counts give 569, so the key is correct if digits may repeat. (In the program, the block 2200 to 2999 is checked over the whole range 2100 to 2999, and the numbers 2100 to 2199 contribute nothing because the digit 1 is not allowed.)</p>
+
+    <div class="callout bug"><p><strong>The wording allows another reading, but the key is for repeated digits:</strong> the question says "formed by using the digits" without saying whether a digit may be used twice. If no digit could repeat, the count would be 156 (printed by the last line of the program). Made Easy's solution counts with repetition, 569, and so do we; this matches how this question is known as a GATE question (we recall it as GATE CSE 2022 with the same answer 569, but we could not check the paper from here, so this is unverified). Your answer 390 is not 156 either, so repetition was probably not the cause of your error.</p></div>
+
+    <h3>Why 390 is not right</h3>
+    <p>We cannot see your working, so we cannot say exactly what went wrong. The number 390 is not the count for any natural variation that we tried. For example, counting the whole range from 2000 to 4999 gives 648, counting 2022 to 4000 gives 426, counting from 3000 to 4482 gives 360, and leaving out both end numbers gives 568. As an observation only: if the whole block 2200 to 2999 (180 numbers) is left out of 569, 389 remain, which is just one away from your answer. This is a guess about a missing block, not a diagnosis. The reliable cure for a counting error of this kind is to write the blocks in a table, as above, and to check each block against its first and last number.</p>
+
+    <h3>Option by option</h3>
+    <p>This is a numerical-answer question, so there are no options. The reasons that each natural slip fails are as follows.</p>
+    <ul>
+      <li><strong>Counting every 4-digit string without any bound:</strong> choosing 3 first digits, then 6 for each of the other three, gives 3 &times; 216 = 648. That counts 2000 to 2021 and 4483 to 4999 as well, which lie outside the interval, so it is too large.</li>
+      <li><strong>Forgetting the lower bound 2022:</strong> the numbers 2000 to 2021 are below 2022 and must be left out. This is why the block 2022 to 2029 has only 5 numbers (the last digit must be at least 2) and the block 2030 to 2099 has only 4 choices for the third digit (it must be greater than 2).</li>
+      <li><strong>Treating 4482 as fully available:</strong> the digit 8 is not in the set, so for the prefix 44 the third digit is simply any of the six digits, and the interval ends before the digit 8 matters. The upper bound limits only the second digit, which must be 0, 2, 3 or 4.</li>
+    </ul>
+    <div class="callout warn"><p><strong>Takeaway:</strong> For "how many numbers in an interval use only these digits", split the interval into blocks that share a prefix, multiply the number of choices for each free digit inside each block, and add the blocks. Then check the first and last number of every block. Always keep the allowed set in view: the first digit cannot be 0, and the bounds only restrict the leading digits.</p></div>
+    <div class="qfoot"><span>GATE 2027 · Made Easy Topicwise-11 GA-1</span><span>Q5</span></div>
+  </article>
+
+  <!-- GLOSSARY -->
+  <article class="qpage" id="glossary">
+    <div class="strap"><span>GA-1 glossary, A&ndash;Z</span><span>Revision sheet</span></div>
+    <h2>GA-1 glossary, A&ndash;Z</h2>
+    <p class="deck" style="font-size:.92em">Every term defined in the terms boxes of the individual questions, in alphabetical order, with the questions in which it appears.</p>
+    <table class="gl"><thead><tr><th>Term</th><th>Definition and example</th><th>Used in</th></tr></thead><tbody>
+      <tr><th colspan="3" style="background:#eaf7f2">C</th></tr>
+      <tr><td>Closed interval [a, b]</td><td>All integers from a to b including both end values. Example: [2022, 4482] contains 2022 and would contain 4482.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">F</th></tr>
+      <tr><td>Fold line (crease)</td><td>The straight line along which paper is bent. Example: the dashed vertical line in the middle of the sheet.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><td>Folded packet</td><td>The small rectangle left after all folds; the punch is made inside it.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><td>Four-digit integer</td><td>A whole number with four digits and a first digit that is not 0. Example: 2030.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">L</th></tr>
+      <tr><td>Layer</td><td>One thickness of paper in a folded stack; each fold in half doubles the layers (1, 2, 4, 8).</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><td>Lower and upper bound</td><td>The smallest and largest allowed values; they limit the leading digits of the count.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">M</th></tr>
+      <tr><td>MCQ</td><td>Multiple choice question with exactly one correct option.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><td>Mirror rule</td><td>On opening a fold, a hole reappears on the other side of the fold line at the same distance from it.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">N</th></tr>
+      <tr><td>NAT</td><td>Numerical answer type: you type a number; no options.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">P</th></tr>
+      <tr><td>Prefix</td><td>The first few digits of a number. Example: 20 is the prefix of 2030.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><td>Punch</td><td>A hole made through all layers of the folded packet at once.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">R</th></tr>
+      <tr><td>Repetition of digits</td><td>Whether a digit may appear more than once in the number. Here it may, so 2022 is allowed.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><td>Rule of product</td><td>For independent stages, multiply the numbers of choices. Example: 6 &times; 6 = 36 ways to pick two free digits.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><td>Rule of sum</td><td>For cases that cannot happen together, add the counts.</td><td><a href="#q5">Q5</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">S</th></tr>
+      <tr><td>Symmetry about a line</td><td>The pattern on one side of the line is the mirror image of the pattern on the other side.</td><td><a href="#q4">Q4</a></td></tr>
+      <tr><th colspan="3" style="background:#eaf7f2">U</th></tr>
+      <tr><td>Unfolding in reverse order</td><td>Opening the folds in the opposite order from the order in which they were made.</td><td><a href="#q4">Q4</a></td></tr>
+    </tbody></table>
+  </article>
+</main>
+
+<style id="portal-back-style">@media print{.portal-back{display:none!important}}.portal-back{position:fixed;bottom:18px;right:18px;z-index:9999;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#172b40;color:#fff!important;text-decoration:none!important;font:600 13px/1 'Segoe UI',Arial,sans-serif;box-shadow:0 6px 18px rgba(23,43,64,.24);border:1px solid rgba(255,255,255,.16);opacity:.92;transition:transform .15s ease,opacity .15s ease}.portal-back:hover{opacity:1;transform:translateY(-2px)}</style>
+<a class="portal-back" href="../index.html" title="Back to GATE 2027 Portal">&#8592; Portal</a>
+</body>
+</html>
